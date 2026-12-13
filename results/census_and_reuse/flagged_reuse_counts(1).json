@@ -1,0 +1,19 @@
+{
+  "positive_hashes": 8,
+  "matched": 8,
+  "population": {
+    "A": 295206,
+    "B": 21000,
+    "C": 2107,
+    "D": 75
+  },
+  "stage_sha256": "150f440d787c61264b6fd290e3733bdb7dbd27b642d27e08901ba71a7c6970ad",
+  "context_summary_sha256": "c144acc3aa3cac9dd22d0edf94831774f5d836237400228943c53c6e125c00cc",
+  "context_input_sha256": {
+    "hash_summary.csv": "e2673ee798e0b14c2c75a0c74b1cf587e76f99147a17eb70c5e0d88393f35455",
+    "occurrences.csv": "17b509bcdbca3bdee22e8238051ad49522043c45ab430e543d3101133f3b4d6e"
+  },
+  "script_sha256": "736a33270441a030012d8ad07f5c922cd1c354e64e41f4645b06fe5e5e485102",
+  "output_sha256": "b9ba43949589d98c4ee16a8861df2f725a16b2a774434d21d58639c317f7ccc4",
+  "note": "Eligible frame counts only. Repositories may overlap across hashes. Observed alerts do not prove all occurrences are vulnerable."
+}

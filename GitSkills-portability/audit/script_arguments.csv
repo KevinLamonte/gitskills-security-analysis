@@ -1,0 +1,47 @@
+script,declared_arguments,sha256
+scripts/gitskills_codeql_diagnostic_audit.py,--scan; --context; --output,420903000018000d7accbdd11140ead794643a1ad7c91460ea4a318577318638
+scripts/gitskills_codeql_pilot.py,--database; --workspace; --codeql; --sample-size; --seed; --threads,eda3ac96a42bebc1abda1fa9363db363cccff887241191724bacef9a9d40c5ef
+scripts/gitskills_composition_comparison.py,--database; --output-root; --expected-hashes,03cc1d30947d4edeac95a95954d3911ae41cad09669de2a1137c8cbf4e6a2f4d
+scripts/gitskills_composition_security.py,--database; --composition; --codeql; --threads,f900bba60e930a7246a9001e35d23649d4bd3a832ad1ec201144d32a9cd8dddf
+scripts/gitskills_export_alert_evidence.py,--scan; --output,a524f734f103552fbddbf5cb987f87fd19bdd210c975b07a41fdcda8bb9e867c
+scripts/gitskills_extend_sample.py,--database; --original-sample; --context-meta; --output-root,565fb1fe4f29db0abb05be73d3f3df0abb7ad882544ea847448b45397013ac50
+scripts/gitskills_extension_context_extract.py,--workspace; --database; --manifest; --sample,c324d248d8406486e8a89d23500cd24341e978b3e7be67afc0d1111bd85ede1e
+scripts/gitskills_extension_context_extract_v2.py,--workspace; --database; --manifest; --sample,7b60223e8cf84503e5e85e3acbeb2948b72780ecc7d811f06d97adfac87ffb78
+scripts/gitskills_extension_representatives.py,--workspace; --database; --sample,00fe8f52212dedc3e7b4c946dc5443d0d1aae14cf5bcd345eb2ed0b7904e4140
+scripts/gitskills_extension_scan_enucc_v2.py,--context; --sample; --codeql; --workers; --threads; --max-groups; --resume,c420eb534326117f1fb78236a116ef568f7d0b60be02b2832409afcac174e4ca
+scripts/gitskills_flagged_family_search.py,--database; --findings; --output-root,e207382dd80e5dda00338604618c2d8bce6db0e2aff4c2a8db3a1451ba638ed5
+scripts/gitskills_flagged_reuse_counts.py,--context; --stage; --output,736a33270441a030012d8ad07f5c922cd1c354e64e41f4645b06fe5e5e485102
+scripts/gitskills_pair_security.py,--database; --pilot; --dual; --codeql; --threads,27a261cf6b77d0c35bb0aae2aaac1853287e2be4f24938e618b245a012c359bb
+scripts/gitskills_python_census.py,--database; --output; --stage; --output; --workers; --batch-size; --max-batches; --scratch,c3a404cbdabc8ce7b7be476e8642c3fb1e8c1e8ca2f9e887334fc3f557fc8032
+scripts/gitskills_reuse_extract.py,--workspace; --database,ba6bb4ed9212af22eb5b78b48f0253a1b339f7acc60212fdd89593cf9335fe60
+scripts/gitskills_reuse_scan.py,--context; --codeql; --threads,6ba67abbdc75067b5e9d9f8bf0eb0ce8584ccfabd8125d541bfc79beafc2d88c
+scripts/gitskills_similarity_validation_pilot.py,--database; --similarity,cdfd11494fc05e41bb9cb3a72c87751244c481a2957b3f1e635620564ac7cac3
+scripts/gitskills_skill_reuse.py,--database; --targets; --output-root,c30db2573ac68666df709cc5857377229fb20b4f6fdb43664c92b1b1e7760079
+scripts/gitskills_stratified_context_extract.py,--workspace; --database; --manifest; --sample,edd93cb372cef135d31f0d509c0deefa9b4b3d67787a5b33af5c8b9d7e7a1ba1
+scripts/gitskills_stratified_representatives.py,--workspace; --database; --sample,95ed426669c7135fcd0af244242cadbe055071097f3271c8df179834833bc8f7
+scripts/gitskills_stratified_scan.py,--context; --codeql; --workers; --threads; --max-groups; --resume,8e5f5d4aae1976761d9a7d6d7a85d3a1f5c8965ea52cd730d15d18363c73d0d2
+scripts/gitskills_structural_similarity.py,--database; --similarity; --pilot,00b2d887a94108ad664c2b740606c4bb4768a570f9157c9471de5213e8c33481
+scripts/gitskills_targeted_pair_security.py,--database; --search-dir; --codeql; --threads,e6a4ce3ce6660d8a77d66142f8ad920c2f2c287177c2b23c5ad5f52aa324901a
+scripts/enucc/rule_specific_review_benchmark.py,--archive; --output; --model; --ports; --workers-per-port; --ctx; --retry-errors; --dry-run,f513dc472edc9ae26f83c3e3283417c3b2bf8acf4cc1c4cf0177194f27919e8e
+scripts/enucc/aggregate_census.py,,c31fbd2a78c8fe83f3bfa514d74317e218f2734bb8dc579e9ca40bc1cb4c1c73
+scripts/enucc/gitskills_stratified_scan_enucc.py,--context; --sample; --codeql; --workers; --threads; --max-groups; --resume,da45c601dfa6a2e8d9a394c9c494c14776e027e75cbb9ce8b3e730b21861083d
+scripts/enucc/final_file_validation.py,--root; --final; --output; --sample-only,c14cf89c3a30e942f2c5ed590dd3088cdb3599198c5f2adb634923da06acbcf4
+scripts/enucc/gitskills_codeql_census_v2.py,--database; --stage; --output; --plan; --output; --scratch; --codeql; --start; --count; --workers; --threads; --output; --scratch; --codeql; --threads,9762e8f02651fa68e6ee848f5e9f41e79cb811c5dd22a22b4b23a2bdac052398
+scripts/enucc/gitskills_extension_scan_enucc_v2.py,--context; --sample; --codeql; --workers; --threads; --max-groups; --resume,c420eb534326117f1fb78236a116ef568f7d0b60be02b2832409afcac174e4ca
+scripts/enucc/review_case.py,,70b9d6af4a2f492aea99977f1b2c9701b79215463e878fda8842a95135d88f16
+scripts/enucc/deterministic_flagged_review.py,--evidence; --archive; --output,7acfc48ca668faf29c43e9e0a3ce68b1f53539c1188581687a1f437385bc2c7e
+scripts/enucc/aggregate_census_full.py,,6c768f100f6e4bc1604c1575ecc4cb90839c3f7e9eb5dd325e3a514585000694
+scripts/enucc/model_census_reuse.py,--root; --output,be5eba4f4adee191acf6031d8e5f7830caf49737db0f32584343c83e8752156f
+scripts/enucc/gitskills_context_consistency.py,--context; --scan; --output,3419e2dac75e21743ef8464b1623d75703eb98c83a305f26866183825e629661
+scripts/enucc/parallel_flagged_review.py,--evidence; --output; --model; --ctx; --port; --limit; --retry-errors; --start-ollama; --ports; --workers-per-port; --resume-from,7fc3f86e030dc15c174124a942fd6e51d492233081a09545893b95985b77aba2
+scripts/enucc/gitskills_codeql_diagnostic_audit.py,--scan; --context; --output,420903000018000d7accbdd11140ead794643a1ad7c91460ea4a318577318638
+scripts/enucc/final_gitskills_analysis.py,--root; --output; --extractor; --seeds-per-outcome; --candidates-per-seed; --skip-clones,758ba18085042de4fcb515001eb11c69789b02baa67454eee6880d226b87f40f
+scripts/enucc/gitskills_stratified_scan.py,--context; --codeql; --workers; --threads; --max-groups; --resume,8e5f5d4aae1976761d9a7d6d7a85d3a1f5c8965ea52cd730d15d18363c73d0d2
+scripts/enucc/gitskills_export_alert_evidence.py,--scan; --output,a524f734f103552fbddbf5cb987f87fd19bdd210c975b07a41fdcda8bb9e867c
+scripts/enucc/full_flagged_review.py,--root; --final; --output; --index-only; --shard-size,907074eee19a4d4ce063e5fe1c6ad4da633b42b797b324c0ee082992ed674ac9
+scripts/enucc/build_validation_packs.py,--root; --sample-dir; --database; --output,4f6fa7c05869d4d4ecb97c933809568789c55f200ec441310fa7053f35169d2e
+scripts/enucc/clone_similarity_pilot.py,--root; --output; --seeds-per-outcome; --candidates-per-seed,047f0cfc0c38ab19edc5afe677efa3fe24c65e6c68a04e2b9dcbd976e05abba8
+scripts/enucc/gitskills_codeql_census.py,--database; --stage; --output; --plan; --output; --scratch; --codeql; --start; --count; --workers; --threads,c0ce4f3ae21748f9b0c42e324834bdfbcb99152a32b6235d8dec0264fd40070f
+scripts/enucc/gitskills_python_census.py,--database; --output; --stage; --output; --workers; --batch-size; --max-batches; --scratch,c3a404cbdabc8ce7b7be476e8642c3fb1e8c1e8ca2f9e887334fc3f557fc8032
+scripts/enucc/extract_census_findings.py,--root; --through; --output,cb765eed29e82a3cb71c7e4864b409605f8f01d6b80f54674a4c1f304a44ca8c
+scripts/enucc/unattended_flagged_review.py,--evidence; --output; --model; --ctx; --port; --limit; --retry-errors; --start-ollama,833bdcdc5de2509dc6c2844d29165e0b513bc03806dc8003850d1471f47c55b8

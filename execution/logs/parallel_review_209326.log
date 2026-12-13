@@ -1,0 +1,17 @@
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+{"version":"0.40.21"}{"version":"0.40.21"}Imported/existing classified: 111; 16 concurrent requests
+Completed this run 25; classified total 133/17626; successful per hour 1602.0
+Completed this run 50; classified total 149/17626; successful per hour 1903.8
+Completed this run 75; classified total 173/17626; successful per hour 2433.6
+Completed this run 100; classified total 197/17626; successful per hour 2717.6
+Completed this run 125; classified total 219/17626; successful per hour 2743.0
+Completed this run 150; classified total 236/17626; successful per hour 2699.8
+Completed this run 175; classified total 259/17626; successful per hour 2892.5
+Completed this run 200; classified total 282/17626; successful per hour 3015.0
+Completed this run 225; classified total 306/17626; successful per hour 3082.3
+Completed this run 250; classified total 327/17626; successful per hour 3034.8
+Completed this run 275; classified total 348/17626; successful per hour 3057.3
+Completed this run 300; classified total 366/17626; successful per hour 3015.0
+Completed this run 325; classified total 385/17626; successful per hour 2948.9
+Completed this run 350; classified total 407/17626; successful per hour 3006.8
+[2026-12-10T20:07:37.468] error: *** JOB 209326 ON gpu02 CANCELLED AT 2026-12-10T20:07:37 DUE to SIGNAL Terminated ***

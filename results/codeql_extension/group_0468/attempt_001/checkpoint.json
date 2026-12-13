@@ -1,0 +1,59 @@
+{
+  "summary": {
+    "group": "group_0468",
+    "repository": "GeorgeDoors888/GB-Power-Market-JJ",
+    "artifact_path": "openclaw-skills/skills/antaeus001/wechat-official-account/SKILL.md",
+    "file_records": 3,
+    "representative_records": 1,
+    "other_target_records": 0,
+    "status": "completed",
+    "error": "",
+    "attempt": "attempt_001",
+    "create_seconds": 5.879,
+    "analyze_seconds": 13.084,
+    "coverage_scanned": 3,
+    "coverage_reported_total": 3,
+    "coverage_status": "full",
+    "alerts": 2,
+    "representative_alerts": 1,
+    "additional_target_alerts": 0,
+    "supporting_alerts": 1,
+    "unmapped_alerts": 0
+  },
+  "findings": [
+    {
+      "group": "group_0468",
+      "repository": "GeorgeDoors888/GB-Power-Market-JJ",
+      "artifact_path": "openclaw-skills/skills/antaeus001/wechat-official-account/SKILL.md",
+      "rule_id": "py/incomplete-url-substring-sanitization",
+      "uri": "scripts/publish_browser.py",
+      "start_line": 70,
+      "message": "The string [mp.weixin.qq.com](1) may be at an arbitrary position in the sanitized URL.",
+      "entry_name": "scripts/publish_browser.py",
+      "entry_sha": "2f0df617401631942a20560e25855f1d89c050a7",
+      "target_rank": "",
+      "reuse_group": "",
+      "scope": "supporting",
+      "sarif_result_index": 0,
+      "sarif_run_index": 0,
+      "attempt": "attempt_001"
+    },
+    {
+      "group": "group_0468",
+      "repository": "GeorgeDoors888/GB-Power-Market-JJ",
+      "artifact_path": "openclaw-skills/skills/antaeus001/wechat-official-account/SKILL.md",
+      "rule_id": "py/bad-tag-filter",
+      "uri": "scripts/page_analyzer.py",
+      "start_line": 32,
+      "message": "This regular expression does not match script end tags like </script >.",
+      "entry_name": "scripts/page_analyzer.py",
+      "entry_sha": "d1a9c5dcc9fbcc4c51aec8adef0f71e475c6ca43",
+      "target_rank": "507",
+      "reuse_group": "B",
+      "scope": "representative",
+      "sarif_result_index": 1,
+      "sarif_run_index": 0,
+      "attempt": "attempt_001"
+    }
+  ]
+}

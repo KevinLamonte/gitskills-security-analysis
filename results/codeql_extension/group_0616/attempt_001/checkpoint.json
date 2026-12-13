@@ -1,0 +1,42 @@
+{
+  "summary": {
+    "group": "group_0616",
+    "repository": "ShaishavMaisuria/research-paper-lifecycle-skills",
+    "artifact_path": "skills/find-papers/SKILL.md",
+    "file_records": 8,
+    "representative_records": 1,
+    "other_target_records": 0,
+    "status": "completed",
+    "error": "",
+    "attempt": "attempt_001",
+    "create_seconds": 6.246,
+    "analyze_seconds": 15.854,
+    "coverage_scanned": 8,
+    "coverage_reported_total": 8,
+    "coverage_status": "full",
+    "alerts": 1,
+    "representative_alerts": 1,
+    "additional_target_alerts": 0,
+    "supporting_alerts": 0,
+    "unmapped_alerts": 0
+  },
+  "findings": [
+    {
+      "group": "group_0616",
+      "repository": "ShaishavMaisuria/research-paper-lifecycle-skills",
+      "artifact_path": "skills/find-papers/SKILL.md",
+      "rule_id": "py/incomplete-url-substring-sanitization",
+      "uri": "scripts/citation_graph.py",
+      "start_line": 129,
+      "message": "The string [doi.org/](1) may be at an arbitrary position in the sanitized URL.",
+      "entry_name": "scripts/citation_graph.py",
+      "entry_sha": "bddd36a672c36f5557419b566d067b0f4a2be053",
+      "target_rank": "2",
+      "reuse_group": "A",
+      "scope": "representative",
+      "sarif_result_index": 0,
+      "sarif_run_index": 0,
+      "attempt": "attempt_001"
+    }
+  ]
+}

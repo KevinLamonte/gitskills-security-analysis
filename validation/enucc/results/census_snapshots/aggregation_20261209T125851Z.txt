@@ -1,0 +1,75 @@
+Summary files: 140
+Validated batches: 140
+Excluded batches: 0
+Distinct configurations: 1
+
+CONFIGURATION 1
+Metadata: {"audit_sha256": "420903000018000d7accbdd11140ead794643a1ad7c91460ea4a318577318638", "build_mode": "none", "codeql_version": "CodeQL command-line toolchain release 2.27.6.\nCopyright (C) 2019-2026 GitHub, Inc.\nUnpacked in: /users/40690964/gitskills/tools/codeql\n   Analysis results depend critically on separately distributed query and\n   extractor modules. To list modules that are visible to the toolchain,\n   use 'codeql resolve packs' and 'codeql resolve languages'.\n", "database": {"mtime_ns": 1796664882000000000, "path": "/mnt/scratch/users/40690964/gitskills/agent_skills_release.db", "size": 44388249600}, "plan_sha256": "1371dd4e9170b2cd1c2b7576866e151c027757cd94962a04d626613d2d1be7d3", "query_pack": "codeql/python-queries@1.9.2", "scanner_sha256": "c420eb534326117f1fb78236a116ef568f7d0b60be02b2832409afcac174e4ca", "script_sha256": "9762e8f02651fa68e6ee848f5e9f41e79cb811c5dd22a22b4b23a2bdac052398", "threads": 2, "workers": 4}
+Batches: 140
+Context outcomes: {'resolved': 68926, 'diagnostic_unresolved': 885, 'source_unresolved': 189}
+Context range: 33 70032
+Context gaps: []
+Context overlaps: []
+Unique hashes: 215113
+Duplicate records: 0
+Target outcomes: {'no_mapped_alert': 204251, 'flagged': 5935, 'unresolved': 4871, 'flagged_context_unresolved': 56}
+
+OVERALL RESULTS
+Total targets: 215113
+Resolved targets: 210186
+Unresolved context targets: 4927
+Flagged: 5935
+Flagged in unresolved contexts: 56
+All alert-positive targets: 5991
+Resolved alert-positive rate: 2.8237 %
+Observed alert-positive proportion: 2.785 %
+
+RESULTS BY REUSE GROUP
+
+Reuse group: A
+Outcomes: {'no_mapped_alert': 189242, 'flagged': 5444, 'unresolved': 4670, 'flagged_context_unresolved': 55}
+Total targets: 199411
+Resolved targets: 194686
+Unresolved context targets: 4725
+Flagged: 5444
+Flagged in unresolved contexts: 55
+All alert-positive targets: 5499
+Resolved alert-positive rate: 2.7963 %
+Observed alert-positive proportion: 2.7576 %
+
+Reuse group: B
+Outcomes: {'no_mapped_alert': 13617, 'flagged': 431, 'unresolved': 197, 'flagged_context_unresolved': 1}
+Total targets: 14246
+Resolved targets: 14048
+Unresolved context targets: 198
+Flagged: 431
+Flagged in unresolved contexts: 1
+All alert-positive targets: 432
+Resolved alert-positive rate: 3.0681 %
+Observed alert-positive proportion: 3.0324 %
+
+Reuse group: C
+Outcomes: {'no_mapped_alert': 1336, 'flagged': 60, 'unresolved': 4}
+Total targets: 1400
+Resolved targets: 1396
+Unresolved context targets: 4
+Flagged: 60
+Flagged in unresolved contexts: 0
+All alert-positive targets: 60
+Resolved alert-positive rate: 4.298 %
+Observed alert-positive proportion: 4.2857 %
+
+Reuse group: D
+Outcomes: {'no_mapped_alert': 56}
+Total targets: 56
+Resolved targets: 56
+Unresolved context targets: 0
+Flagged: 0
+Flagged in unresolved contexts: 0
+All alert-positive targets: 0
+Resolved alert-positive rate: 0.0 %
+Observed alert-positive proportion: 0.0 %
+
+GLOBAL DUPLICATE RECORDS: 0
+
+VALIDATION ERRORS:

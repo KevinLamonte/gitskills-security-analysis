@@ -1,0 +1,42 @@
+{
+  "summary": {
+    "group": "group_0804",
+    "repository": "jiayaoqijia/cryptoskill",
+    "artifact_path": "skills/exchanges/bitget-wallet/SKILL.md",
+    "file_records": 2,
+    "representative_records": 1,
+    "other_target_records": 0,
+    "status": "completed",
+    "error": "",
+    "attempt": "attempt_001",
+    "create_seconds": 5.297,
+    "analyze_seconds": 13.069,
+    "coverage_scanned": 2,
+    "coverage_reported_total": 2,
+    "coverage_status": "full",
+    "alerts": 1,
+    "representative_alerts": 1,
+    "additional_target_alerts": 0,
+    "supporting_alerts": 0,
+    "unmapped_alerts": 0
+  },
+  "findings": [
+    {
+      "group": "group_0804",
+      "repository": "jiayaoqijia/cryptoskill",
+      "artifact_path": "skills/exchanges/bitget-wallet/SKILL.md",
+      "rule_id": "py/weak-sensitive-data-hashing",
+      "uri": "scripts/bitget_api.py",
+      "start_line": 49,
+      "message": "[Sensitive data (password)](1) is used in a hashing algorithm (SHA256) that is insecure for password hashing, since it is not a computationally expensive hash function.\n[Sensitive data (password)](2) is used in a hashing algorithm (SHA256) that is insecure for password hashing, since it is not a computationally expensive hash function.\n[Sensitive data (password)](3) is used in a hashing algorithm (SHA256) that is insecure for password hashing, since it is not a computationally expensive hash function.",
+      "entry_name": "scripts/bitget_api.py",
+      "entry_sha": "ef77fc0d9ad259cb2ad143db3889217ebc1d57b7",
+      "target_rank": "530",
+      "reuse_group": "B",
+      "scope": "representative",
+      "sarif_result_index": 0,
+      "sarif_run_index": 0,
+      "attempt": "attempt_001"
+    }
+  ]
+}

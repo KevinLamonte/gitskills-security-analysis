@@ -1,0 +1,10 @@
+group,entry_name,entry_sha,syntax_error,diagnostics,extracted_notification,expected_notification
+group_121,scripts/brenda_queries.py,898ce19ef962e06d071c41aef38d975d770f64aa,True,py/diagnostics/extraction-warnings;py/diagnostics/syntax-error,True,True
+group_190,scripts/exam_generator.py,26315215ee0f59829e897fcf39db5e6f5034961b,True,py/diagnostics/extraction-warnings;py/diagnostics/syntax-error,True,True
+group_190,scripts/test_generator.py,39782f35abf18d103cebbc273718b20ebd8e0242,True,py/diagnostics/extraction-warnings;py/diagnostics/syntax-error,True,True
+group_234,scripts/validate_lecture.py,f27033704edaa719b5c84030d5ada35bbd373821,True,py/diagnostics/extraction-warnings;py/diagnostics/syntax-error,True,True
+group_263,hermes_importer.py,a08d9d1e0082ca6ef2e57697b8513f34f8aeb5d5,True,py/diagnostics/extraction-warnings;py/diagnostics/syntax-error,True,True
+group_263,memory_cleaner.py,97c4a21503a6e3e1d5a82c9212a98fc52bda7238,True,py/diagnostics/extraction-warnings;py/diagnostics/syntax-error,True,True
+group_263,openclaw_exporter.py,5666f039468675b302f78b0db3b7d3d31755963a,True,py/diagnostics/extraction-warnings;py/diagnostics/syntax-error,True,True
+group_263,openclaw_importer.py,8dcc9057839dd6179a56c7e987dc6d6e2fea4518,True,py/diagnostics/extraction-warnings;py/diagnostics/syntax-error,True,True
+group_263,shared_memory_controller.py,c0b26c1997d668994fd4b159672f9533bcac3a6d,True,py/diagnostics/extraction-warnings;py/diagnostics/syntax-error,True,True

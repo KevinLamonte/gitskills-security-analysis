@@ -1,0 +1,42 @@
+{
+  "summary": {
+    "group": "group_0553",
+    "repository": "LongLeo287/OmniClaw",
+    "artifact_path": "ecosystem/skills/awesome_openclaw_agents/SKILL.md",
+    "file_records": 7,
+    "representative_records": 1,
+    "other_target_records": 0,
+    "status": "completed",
+    "error": "",
+    "attempt": "attempt_001",
+    "create_seconds": 6.352,
+    "analyze_seconds": 12.39,
+    "coverage_scanned": 7,
+    "coverage_reported_total": 7,
+    "coverage_status": "full",
+    "alerts": 1,
+    "representative_alerts": 1,
+    "additional_target_alerts": 0,
+    "supporting_alerts": 0,
+    "unmapped_alerts": 0
+  },
+  "findings": [
+    {
+      "group": "group_0553",
+      "repository": "LongLeo287/OmniClaw",
+      "artifact_path": "ecosystem/skills/awesome_openclaw_agents/SKILL.md",
+      "rule_id": "py/flask-debug",
+      "uri": "app.py",
+      "start_line": 16,
+      "message": "A Flask app appears to be run in debug mode. This may allow an attacker to run arbitrary code through the debugger.",
+      "entry_name": "app.py",
+      "entry_sha": "f4d2d540a51891524b1c2a265828c8da5a9a86c3",
+      "target_rank": "125",
+      "reuse_group": "A",
+      "scope": "representative",
+      "sarif_result_index": 0,
+      "sarif_run_index": 0,
+      "attempt": "attempt_001"
+    }
+  ]
+}

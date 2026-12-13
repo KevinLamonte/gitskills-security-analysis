@@ -1,0 +1,6 @@
+skill_reuse_group,selected_python_hashes,flagged,no_mapped_alerts,incomplete,resolved,observed_alert_rate,distinct_linked_skill_hashes,distinct_linked_skill_contexts
+A,907,33,868,6,901,0.03662597114317425,797,797
+B,293,10,282,1,292,0.03424657534246575,251,251
+C,256,17,239,0,256,0.06640625,214,214
+D,22,0,22,0,22,0.0,8,8
+unlinked,22,0,20,2,20,0.0,0,0

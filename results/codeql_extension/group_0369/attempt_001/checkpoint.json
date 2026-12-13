@@ -1,0 +1,42 @@
+{
+  "summary": {
+    "group": "group_0369",
+    "repository": "CloreM-Fine/kimi-code-skill-adapters",
+    "artifact_path": "skills/kimi/cybersec-building-c2-infrastructure-with-sliver-framework/SKILL.md",
+    "file_records": 2,
+    "representative_records": 1,
+    "other_target_records": 0,
+    "status": "completed",
+    "error": "",
+    "attempt": "attempt_001",
+    "create_seconds": 6.481,
+    "analyze_seconds": 12.619,
+    "coverage_scanned": 2,
+    "coverage_reported_total": 2,
+    "coverage_status": "full",
+    "alerts": 1,
+    "representative_alerts": 1,
+    "additional_target_alerts": 0,
+    "supporting_alerts": 0,
+    "unmapped_alerts": 0
+  },
+  "findings": [
+    {
+      "group": "group_0369",
+      "repository": "CloreM-Fine/kimi-code-skill-adapters",
+      "artifact_path": "skills/kimi/cybersec-building-c2-infrastructure-with-sliver-framework/SKILL.md",
+      "rule_id": "py/insecure-protocol",
+      "uri": "scripts/process.py",
+      "start_line": 39,
+      "message": "Insecure SSL/TLS protocol version TLSv1 allowed by [call to ssl.create_default_context](1).\nInsecure SSL/TLS protocol version TLSv1_1 allowed by [call to ssl.create_default_context](1).",
+      "entry_name": "scripts/process.py",
+      "entry_sha": "239f4a60d6ffadcadc170941683c58d9547d5179",
+      "target_rank": "839",
+      "reuse_group": "C",
+      "scope": "representative",
+      "sarif_result_index": 0,
+      "sarif_run_index": 0,
+      "attempt": "attempt_001"
+    }
+  ]
+}

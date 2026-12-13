@@ -1,0 +1,22 @@
+﻿context,scope,rule_id,entry_name,entry_sha,uri,start_line,message,sarif_run_index,sarif_result_index
+context_001,target,py/clear-text-logging-sensitive-data,scripts/agent.py,3a5649380bb3deb84849048f76b929b0443fc1ae,scripts/agent.py,236,"This expression logs [sensitive data (password)](1) as clear text.
+This expression logs [sensitive data (password)](2) as clear text.",0,0
+context_002,target,py/clear-text-logging-sensitive-data,scripts/agent.py,11fb8be5695d6d4e23f6d54a79e9be0792fdcfc0,scripts/agent.py,237,"This expression logs [sensitive data (password)](1) as clear text.
+This expression logs [sensitive data (password)](2) as clear text.",0,0
+context_003,target,py/clear-text-logging-sensitive-data,scripts/agent.py,ab526a3ce56ab242c80bfa45e3f436e22128863a,scripts/agent.py,180,"This expression logs [sensitive data (password)](1) as clear text.
+This expression logs [sensitive data (password)](2) as clear text.
+This expression logs [sensitive data (password)](3) as clear text.",0,0
+context_003,target,py/insecure-protocol,scripts/agent.py,ab526a3ce56ab242c80bfa45e3f436e22128863a,scripts/agent.py,115,"Insecure SSL/TLS protocol version TLSv1 allowed by [call to ssl.create_default_context](1).
+Insecure SSL/TLS protocol version TLSv1_1 allowed by [call to ssl.create_default_context](1).",0,1
+context_004,target,py/clear-text-logging-sensitive-data,scripts/agent.py,fa18e1ee64c4f1d4b3c970ee4aeb1f3679906cab,scripts/agent.py,179,"This expression logs [sensitive data (password)](1) as clear text.
+This expression logs [sensitive data (password)](2) as clear text.
+This expression logs [sensitive data (password)](3) as clear text.",0,0
+context_004,target,py/insecure-protocol,scripts/agent.py,fa18e1ee64c4f1d4b3c970ee4aeb1f3679906cab,scripts/agent.py,114,"Insecure SSL/TLS protocol version TLSv1 allowed by [call to ssl.create_default_context](1).
+Insecure SSL/TLS protocol version TLSv1_1 allowed by [call to ssl.create_default_context](1).",0,1
+context_005,target,py/clear-text-logging-sensitive-data,scripts/agent.py,ce85866f9063a34972719e59e56e0d10f8c40b93,scripts/agent.py,181,"This expression logs [sensitive data (password)](1) as clear text.
+This expression logs [sensitive data (password)](2) as clear text.
+This expression logs [sensitive data (password)](3) as clear text.",0,0
+context_005,target,py/insecure-protocol,scripts/agent.py,ce85866f9063a34972719e59e56e0d10f8c40b93,scripts/agent.py,116,"Insecure SSL/TLS protocol version TLSv1 allowed by [call to ssl.create_default_context](1).
+Insecure SSL/TLS protocol version TLSv1_1 allowed by [call to ssl.create_default_context](1).",0,1
+context_006,target,py/clear-text-logging-sensitive-data,scripts/skill.py,42c257826db63d6ce4f744d2c9fa2f7b145c0c9a,scripts/skill.py,53,This expression logs [sensitive data (password)](1) as clear text.,0,0
+context_007,target,py/clear-text-logging-sensitive-data,scripts/skill.py,6775c337f384e497920eae67482ceef9b5019427,scripts/skill.py,53,This expression logs [sensitive data (password)](1) as clear text.,0,0

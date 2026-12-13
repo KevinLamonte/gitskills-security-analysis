@@ -1,0 +1,42 @@
+{
+  "summary": {
+    "group": "group_0815",
+    "repository": "jpolvora/cursor-reviewer-demo-project",
+    "artifact_path": ".agents/skills/fix-pr/SKILL.md",
+    "file_records": 1,
+    "representative_records": 1,
+    "other_target_records": 0,
+    "status": "completed",
+    "error": "",
+    "attempt": "attempt_001",
+    "create_seconds": 3.979,
+    "analyze_seconds": 9.317,
+    "coverage_scanned": 1,
+    "coverage_reported_total": 1,
+    "coverage_status": "full",
+    "alerts": 1,
+    "representative_alerts": 1,
+    "additional_target_alerts": 0,
+    "supporting_alerts": 0,
+    "unmapped_alerts": 0
+  },
+  "findings": [
+    {
+      "group": "group_0815",
+      "repository": "jpolvora/cursor-reviewer-demo-project",
+      "artifact_path": ".agents/skills/fix-pr/SKILL.md",
+      "rule_id": "py/incomplete-url-substring-sanitization",
+      "uri": "scripts/fix_pr_context.py",
+      "start_line": 90,
+      "message": "The string [github.com](1) may be at an arbitrary position in the sanitized URL.",
+      "entry_name": "scripts/fix_pr_context.py",
+      "entry_sha": "cf15c24730a93e69c14aae83ad4693ace5ce8c95",
+      "target_rank": "59",
+      "reuse_group": "A",
+      "scope": "representative",
+      "sarif_result_index": 0,
+      "sarif_run_index": 0,
+      "attempt": "attempt_001"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+{"version":"0.40.21"}{"version":"0.40.21"}{"version":"0.40.21"}{"version":"0.40.21"}Attempted 25/442; classified 25; elapsed 118s
+Attempted 50/442; classified 50; elapsed 206s
+Attempted 75/442; classified 75; elapsed 289s
+Attempted 100/442; classified 100; elapsed 351s
+Attempted 125/442; classified 125; elapsed 440s
+Attempted 150/442; classified 149; elapsed 522s
+Attempted 175/442; classified 174; elapsed 612s
+Attempted 200/442; classified 199; elapsed 693s
+<unknown>:103: SyntaxWarning: invalid escape sequence '\,'
+Attempted 225/442; classified 224; elapsed 763s
+Attempted 250/442; classified 249; elapsed 835s
+Attempted 275/442; classified 274; elapsed 922s
+Attempted 300/442; classified 299; elapsed 1009s
+Attempted 325/442; classified 324; elapsed 1089s
+Attempted 350/442; classified 349; elapsed 1188s
+Attempted 375/442; classified 374; elapsed 1271s
+Attempted 400/442; classified 399; elapsed 1354s
+Attempted 425/442; classified 424; elapsed 1433s
+{
+  "reference_is_AI_assisted_not_ground_truth": true,
+  "attempted": 442,
+  "classified": 441,
+  "total": 442,
+  "agreement_count": 196,
+  "agreement_among_classified": 0.4444444444444444,
+  "reference_label_counts": {
+    "false_positive": 179,
+    "inconclusive": 194,
+    "true_positive": 69
+  },
+  "matrix_reference_rows": {
+    "false_positive": {
+      "inconclusive": 172,
+      "false_positive": 7
+    },
+    "inconclusive": {
+      "inconclusive": 189,
+      "false_positive": 4,
+      "review_error": 1
+    },
+    "true_positive": {
+      "inconclusive": 69
+    }
+  },
+  "note": "Development comparison, not independent accuracy validation. Missing/error results are not classifications. No automatic population rollout."
+}

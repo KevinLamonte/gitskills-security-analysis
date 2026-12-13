@@ -1,0 +1,86 @@
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Context rows read: 100,000; planned file occurrences: 85,982
+Context rows read: 200,000; planned file occurrences: 169,039
+Context rows read: 300,000; planned file occurrences: 240,216
+Context rows read: 400,000; planned file occurrences: 314,685
+{
+  "database": {
+    "path": "/mnt/scratch/users/40690964/gitskills/agent_skills_release.db",
+    "size": 44388249600,
+    "mtime_ns": 1796664882000000000
+  },
+  "stage": {
+    "path": "/mnt/scratch/users/40690964/gitskills/codeql_population.sqlite",
+    "size": 3233361920,
+    "mtime_ns": 1796672712000000000
+  },
+  "stage_sha256": "101e3d92071ffb6734e9a97657283b4a09c818b241f0502380b659c406d14bb9",
+  "population": {
+    "A": 295206,
+    "B": 21000,
+    "C": 2107,
+    "D": 75
+  },
+  "verified": 317385,
+  "unverified": 1003,
+  "contexts": 103485,
+  "planned_file_occurrences": 350559,
+  "context_filter": "entry_type='file' AND lower(entry_name) LIKE '%.py'\nAND content IS NOT NULL AND length(content)>0 AND instr(content,char(0))=0\nAND substr(entry_name,1,2) <> '._' AND instr(entry_name,'/._')=0\nAND substr(entry_name,1,9) <> '__MACOSX/' AND instr(entry_name,'/__MACOSX/')=0",
+  "context_rows_read": 444407,
+  "missing_representatives": 0,
+  "ordering_seed": 49,
+  "script_sha256": "c0ce4f3ae21748f9b0c42e324834bdfbcb99152a32b6235d8dec0264fd40070f",
+  "plan_sha256": "1371dd4e9170b2cd1c2b7576866e151c027757cd94962a04d626613d2d1be7d3"
+}
+1/32 | group 1 | scanner_unresolved | 1/1 source files | 0 alerts
+2/32 | group 2 | scanner_unresolved | 1/1 source files | 0 alerts
+3/32 | group 3 | scanner_unresolved | 1/1 source files | 0 alerts
+4/32 | group 4 | scanner_unresolved | 1/1 source files | 0 alerts
+5/32 | group 5 | scanner_unresolved | 11/11 source files | 0 alerts
+6/32 | group 6 | scanner_unresolved | 2/2 source files | 0 alerts
+7/32 | group 7 | scanner_unresolved | 1/1 source files | 0 alerts
+8/32 | group 8 | scanner_unresolved | 3/3 source files | 0 alerts
+9/32 | group 9 | scanner_unresolved | 36/36 source files | 0 alerts
+10/32 | group 10 | scanner_unresolved | 2/2 source files | 0 alerts
+11/32 | group 11 | scanner_unresolved | 1/1 source files | 0 alerts
+12/32 | group 12 | scanner_unresolved | 6/6 source files | 0 alerts
+13/32 | group 13 | scanner_unresolved | 1/1 source files | 0 alerts
+14/32 | group 14 | scanner_unresolved | 1/1 source files | 0 alerts
+15/32 | group 15 | scanner_unresolved | 1/1 source files | 0 alerts
+16/32 | group 16 | scanner_unresolved | 1/1 source files | 0 alerts
+17/32 | group 17 | scanner_unresolved | 1/1 source files | 0 alerts
+18/32 | group 18 | scanner_unresolved | 1/1 source files | 0 alerts
+19/32 | group 19 | scanner_unresolved | 5/5 source files | 0 alerts
+20/32 | group 20 | scanner_unresolved | 1/1 source files | 0 alerts
+21/32 | group 21 | scanner_unresolved | 2/2 source files | 0 alerts
+22/32 | group 22 | scanner_unresolved | 16/16 source files | 0 alerts
+23/32 | group 23 | scanner_unresolved | 1/1 source files | 0 alerts
+24/32 | group 24 | scanner_unresolved | 5/5 source files | 0 alerts
+25/32 | group 25 | scanner_unresolved | 1/1 source files | 0 alerts
+26/32 | group 26 | scanner_unresolved | 1/1 source files | 0 alerts
+27/32 | group 27 | scanner_unresolved | 2/2 source files | 0 alerts
+28/32 | group 28 | scanner_unresolved | 4/4 source files | 0 alerts
+29/32 | group 29 | scanner_unresolved | 2/2 source files | 0 alerts
+30/32 | group 30 | scanner_unresolved | 1/1 source files | 0 alerts
+31/32 | group 31 | scanner_unresolved | 1/1 source files | 0 alerts
+32/32 | group 32 | scanner_unresolved | 1/1 source files | 0 alerts
+{
+  "context_range": [
+    1,
+    32
+  ],
+  "contexts": 32,
+  "context_status": {
+    "scanner_unresolved": 32
+  },
+  "targets": 111,
+  "target_status": {
+    "unresolved": 111
+  },
+  "file_occurrences": 115,
+  "verified_file_occurrences": 115,
+  "all_mapped_and_unmapped_alerts": 0,
+  "elapsed_seconds_this_invocation": 9.064,
+  "target_summary_sha256": "8ec16f7e568ef7034094cdda3961f0bd69ffdade2e2dcb4c23fb5a645e058c01",
+  "note": "Bounded contextual scan, not a random hash sample. Unresolved contexts are not negative outcomes. Source selection is first verified rowid; original sample may have used other locations."
+}

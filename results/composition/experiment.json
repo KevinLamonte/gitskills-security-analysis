@@ -1,0 +1,24 @@
+{
+  "database": "E:\\agent_skills_release.db",
+  "database_size": 44388249600,
+  "database_mtime_ns": 1793025641250769700,
+  "python": "3.12.4 (tags/v3.12.4:8e8a4ba, Jun  6 2024, 19:30:16) [MSC v.1940 64 bit (AMD64)]",
+  "sqlite": "3.45.3",
+  "expected_hashes": 1008,
+  "script_sha256": "03cc1d30947d4edeac95a95954d3911ae41cad09669de2a1137c8cbf4e6a2f4d",
+  "definition": "Exact SKILL.md recorded hash, complete composition flags in >=2 repositories; compare exact recorded file path and recorded hash sets, separately for .py files; only cross-repository location pairs.",
+  "limitations": [
+    "Metadata flags are not independently verified complete inventories; file content hashes are not recomputed.",
+    "Non-file entries are recorded but excluded from file comparisons. Reported sibling counts are retained for audit, not assumed equivalent to file counts.",
+    "Ambiguous or unverifiable file inventories excluded; zero comparable pairs not classified as identical.",
+    "Pair counts are not independent; report hash-level results separately. No claim about direction, actual usage, or security from hash differences alone.",
+    "Only composition-enriched subset; not a representative sample of all reused skills."
+  ],
+  "output_sha256": {
+    "context_inventories.csv": "cf4180f4a73b2dfe04a90f6e90c5781e155387c26cc5068d2cb471ddd89c3da7",
+    "queries.sql": "09aeb2d3ec99feddc0d1f90b21e7721fe71fe60a69cacc4f65a2c1e210cdfcb1",
+    "recorded_siblings.csv": "12af3d88dbb724abda655e72b53a29545225736f75c8ffc68c5f4c50f0c62d02",
+    "skill_composition_comparison.csv": "550816c73dda8144056d7281e52f0d2acfbf3ad78beddd428e42b34e7bb147ac",
+    "summary.json": "9f943809e8b1c58647e70af03bf0c05caca5a6b576f5eeea9e82880843496f4a"
+  }
+}

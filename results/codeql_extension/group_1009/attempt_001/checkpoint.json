@@ -1,0 +1,42 @@
+{
+  "summary": {
+    "group": "group_1009",
+    "repository": "yyrococo-dev/ai_news_monitor",
+    "artifact_path": "dev_skill/SKILL.md",
+    "file_records": 17,
+    "representative_records": 2,
+    "other_target_records": 0,
+    "status": "completed",
+    "error": "",
+    "attempt": "attempt_001",
+    "create_seconds": 4.543,
+    "analyze_seconds": 9.559,
+    "coverage_scanned": 17,
+    "coverage_reported_total": 17,
+    "coverage_status": "full",
+    "alerts": 1,
+    "representative_alerts": 1,
+    "additional_target_alerts": 0,
+    "supporting_alerts": 0,
+    "unmapped_alerts": 0
+  },
+  "findings": [
+    {
+      "group": "group_1009",
+      "repository": "yyrococo-dev/ai_news_monitor",
+      "artifact_path": "dev_skill/SKILL.md",
+      "rule_id": "py/stack-trace-exposure",
+      "uri": "hooks/webhook_listener.py",
+      "start_line": 131,
+      "message": "[Stack trace information](1) flows to this location and may be exposed to an external user.",
+      "entry_name": "hooks/webhook_listener.py",
+      "entry_sha": "3f407cb277f46644c2477261ada4a56de57bb21b",
+      "target_rank": "328",
+      "reuse_group": "A",
+      "scope": "representative",
+      "sarif_result_index": 0,
+      "sarif_run_index": 0,
+      "attempt": "attempt_001"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "eligible_skill_hashes": 1008,
+  "composition_flagged_locations": 2016,
+  "excluded_locations": 0,
+  "comparable_skill_hashes": 1008,
+  "hashes_with_any_different_file_inventory": 126,
+  "hashes_with_all_comparable_file_inventories_identical": 882,
+  "hashes_with_any_python_on_either_side": 74,
+  "hashes_with_any_different_python_inventory": 11,
+  "hashes_with_all_comparable_python_inventories_identical_and_python_present": 63,
+  "recorded_entry_types": {
+    "file": 5577,
+    "dir": 1387
+  },
+  "pair_counts": {
+    "cross_repository_context_pairs": 1008,
+    "identical_file_inventory_pairs": 882,
+    "different_file_inventory_pairs": 126,
+    "same_file_paths_different_hashes_pairs": 21,
+    "different_file_paths_pairs": 105,
+    "pairs_with_python_on_either_side": 74,
+    "identical_python_inventory_pairs_with_python": 63,
+    "different_python_inventory_pairs": 11,
+    "same_python_paths_different_hashes_pairs": 3,
+    "different_python_paths_pairs": 8
+  }
+}

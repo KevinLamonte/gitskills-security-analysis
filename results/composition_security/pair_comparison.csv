@@ -1,0 +1,12 @@
+﻿pair,skill_sha,left_context,right_context,left_status,right_status,left_python_files,right_python_files,left_alerts,right_alerts,left_rule_counts,right_rule_counts,comparison_status
+pair_001,168a1bfaf8b4d457a0f32ea477f6ab89b6017ab4,pair_001_left,pair_001_right,completed,no_recorded_python,1,0,0,,{},,one_sided_python_no_alerts_observed
+pair_002,3d0007ccbe2a8283ca91275448c641a1c13e6bfd,pair_002_left,pair_002_right,completed,completed,5,5,0,0,{},{},same_rule_counts
+pair_003,5925e0dbbeb9bc6ddce41391be08d8599429c513,pair_003_left,pair_003_right,no_recorded_python,completed,0,1,,0,,{},one_sided_python_no_alerts_observed
+pair_004,692340801bf854858ec1275846971f035e1effce,pair_004_left,pair_004_right,completed,completed,1,1,1,1,"{""py/clear-text-storage-sensitive-data"": 1}","{""py/clear-text-storage-sensitive-data"": 1}",same_rule_counts
+pair_005,89e4b5f7a459867cd21453632c12311f62369912,pair_005_left,pair_005_right,no_recorded_python,completed,0,3,,0,,{},one_sided_python_no_alerts_observed
+pair_006,9bb4d0080c7f79ed5b7883f6101d6092bbc6f3f4,pair_006_left,pair_006_right,no_recorded_python,completed,0,2,,0,,{},one_sided_python_no_alerts_observed
+pair_007,aeb41a1cfce08d30311779c6feccabd653f1dd86,pair_007_left,pair_007_right,completed,no_recorded_python,2,0,0,,{},,one_sided_python_no_alerts_observed
+pair_008,b0fbc284465148704bda1e858bfd52afebcd9d04,pair_008_left,pair_008_right,excluded_incomplete_source,excluded_incomplete_source,1,1,,,,,incomplete
+pair_009,c74554ae7c2da1fbf51e0a902b6fd0429119707c,pair_009_left,pair_009_right,completed,completed,2,2,0,0,{},{},same_rule_counts
+pair_010,d70e1f2f8f2262295f7bbee862f2cd987c808bc0,pair_010_left,pair_010_right,no_recorded_python,completed,0,2,,0,,{},one_sided_python_no_alerts_observed
+pair_011,f01cbbdc28129dafc6d62dbfabf2bc1b5ff33085,pair_011_left,pair_011_right,no_recorded_python,completed,0,1,,0,,{},one_sided_python_no_alerts_observed

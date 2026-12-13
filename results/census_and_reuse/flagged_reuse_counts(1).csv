@@ -1,0 +1,9 @@
+﻿entry_sha,example_path,rules,observed_scanned_repositories,observed_scanned_occurrences,eligible_dataset_repositories,eligible_dataset_occurrences,reuse_group,verified_source,match_status
+d8f60b01e877bcb5af457cbbc2fb7d4bac5ff55a,scripts/lib/log.py,"{""py/clear-text-logging-sensitive-data"": 1}",2,2,20,20,C,True,matched
+33bc02fb4b2f0bebb9e6006b15df11738528df2f,scripts/test_device_auth.py,"{""py/clear-text-logging-sensitive-data"": 2}",2,2,14,14,C,True,matched
+bf2903ad1c45b4c3713c87406b15e16bb638ec2c,scripts/watchlist.py,"{""py/incomplete-url-substring-sanitization"": 1}",2,2,7,7,B,True,matched
+11c47f4334088401d111232c4bea91c83d7ccf06,cli/commands/billing.py,"{""py/clear-text-logging-sensitive-data"": 1}",2,2,2,2,B,True,matched
+5feee0ea107a2f87d3d73449f925f5d2a0acb23f,serverless/server/lib/metrics.py,"{""py/clear-text-logging-sensitive-data"": 1}",2,2,2,2,B,True,matched
+71213abdf42dadc91fd3475f6703124562200d10,cli/commands/endpoints.py,"{""py/clear-text-logging-sensitive-data"": 2}",2,2,2,2,B,True,matched
+9ca0896f3a8e8289bf1d1e103f39068a834df729,cli/commands/misc.py,"{""py/clear-text-logging-sensitive-data"": 1}",2,2,2,2,B,True,matched
+dd6a87e63a1fb9c0f98ff45c10b780939403a1e3,cli/commands/keys.py,"{""py/clear-text-logging-sensitive-data"": 1}",2,2,2,2,B,True,matched

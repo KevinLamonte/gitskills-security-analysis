@@ -1,0 +1,42 @@
+{
+  "summary": {
+    "group": "group_0130",
+    "repository": "26zl/cybersec-toolkit",
+    "artifact_path": ".claude/skills/performing-post-quantum-cryptography-migration/SKILL.md",
+    "file_records": 1,
+    "representative_records": 1,
+    "other_target_records": 0,
+    "status": "completed",
+    "error": "",
+    "attempt": "attempt_001",
+    "create_seconds": 6.236,
+    "analyze_seconds": 13.896,
+    "coverage_scanned": 1,
+    "coverage_reported_total": 1,
+    "coverage_status": "full",
+    "alerts": 1,
+    "representative_alerts": 1,
+    "additional_target_alerts": 0,
+    "supporting_alerts": 0,
+    "unmapped_alerts": 0
+  },
+  "findings": [
+    {
+      "group": "group_0130",
+      "repository": "26zl/cybersec-toolkit",
+      "artifact_path": ".claude/skills/performing-post-quantum-cryptography-migration/SKILL.md",
+      "rule_id": "py/insecure-protocol",
+      "uri": "scripts/agent.py",
+      "start_line": 208,
+      "message": "Insecure SSL/TLS protocol version TLSv1 allowed by [call to ssl.create_default_context](1).\nInsecure SSL/TLS protocol version TLSv1_1 allowed by [call to ssl.create_default_context](1).",
+      "entry_name": "scripts/agent.py",
+      "entry_sha": "c90f55e353f54965998bdf800003b4c1f9cb5aa0",
+      "target_rank": "1029",
+      "reuse_group": "C",
+      "scope": "representative",
+      "sarif_result_index": 0,
+      "sarif_run_index": 0,
+      "attempt": "attempt_001"
+    }
+  ]
+}

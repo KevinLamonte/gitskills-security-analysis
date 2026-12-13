@@ -1,0 +1,14 @@
+reuse_group,status,hashes,alerts
+A,flagged,110260,841324
+A,no_alert,181967,0
+A,scan_error,1982,0
+A,unverified_source,997,0
+B,flagged,7224,54115
+B,no_alert,13695,0
+B,scan_error,75,0
+B,unverified_source,6,0
+C,flagged,805,4176
+C,no_alert,1300,0
+C,scan_error,2,0
+D,flagged,28,101
+D,no_alert,47,0

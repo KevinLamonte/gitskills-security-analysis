@@ -1,0 +1,38 @@
+{
+  "summary": {
+    "group": "group_108",
+    "repository": "AshminDhungana/AI-Skillkit",
+    "artifact_path": "scientific-skills/pacsomatic/SKILL.md",
+    "file_records": 2,
+    "representative_records": 1,
+    "other_target_records": 0,
+    "status": "completed",
+    "attempt": "attempt_001",
+    "create_seconds": 5.649,
+    "analyze_seconds": 11.752,
+    "alerts": 1,
+    "representative_alerts": 1,
+    "additional_target_alerts": 0,
+    "supporting_alerts": 0,
+    "unmapped_alerts": 0
+  },
+  "findings": [
+    {
+      "group": "group_108",
+      "repository": "AshminDhungana/AI-Skillkit",
+      "artifact_path": "scientific-skills/pacsomatic/SKILL.md",
+      "rule_id": "py/clear-text-logging-sensitive-data",
+      "uri": "scripts/run_pacsomatic.py",
+      "start_line": 40,
+      "message": "This expression logs [sensitive data (private)](1) as clear text.",
+      "entry_name": "scripts/run_pacsomatic.py",
+      "entry_sha": "54d69d879641963039d389ad5fdeae66ad91ac5a",
+      "target_rank": "171",
+      "reuse_group": "B",
+      "scope": "representative",
+      "sarif_result_index": 0,
+      "sarif_run_index": 0,
+      "attempt": "attempt_001"
+    }
+  ]
+}

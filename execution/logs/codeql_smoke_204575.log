@@ -1,0 +1,18 @@
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+{
+  "passed": true,
+  "extracted": 1,
+  "expected": 1,
+  "coverage": [
+    [
+      "1",
+      "1"
+    ]
+  ],
+  "issues": {},
+  "unmapped": [],
+  "version": "CodeQL command-line toolchain release 2.27.6.\nCopyright (C) 2019-2026 GitHub, Inc.\nUnpacked in: /users/40690964/gitskills/tools/codeql\n   Analysis results depend critically on separately distributed query and\n   extractor modules. To list modules that are visible to the toolchain,\n   use 'codeql resolve packs' and 'codeql resolve languages'.\n",
+  "pack": "codeql/python-queries@1.9.2",
+  "script_sha256": "9762e8f02651fa68e6ee848f5e9f41e79cb811c5dd22a22b4b23a2bdac052398",
+  "sarif_sha256": "5531f58ad0bfc3ea4a9a090eda19c9aee6d9436ed479b3de4b98db16608431d3"
+}

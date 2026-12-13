@@ -1,0 +1,34 @@
+{
+  "summary": {
+    "context": "context_007",
+    "repository": "modbender/skill-library-mcp",
+    "artifact_path": "data/agent-metaverse/SKILL.md",
+    "filename": "scripts/skill.py",
+    "entry_sha": "6775c337f384e497920eae67482ceef9b5019427",
+    "status": "completed",
+    "error": "",
+    "eligible_files": 1,
+    "verified_files": 1,
+    "create_seconds": 4.451,
+    "analyze_seconds": 9.345,
+    "coverage_scanned": 1,
+    "coverage_total": 1,
+    "target_alerts": 1,
+    "supporting_alerts": 0,
+    "unmapped_alerts": 0
+  },
+  "findings": [
+    {
+      "context": "context_007",
+      "scope": "target",
+      "rule_id": "py/clear-text-logging-sensitive-data",
+      "entry_name": "scripts/skill.py",
+      "entry_sha": "6775c337f384e497920eae67482ceef9b5019427",
+      "uri": "scripts/skill.py",
+      "start_line": 53,
+      "message": "This expression logs [sensitive data (password)](1) as clear text.",
+      "sarif_run_index": 0,
+      "sarif_result_index": 0
+    }
+  ]
+}

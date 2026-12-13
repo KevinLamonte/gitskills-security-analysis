@@ -1,0 +1,74 @@
+{
+  "stage_sha256": "150f440d787c61264b6fd290e3733bdb7dbd27b642d27e08901ba71a7c6970ad",
+  "stage_metadata": {
+    "database": "E:\\agent_skills_release.db",
+    "database_size": 44388249600,
+    "database_mtime_ns": 1793025641250769700,
+    "population": {
+      "A": 295206,
+      "B": 21000,
+      "C": 2107,
+      "D": 75
+    },
+    "eligible_occurrences": 444407,
+    "verified_hashes": 317385,
+    "unverified_hashes": 1003,
+    "rejected_candidate_attempts": 1045,
+    "filter": "entry_type = 'file'\nAND LOWER(entry_name) LIKE '%.py'\nAND entry_sha IS NOT NULL AND TRIM(entry_sha) != ''\nAND content_fetched = 1\nAND content IS NOT NULL AND LENGTH(content) > 0\nAND entry_size > 0\nAND INSTR(entry_name, '__MACOSX') = 0\nAND entry_name NOT GLOB '._*'\nAND entry_name NOT GLOB '*/._*'\nAND INSTR(content, CHAR(0)) = 0",
+    "frame_sql": "SELECT entry_sha, COUNT(*), COUNT(DISTINCT repo_full_name)\nFROM artifact_siblings WHERE entry_type = 'file'\nAND LOWER(entry_name) LIKE '%.py'\nAND entry_sha IS NOT NULL AND TRIM(entry_sha) != ''\nAND content_fetched = 1\nAND content IS NOT NULL AND LENGTH(content) > 0\nAND entry_size > 0\nAND INSTR(entry_name, '__MACOSX') = 0\nAND entry_name NOT GLOB '._*'\nAND entry_name NOT GLOB '*/._*'\nAND INSTR(content, CHAR(0)) = 0 GROUP BY entry_sha ORDER BY entry_sha",
+    "source_sql": "SELECT _rowid_, entry_sha, repo_full_name, artifact_path,\nentry_name, entry_size, content FROM artifact_siblings WHERE entry_type = 'file'\nAND LOWER(entry_name) LIKE '%.py'\nAND entry_sha IS NOT NULL AND TRIM(entry_sha) != ''\nAND content_fetched = 1\nAND content IS NOT NULL AND LENGTH(content) > 0\nAND entry_size > 0\nAND INSTR(entry_name, '__MACOSX') = 0\nAND entry_name NOT GLOB '._*'\nAND entry_name NOT GLOB '*/._*'\nAND INSTR(content, CHAR(0)) = 0 ORDER BY _rowid_",
+    "source_selection": "first valid source by SQLite rowid; no replacement hashes",
+    "script_sha256": "c3a404cbdabc8ce7b7be476e8642c3fb1e8c1e8ca2f9e887334fc3f557fc8032",
+    "python": "3.12.4 (tags/v3.12.4:8e8a4ba, Jun  6 2024, 19:30:16) [MSC v.1940 64 bit (AMD64)]",
+    "sqlite": "3.45.3",
+    "created": "2026-12-07T15:51:39.626968+00:00"
+  },
+  "bandit": "1.9.4",
+  "python": "3.12.4 (tags/v3.12.4:8e8a4ba, Jun  6 2024, 19:30:16) [MSC v.1940 64 bit (AMD64)]",
+  "packages": [
+    [
+      "PyYAML",
+      "6.0.4"
+    ],
+    [
+      "Pygments",
+      "2.21.0"
+    ],
+    [
+      "bandit",
+      "1.9.4"
+    ],
+    [
+      "colorama",
+      "0.4.6"
+    ],
+    [
+      "markdown-it-py",
+      "4.3.0"
+    ],
+    [
+      "mdurl",
+      "0.1.2"
+    ],
+    [
+      "pip",
+      "24.0"
+    ],
+    [
+      "rich",
+      "15.0.0"
+    ],
+    [
+      "stevedore",
+      "5.10.0"
+    ]
+  ],
+  "script_sha256": "c3a404cbdabc8ce7b7be476e8642c3fb1e8c1e8ca2f9e887334fc3f557fc8032",
+  "batch_size": 250,
+  "options": [
+    "--ignore-nosec",
+    "--exit-zero",
+    "all default tests; no severity/confidence filtering"
+  ],
+  "source_unit": "one verified byte-identical file per eligible hash; no inter-file context"
+}

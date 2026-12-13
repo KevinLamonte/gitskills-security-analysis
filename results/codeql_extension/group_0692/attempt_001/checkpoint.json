@@ -1,0 +1,42 @@
+{
+  "summary": {
+    "group": "group_0692",
+    "repository": "avnish-dna/presentation-skills",
+    "artifact_path": "render-tufte-chart/SKILL.md",
+    "file_records": 8,
+    "representative_records": 1,
+    "other_target_records": 0,
+    "status": "completed",
+    "error": "",
+    "attempt": "attempt_001",
+    "create_seconds": 6.134,
+    "analyze_seconds": 12.392,
+    "coverage_scanned": 8,
+    "coverage_reported_total": 8,
+    "coverage_status": "full",
+    "alerts": 1,
+    "representative_alerts": 1,
+    "additional_target_alerts": 0,
+    "supporting_alerts": 0,
+    "unmapped_alerts": 0
+  },
+  "findings": [
+    {
+      "group": "group_0692",
+      "repository": "avnish-dna/presentation-skills",
+      "artifact_path": "render-tufte-chart/SKILL.md",
+      "rule_id": "py/clear-text-storage-sensitive-data",
+      "uri": "scripts/small_multiples.py",
+      "start_line": 132,
+      "message": "This expression stores [sensitive data (secret)](1) as clear text.\nThis expression stores [sensitive data (secret)](2) as clear text.",
+      "entry_name": "scripts/small_multiples.py",
+      "entry_sha": "3e16c169e9a4c256e5b9d65e8f40179887ecc1d8",
+      "target_rank": "694",
+      "reuse_group": "B",
+      "scope": "representative",
+      "sarif_result_index": 0,
+      "sarif_run_index": 0,
+      "attempt": "attempt_001"
+    }
+  ]
+}

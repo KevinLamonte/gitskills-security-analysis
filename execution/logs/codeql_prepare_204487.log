@@ -1,0 +1,16 @@
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Rebuilding original eligible hash population...
+Population verified: {'A': 295206, 'B': 21000, 'C': 2107, 'D': 75}
+Selecting first byte-size and Git-blob-verified source by SQLite rowid...
+Read 50,000 eligible occurrences | verified 41,762/318,388 hashes
+Read 100,000 eligible occurrences | verified 81,901/318,388 hashes
+Read 150,000 eligible occurrences | verified 120,847/318,388 hashes
+Read 200,000 eligible occurrences | verified 158,291/318,388 hashes
+Read 250,000 eligible occurrences | verified 189,450/318,388 hashes
+Read 300,000 eligible occurrences | verified 221,959/318,388 hashes
+Read 350,000 eligible occurrences | verified 254,679/318,388 hashes
+Read 400,000 eligible occurrences | verified 287,721/318,388 hashes
+Prepared: /mnt/scratch/users/40690964/gitskills/codeql_population.sqlite
+Verified: 317,385 | unavailable: 1,003
+Size: 3,233,361,920 bytes
+SHA256: 101e3d92071ffb6734e9a97657283b4a09c818b241f0502380b659c406d14bb9

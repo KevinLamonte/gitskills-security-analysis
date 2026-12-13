@@ -1,0 +1,13 @@
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Traceback (most recent call last):
+  File "/users/40690964/gitskills/scripts/gitskills_python_census.py", line 322, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "/users/40690964/gitskills/scripts/gitskills_python_census.py", line 320, in main
+    scan(args.stage,args.output,args.workers,args.batch_size,args.max_batches,args.scratch)
+  File "/users/40690964/gitskills/scripts/gitskills_python_census.py", line 232, in scan
+    scan_locked(stage,out,workers,batch_size,max_batches,scratch,evidence)
+  File "/users/40690964/gitskills/scripts/gitskills_python_census.py", line 240, in scan_locked
+    meta=json.loads(src.execute("SELECT value FROM metadata WHERE key='experiment'").fetchone()[0])
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: metadata

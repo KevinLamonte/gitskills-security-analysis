@@ -1,0 +1,140 @@
+{
+  "status": "completed",
+  "files": 8818,
+  "alerts": 17626,
+  "counts": {
+    "unresolved": 15691,
+    "counterevidence_candidate": 1322,
+    "risk_pattern_observed": 613
+  },
+  "by_context": {
+    "resolved": {
+      "unresolved": 15560,
+      "counterevidence_candidate": 1314,
+      "risk_pattern_observed": 608
+    },
+    "diagnostic_unresolved": {
+      "unresolved": 131,
+      "counterevidence_candidate": 8,
+      "risk_pattern_observed": 5
+    }
+  },
+  "by_rule": {
+    "py/clear-text-logging-sensitive-data": {
+      "unresolved": 5908,
+      "counterevidence_candidate": 848
+    },
+    "py/incomplete-url-substring-sanitization": {
+      "unresolved": 3291,
+      "counterevidence_candidate": 331
+    },
+    "py/stack-trace-exposure": {
+      "unresolved": 949
+    },
+    "py/bad-tag-filter": {
+      "unresolved": 519
+    },
+    "py/redos": {
+      "unresolved": 347
+    },
+    "py/overly-large-range": {
+      "unresolved": 440
+    },
+    "py/weak-sensitive-data-hashing": {
+      "unresolved": 392
+    },
+    "py/full-ssrf": {
+      "unresolved": 57
+    },
+    "py/cookie-injection": {
+      "unresolved": 5
+    },
+    "py/path-injection": {
+      "unresolved": 2221
+    },
+    "py/clear-text-storage-sensitive-data": {
+      "unresolved": 867,
+      "counterevidence_candidate": 143
+    },
+    "py/command-line-injection": {
+      "unresolved": 100,
+      "risk_pattern_observed": 16
+    },
+    "py/insecure-temporary-file": {
+      "risk_pattern_observed": 262,
+      "unresolved": 31
+    },
+    "py/flask-debug": {
+      "risk_pattern_observed": 103,
+      "unresolved": 1
+    },
+    "py/insecure-protocol": {
+      "unresolved": 184
+    },
+    "py/url-redirection": {
+      "unresolved": 22
+    },
+    "py/http-response-splitting": {
+      "unresolved": 73
+    },
+    "py/polynomial-redos": {
+      "unresolved": 91
+    },
+    "py/bind-socket-all-network-interfaces": {
+      "risk_pattern_observed": 97,
+      "unresolved": 23
+    },
+    "py/paramiko-missing-host-key-validation": {
+      "risk_pattern_observed": 128,
+      "unresolved": 18
+    },
+    "py/weak-cryptographic-algorithm": {
+      "unresolved": 60
+    },
+    "py/sql-injection": {
+      "unresolved": 20
+    },
+    "py/regex-injection": {
+      "unresolved": 6
+    },
+    "py/reflective-xss": {
+      "unresolved": 49
+    },
+    "py/xml-bomb": {
+      "unresolved": 4
+    },
+    "py/csrf-protection-disabled": {
+      "unresolved": 1
+    },
+    "py/insecure-default-protocol": {
+      "unresolved": 4
+    },
+    "py/code-injection": {
+      "risk_pattern_observed": 5
+    },
+    "py/template-injection": {
+      "unresolved": 4
+    },
+    "py/unsafe-deserialization": {
+      "risk_pattern_observed": 2,
+      "unresolved": 2
+    },
+    "py/incomplete-hostname-regexp": {
+      "unresolved": 2
+    }
+  },
+  "source_parse_issues": {
+    "IndentationError": 3,
+    "SyntaxError": 44
+  },
+  "source_sha256": "b6171a6571de2e1afa5ac96cab48236b80eac76bb2483c73b662f575225660cb",
+  "script_sha256": "7acfc48ca668faf29c43e9e0a3ce68b1f53539c1188581687a1f437385bc2c7e",
+  "parser_sha256": "833bdcdc5de2509dc6c2844d29165e0b513bc03806dc8003850d1471f47c55b8",
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:27:36) [GCC 11.2.0]",
+  "output_sha256": {
+    "alert_evidence.csv": "8b8bbbc1421cf00ded32eb306b8c76240495a6debc9fa6df279f6ab839b31e81",
+    "file_evidence.csv": "845dd3f56be2e58666086d06463bc18d19e0afee0ce04b13bcf8442969756d87",
+    "rule_summary.csv": "4d83c7922fa4faa58172b7a2205f0dd3946183c650828ee91307a59b6ec4b211"
+  },
+  "note": "Syntax evidence triage only; no automatic TP/FP labels. Risk patterns do not establish exploitability; counterevidence candidates do not demonstrate non-applicability. Imported API links are syntactic, not runtime name resolution. Source packs were originally Git-blob verified; AST parses reconstructed numbered text. Unmatched and omitted context recorded. No source executed."
+}

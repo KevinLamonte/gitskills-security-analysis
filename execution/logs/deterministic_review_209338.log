@@ -1,0 +1,177 @@
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Processed 521/17626 alerts; {'unresolved': 478, 'counterevidence_candidate': 31, 'risk_pattern_observed': 12}
+Processed 1017/17626 alerts; {'unresolved': 915, 'counterevidence_candidate': 75, 'risk_pattern_observed': 27}
+Processed 1544/17626 alerts; {'unresolved': 1383, 'counterevidence_candidate': 117, 'risk_pattern_observed': 44}
+Processed 2008/17626 alerts; {'unresolved': 1774, 'counterevidence_candidate': 161, 'risk_pattern_observed': 73}
+Processed 2527/17626 alerts; {'unresolved': 2215, 'counterevidence_candidate': 207, 'risk_pattern_observed': 105}
+Processed 3013/17626 alerts; {'unresolved': 2652, 'counterevidence_candidate': 245, 'risk_pattern_observed': 116}
+Processed 3523/17626 alerts; {'unresolved': 3106, 'counterevidence_candidate': 287, 'risk_pattern_observed': 130}
+Processed 4154/17626 alerts; {'unresolved': 3682, 'counterevidence_candidate': 330, 'risk_pattern_observed': 142}
+Processed 4723/17626 alerts; {'unresolved': 4188, 'counterevidence_candidate': 368, 'risk_pattern_observed': 167}
+Processed 5190/17626 alerts; {'unresolved': 4606, 'counterevidence_candidate': 399, 'risk_pattern_observed': 185}
+Processed 5694/17626 alerts; {'unresolved': 5078, 'counterevidence_candidate': 416, 'risk_pattern_observed': 200}
+Processed 6141/17626 alerts; {'unresolved': 5488, 'counterevidence_candidate': 446, 'risk_pattern_observed': 207}
+Processed 6606/17626 alerts; {'unresolved': 5899, 'counterevidence_candidate': 477, 'risk_pattern_observed': 230}
+Processed 7103/17626 alerts; {'unresolved': 6329, 'counterevidence_candidate': 521, 'risk_pattern_observed': 253}
+Processed 7599/17626 alerts; {'unresolved': 6776, 'counterevidence_candidate': 552, 'risk_pattern_observed': 271}
+Processed 8076/17626 alerts; {'unresolved': 7191, 'counterevidence_candidate': 601, 'risk_pattern_observed': 284}
+Processed 8651/17626 alerts; {'unresolved': 7729, 'counterevidence_candidate': 630, 'risk_pattern_observed': 292}
+Processed 9108/17626 alerts; {'unresolved': 8128, 'counterevidence_candidate': 677, 'risk_pattern_observed': 303}
+Processed 9628/17626 alerts; {'unresolved': 8577, 'counterevidence_candidate': 731, 'risk_pattern_observed': 320}
+Processed 10130/17626 alerts; {'unresolved': 9056, 'counterevidence_candidate': 747, 'risk_pattern_observed': 327}
+Processed 10587/17626 alerts; {'unresolved': 9448, 'counterevidence_candidate': 790, 'risk_pattern_observed': 349}
+Processed 11122/17626 alerts; {'unresolved': 9921, 'counterevidence_candidate': 828, 'risk_pattern_observed': 373}
+Processed 11611/17626 alerts; {'unresolved': 10351, 'counterevidence_candidate': 867, 'risk_pattern_observed': 393}
+Processed 12078/17626 alerts; {'unresolved': 10767, 'counterevidence_candidate': 898, 'risk_pattern_observed': 413}
+Processed 12594/17626 alerts; {'unresolved': 11230, 'counterevidence_candidate': 931, 'risk_pattern_observed': 433}
+Processed 13077/17626 alerts; {'unresolved': 11655, 'counterevidence_candidate': 975, 'risk_pattern_observed': 447}
+Processed 13575/17626 alerts; {'unresolved': 12091, 'counterevidence_candidate': 1018, 'risk_pattern_observed': 466}
+Processed 14068/17626 alerts; {'unresolved': 12518, 'counterevidence_candidate': 1054, 'risk_pattern_observed': 496}
+Processed 14541/17626 alerts; {'unresolved': 12929, 'counterevidence_candidate': 1095, 'risk_pattern_observed': 517}
+Processed 15024/17626 alerts; {'unresolved': 13353, 'counterevidence_candidate': 1138, 'risk_pattern_observed': 533}
+Processed 15529/17626 alerts; {'unresolved': 13810, 'counterevidence_candidate': 1179, 'risk_pattern_observed': 540}
+Processed 16034/17626 alerts; {'unresolved': 14270, 'counterevidence_candidate': 1206, 'risk_pattern_observed': 558}
+Processed 16528/17626 alerts; {'unresolved': 14723, 'counterevidence_candidate': 1235, 'risk_pattern_observed': 570}
+Processed 17030/17626 alerts; {'unresolved': 15168, 'counterevidence_candidate': 1272, 'risk_pattern_observed': 590}
+Processed 17482/17626 alerts; {'unresolved': 15560, 'counterevidence_candidate': 1314, 'risk_pattern_observed': 608}
+Processed 17626/17626 alerts; {'unresolved': 15691, 'counterevidence_candidate': 1322, 'risk_pattern_observed': 613}
+{
+  "status": "completed",
+  "files": 8818,
+  "alerts": 17626,
+  "counts": {
+    "unresolved": 15691,
+    "counterevidence_candidate": 1322,
+    "risk_pattern_observed": 613
+  },
+  "by_context": {
+    "resolved": {
+      "unresolved": 15560,
+      "counterevidence_candidate": 1314,
+      "risk_pattern_observed": 608
+    },
+    "diagnostic_unresolved": {
+      "unresolved": 131,
+      "counterevidence_candidate": 8,
+      "risk_pattern_observed": 5
+    }
+  },
+  "by_rule": {
+    "py/clear-text-logging-sensitive-data": {
+      "unresolved": 5908,
+      "counterevidence_candidate": 848
+    },
+    "py/incomplete-url-substring-sanitization": {
+      "unresolved": 3291,
+      "counterevidence_candidate": 331
+    },
+    "py/stack-trace-exposure": {
+      "unresolved": 949
+    },
+    "py/bad-tag-filter": {
+      "unresolved": 519
+    },
+    "py/redos": {
+      "unresolved": 347
+    },
+    "py/overly-large-range": {
+      "unresolved": 440
+    },
+    "py/weak-sensitive-data-hashing": {
+      "unresolved": 392
+    },
+    "py/full-ssrf": {
+      "unresolved": 57
+    },
+    "py/cookie-injection": {
+      "unresolved": 5
+    },
+    "py/path-injection": {
+      "unresolved": 2221
+    },
+    "py/clear-text-storage-sensitive-data": {
+      "unresolved": 867,
+      "counterevidence_candidate": 143
+    },
+    "py/command-line-injection": {
+      "unresolved": 100,
+      "risk_pattern_observed": 16
+    },
+    "py/insecure-temporary-file": {
+      "risk_pattern_observed": 262,
+      "unresolved": 31
+    },
+    "py/flask-debug": {
+      "risk_pattern_observed": 103,
+      "unresolved": 1
+    },
+    "py/insecure-protocol": {
+      "unresolved": 184
+    },
+    "py/url-redirection": {
+      "unresolved": 22
+    },
+    "py/http-response-splitting": {
+      "unresolved": 73
+    },
+    "py/polynomial-redos": {
+      "unresolved": 91
+    },
+    "py/bind-socket-all-network-interfaces": {
+      "risk_pattern_observed": 97,
+      "unresolved": 23
+    },
+    "py/paramiko-missing-host-key-validation": {
+      "risk_pattern_observed": 128,
+      "unresolved": 18
+    },
+    "py/weak-cryptographic-algorithm": {
+      "unresolved": 60
+    },
+    "py/sql-injection": {
+      "unresolved": 20
+    },
+    "py/regex-injection": {
+      "unresolved": 6
+    },
+    "py/reflective-xss": {
+      "unresolved": 49
+    },
+    "py/xml-bomb": {
+      "unresolved": 4
+    },
+    "py/csrf-protection-disabled": {
+      "unresolved": 1
+    },
+    "py/insecure-default-protocol": {
+      "unresolved": 4
+    },
+    "py/code-injection": {
+      "risk_pattern_observed": 5
+    },
+    "py/template-injection": {
+      "unresolved": 4
+    },
+    "py/unsafe-deserialization": {
+      "risk_pattern_observed": 2,
+      "unresolved": 2
+    },
+    "py/incomplete-hostname-regexp": {
+      "unresolved": 2
+    }
+  },
+  "source_parse_issues": {
+    "IndentationError": 3,
+    "SyntaxError": 44
+  },
+  "source_sha256": "b6171a6571de2e1afa5ac96cab48236b80eac76bb2483c73b662f575225660cb",
+  "script_sha256": "7acfc48ca668faf29c43e9e0a3ce68b1f53539c1188581687a1f437385bc2c7e",
+  "parser_sha256": "833bdcdc5de2509dc6c2844d29165e0b513bc03806dc8003850d1471f47c55b8",
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:27:36) [GCC 11.2.0]",
+  "output_sha256": {
+    "alert_evidence.csv": "8b8bbbc1421cf00ded32eb306b8c76240495a6debc9fa6df279f6ab839b31e81",
+    "file_evidence.csv": "845dd3f56be2e58666086d06463bc18d19e0afee0ce04b13bcf8442969756d87",
+    "rule_summary.csv": "4d83c7922fa4faa58172b7a2205f0dd3946183c650828ee91307a59b6ec4b211"
+  },
+  "note": "Syntax evidence triage only; no automatic TP/FP labels. Risk patterns do not establish exploitability; counterevidence candidates do not demonstrate non-applicability. Imported API links are syntactic, not runtime name resolution. Source packs were originally Git-blob verified; AST parses reconstructed numbered text. Unmatched and omitted context recorded. No source executed."
+}

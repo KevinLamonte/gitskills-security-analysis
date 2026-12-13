@@ -1,0 +1,26 @@
+{
+  "database": "E:\\agent_skills_release.db",
+  "database_size": 44388249600,
+  "database_mtime_ns": 1793025641250769700,
+  "search_dir": "E:\\GitSkillsResearch\\modified_copy_analysis\\flagged_family_search_20261207T131028_972204Z",
+  "search_metadata_sha256": "2bd6d6c320fab687b74f3dd71c65089647ded5a514ca84a389c5f8efbe064cf6",
+  "search_outputs": {
+    "anchor_summary.csv": "057e5c8afbb7f592c17434450eae5723f037a991411b2e481f5e76a1d463d0e0",
+    "candidate_similarity.csv": "e35d643abb7bac27aeb1d96a7c338985b7dfc109caf751f2c2da2567a2383441",
+    "rejected_records.csv": "ae9abf30492c404ac33c45795418f728568fb4889e6133c17d1e315d97ac4352"
+  },
+  "original_findings_sha256": "72de0f262c806872d418e4a749c6db1a01ae4fdcd1156aa11fa45e7fe623cee2",
+  "script_sha256": "e6a4ce3ce6660d8a77d66142f8ad920c2f2c287177c2b23c5ad5f52aa324901a",
+  "scanner_sha256": "27a261cf6b77d0c35bb0aae2aaac1853287e2be4f24938e618b245a012c359bb",
+  "search_script_sha256": "e207382dd80e5dda00338604618c2d8bce6db0e2aff4c2a8db3a1451ba638ed5",
+  "python": "3.12.4 (tags/v3.12.4:8e8a4ba, Jun  6 2024, 19:30:16) [MSC v.1940 64 bit (AMD64)]",
+  "codeql_version": "CodeQL command-line toolchain release 2.27.6.\nCopyright (C) 2019-2026 GitHub, Inc.\nUnpacked in: E:\\Tools\\codeql\n   Analysis results depend critically on separately distributed query and\n   extractor modules. To list modules that are visible to the toolchain,\n   use 'codeql resolve packs' and 'codeql resolve languages'.\n",
+  "query_pack": "codeql/python-queries@1.9.2",
+  "threads": 2,
+  "filter": "entry_type='file' AND lower(entry_name) LIKE '%.py'\nAND content IS NOT NULL AND length(content)>0 AND instr(content,char(0))=0\nAND substr(entry_name,1,2) <> '._' AND instr(entry_name,'/._')=0\nAND substr(entry_name,1,9) <> '__MACOSX/' AND instr(entry_name,'/__MACOSX/')=0",
+  "build_mode": "none",
+  "pairs": 4,
+  "designated_contexts": 7,
+  "selection": "All scored pairs from alert-conditioned search; no threshold applied",
+  "note": "Context and code both may differ; no direction, causal or vulnerability prevalence inference. Reproduction compares rule counts, not individual alert identity."
+}

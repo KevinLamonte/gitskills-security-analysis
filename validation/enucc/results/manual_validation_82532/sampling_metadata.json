@@ -1,0 +1,26 @@
+{
+  "snapshot_through_context": 82532,
+  "seed": 49,
+  "source_sha256": "3694f98e72a5c159c260a3b2d080fba3ac155b7d16ee68b4155854b092918577",
+  "sampling_unit": "individual SARIF alert",
+  "population_alerts": 14039,
+  "population_targets": 6986,
+  "stratum_populations": {
+    "high_logging": 5341,
+    "high_url": 2902,
+    "high_storage": 755,
+    "high_other": 3575,
+    "critical": 157,
+    "medium": 1309
+  },
+  "allocation": {
+    "high_logging": 30,
+    "high_url": 20,
+    "high_storage": 15,
+    "high_other": 15,
+    "critical": 10,
+    "medium": 10
+  },
+  "sample_size": 100,
+  "unique_sample_targets": 99
+}

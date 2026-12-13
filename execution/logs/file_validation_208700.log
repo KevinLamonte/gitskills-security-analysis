@@ -1,0 +1,45 @@
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+{
+  "status": "sampled",
+  "seed": 49,
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:27:36) [GCC 11.2.0]",
+  "sampling_method": "stratified SRS without replacement; sorted hashes, Python Random.sample per A/B/C, shuffled presentation order",
+  "population_files": {
+    "A": 8014,
+    "B": 633,
+    "C": 95
+  },
+  "sample_files": {
+    "A": 120,
+    "B": 60,
+    "C": 60
+  },
+  "sample_alerts": 442,
+  "sample_alerts_by_group": {
+    "B": 100,
+    "C": 105,
+    "A": 237
+  },
+  "source_hashes": {
+    "models/resolved_targets.csv": "51b7c26768c839c10a473bb96c1bb04dca8b39043640112b7c8a687a72cae45a",
+    "cwe/census_findings.csv": "c532e4d16a701e1e12d57efcf8ca5ae5b12e6a8b30fb419b5a5083e50045bb35",
+    "cwe/findings_validation.json": "d6ad33fc9affe1d9965f9474f838270d3f57017af9b7afe70b72f45d74351adc"
+  },
+  "sample_sha256": "e776c2bffb3ead614a512092280d76822d9337413483a5eabf19e4b471710a24",
+  "alerts_sha256": "27b139153bfca5ad3d9af0f0059f9ebcdd6df942352cd25537424fad828b1a0e",
+  "script_sha256": "c14cf89c3a30e942f2c5ed590dd3088cdb3599198c5f2adb634923da06acbcf4"
+}
+Prepared 20/240 files
+Prepared 40/240 files
+Prepared 60/240 files
+Prepared 80/240 files
+Prepared 100/240 files
+Prepared 120/240 files
+Prepared 140/240 files
+Prepared 160/240 files
+Prepared 180/240 files
+Prepared 200/240 files
+Prepared 220/240 files
+Prepared 240/240 files
+Evidence archive: /users/40690964/gitskills/results/final_file_validation.zip
+SUCCESS: /users/40690964/gitskills/results/final_file_validation

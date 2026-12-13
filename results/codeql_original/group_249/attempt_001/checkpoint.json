@@ -1,0 +1,55 @@
+{
+  "summary": {
+    "group": "group_249",
+    "repository": "iveevi/orion",
+    "artifact_path": "home/.claude/skills/papers-please/SKILL.md",
+    "file_records": 1,
+    "representative_records": 1,
+    "other_target_records": 0,
+    "status": "completed",
+    "attempt": "attempt_001",
+    "create_seconds": 5.831,
+    "analyze_seconds": 12.381,
+    "alerts": 2,
+    "representative_alerts": 2,
+    "additional_target_alerts": 0,
+    "supporting_alerts": 0,
+    "unmapped_alerts": 0
+  },
+  "findings": [
+    {
+      "group": "group_249",
+      "repository": "iveevi/orion",
+      "artifact_path": "home/.claude/skills/papers-please/SKILL.md",
+      "rule_id": "py/incomplete-url-substring-sanitization",
+      "uri": "add.py",
+      "start_line": 186,
+      "message": "The string [arxiv.org](1) may be at an arbitrary position in the sanitized URL.",
+      "entry_name": "add.py",
+      "entry_sha": "1127c17b4cee2244f49e3f12716a3f37429ad28b",
+      "target_rank": "47",
+      "reuse_group": "A",
+      "scope": "representative",
+      "sarif_result_index": 0,
+      "sarif_run_index": 0,
+      "attempt": "attempt_001"
+    },
+    {
+      "group": "group_249",
+      "repository": "iveevi/orion",
+      "artifact_path": "home/.claude/skills/papers-please/SKILL.md",
+      "rule_id": "py/incomplete-url-substring-sanitization",
+      "uri": "add.py",
+      "start_line": 194,
+      "message": "The string [doi.org/](1) may be at an arbitrary position in the sanitized URL.",
+      "entry_name": "add.py",
+      "entry_sha": "1127c17b4cee2244f49e3f12716a3f37429ad28b",
+      "target_rank": "47",
+      "reuse_group": "A",
+      "scope": "representative",
+      "sarif_result_index": 1,
+      "sarif_run_index": 0,
+      "attempt": "attempt_001"
+    }
+  ]
+}

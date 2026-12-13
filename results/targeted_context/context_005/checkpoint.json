@@ -1,0 +1,46 @@
+{
+  "summary": {
+    "context": "context_005",
+    "repository": "Razor25000/CybersecuritySkills",
+    "artifact_path": "skills/implementing-saml-sso-with-okta/SKILL.md",
+    "filename": "scripts/agent.py",
+    "entry_sha": "ce85866f9063a34972719e59e56e0d10f8c40b93",
+    "status": "completed",
+    "error": "",
+    "eligible_files": 2,
+    "verified_files": 2,
+    "create_seconds": 4.549,
+    "analyze_seconds": 9.517,
+    "coverage_scanned": 2,
+    "coverage_total": 2,
+    "target_alerts": 2,
+    "supporting_alerts": 0,
+    "unmapped_alerts": 0
+  },
+  "findings": [
+    {
+      "context": "context_005",
+      "scope": "target",
+      "rule_id": "py/clear-text-logging-sensitive-data",
+      "entry_name": "scripts/agent.py",
+      "entry_sha": "ce85866f9063a34972719e59e56e0d10f8c40b93",
+      "uri": "scripts/agent.py",
+      "start_line": 181,
+      "message": "This expression logs [sensitive data (password)](1) as clear text.\nThis expression logs [sensitive data (password)](2) as clear text.\nThis expression logs [sensitive data (password)](3) as clear text.",
+      "sarif_run_index": 0,
+      "sarif_result_index": 0
+    },
+    {
+      "context": "context_005",
+      "scope": "target",
+      "rule_id": "py/insecure-protocol",
+      "entry_name": "scripts/agent.py",
+      "entry_sha": "ce85866f9063a34972719e59e56e0d10f8c40b93",
+      "uri": "scripts/agent.py",
+      "start_line": 116,
+      "message": "Insecure SSL/TLS protocol version TLSv1 allowed by [call to ssl.create_default_context](1).\nInsecure SSL/TLS protocol version TLSv1_1 allowed by [call to ssl.create_default_context](1).",
+      "sarif_run_index": 0,
+      "sarif_result_index": 1
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+threshold,pairs,distinct_targets,observed_components,mixed_outcome_components,largest_component,both_flagged,neither_flagged,discordant,different_rule_sets
+0.7,616,730,140,6,26,266,332,18,19
+0.8,556,657,127,6,26,249,289,18,18
+0.9,491,583,118,4,26,220,264,7,7
+0.95,387,466,103,1,26,193,192,2,2

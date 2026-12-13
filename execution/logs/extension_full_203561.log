@@ -1,0 +1,1888 @@
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Intermediate databases removed: 0
+Batch progress: completed=20, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1634M  51200M  76800M           39167    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 20/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0021 | completed | alerts: 0 | 
+group_0022 | completed | alerts: 0 | 
+group_0023 | completed | alerts: 0 | 
+group_0024 | completed | alerts: 0 | 
+group_0025 | completed | alerts: 0 | 
+group_0026 | completed | alerts: 0 | 
+group_0028 | completed | alerts: 0 | 
+group_0027 | completed | alerts: 0 | 
+group_0029 | completed | alerts: 0 | 
+group_0031 | completed | alerts: 0 | 
+group_0032 | completed | alerts: 0 | 
+group_0030 | completed | alerts: 0 | 
+group_0034 | completed | alerts: 0 | 
+group_0033 | completed | alerts: 0 | 
+group_0035 | completed | alerts: 0 | 
+group_0036 | completed | alerts: 0 | 
+group_0037 | completed | alerts: 0 | 
+group_0039 | completed | alerts: 0 | 
+group_0040 | completed | alerts: 0 | 
+group_0038 | completed | alerts: 0 | 
+
+Completed groups: 40/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 964
+Alert occurrences: 4
+Invocation elapsed seconds: 106.12
+Stratum A | flagged: 0 | no mapped alerts: 3 | incomplete: 372
+Stratum B | flagged: 0 | no mapped alerts: 13 | incomplete: 362
+Stratum C | flagged: 0 | no mapped alerts: 28 | incomplete: 347
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=40, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1637M  51200M  76800M           39465    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 40/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0043 | completed | alerts: 1 | 
+group_0041 | completed | alerts: 0 | 
+group_0042 | completed | alerts: 0 | 
+group_0044 | completed | alerts: 0 | 
+group_0046 | completed | alerts: 0 | 
+group_0047 | completed | alerts: 0 | 
+group_0048 | completed | alerts: 0 | 
+group_0045 | completed | alerts: 3 | 
+group_0049 | completed | alerts: 0 | 
+group_0051 | completed | alerts: 0 | 
+group_0050 | completed | alerts: 2 | 
+group_0052 | completed | alerts: 3 | 
+group_0054 | completed | alerts: 0 | 
+group_0053 | completed | alerts: 0 | 
+group_0055 | completed | alerts: 0 | 
+group_0056 | completed | alerts: 0 | 
+group_0057 | completed | alerts: 0 | 
+group_0058 | completed | alerts: 0 | 
+group_0059 | completed | alerts: 0 | 
+group_0060 | completed | alerts: 0 | 
+
+Completed groups: 60/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 944
+Alert occurrences: 13
+Invocation elapsed seconds: 94.51
+Stratum A | flagged: 0 | no mapped alerts: 3 | incomplete: 372
+Stratum B | flagged: 0 | no mapped alerts: 14 | incomplete: 361
+Stratum C | flagged: 4 | no mapped alerts: 44 | incomplete: 327
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=60, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1639M  51200M  76800M           39679    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 60/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0064 | completed | alerts: 0 | 
+group_0061 | completed | alerts: 0 | 
+group_0063 | completed | alerts: 0 | 
+group_0062 | completed | alerts: 0 | 
+group_0068 | completed | alerts: 0 | 
+group_0067 | completed | alerts: 0 | 
+group_0066 | completed | alerts: 0 | 
+group_0065 | completed | alerts: 0 | 
+group_0069 | completed | alerts: 0 | 
+group_0070 | completed | alerts: 0 | 
+group_0072 | completed | alerts: 0 | 
+group_0071 | completed | alerts: 0 | 
+group_0073 | completed | alerts: 0 | 
+group_0075 | completed | alerts: 0 | 
+group_0076 | completed | alerts: 0 | 
+group_0074 | completed | alerts: 0 | 
+group_0077 | completed | alerts: 0 | 
+group_0078 | completed | alerts: 0 | 
+group_0080 | completed | alerts: 0 | 
+group_0079 | completed | alerts: 0 | 
+
+Completed groups: 80/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 924
+Alert occurrences: 13
+Invocation elapsed seconds: 90.87
+Stratum A | flagged: 0 | no mapped alerts: 3 | incomplete: 372
+Stratum B | flagged: 0 | no mapped alerts: 15 | incomplete: 360
+Stratum C | flagged: 4 | no mapped alerts: 64 | incomplete: 307
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=80, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1641M  51200M  76800M           39890    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 80/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0082 | completed | alerts: 0 | 
+group_0083 | completed | alerts: 0 | 
+group_0081 | completed | alerts: 0 | 
+group_0084 | completed | alerts: 2 | 
+group_0086 | completed | alerts: 0 | 
+group_0085 | completed | alerts: 0 | 
+group_0087 | completed | alerts: 0 | 
+group_0088 | completed | alerts: 0 | 
+group_0089 | completed | alerts: 0 | 
+group_0090 | completed | alerts: 0 | 
+group_0091 | completed | alerts: 0 | 
+group_0092 | completed | alerts: 0 | 
+group_0095 | completed | alerts: 2 | 
+group_0093 | completed | alerts: 0 | 
+group_0094 | completed | alerts: 0 | 
+group_0096 | completed | alerts: 0 | 
+group_0098 | completed | alerts: 0 | 
+group_0097 | completed | alerts: 0 | 
+group_0099 | completed | alerts: 0 | 
+group_0100 | completed | alerts: 0 | 
+
+Completed groups: 100/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 904
+Alert occurrences: 17
+Invocation elapsed seconds: 89.97
+Stratum A | flagged: 0 | no mapped alerts: 3 | incomplete: 372
+Stratum B | flagged: 0 | no mapped alerts: 15 | incomplete: 360
+Stratum C | flagged: 6 | no mapped alerts: 83 | incomplete: 286
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=100, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1643M  51200M  76800M           40100    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 100/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0101 | completed | alerts: 0 | 
+group_0103 | completed | alerts: 2 | 
+group_0104 | completed | alerts: 0 | 
+group_0102 | completed | alerts: 0 | 
+group_0106 | completed | alerts: 0 | 
+group_0105 | completed | alerts: 0 | 
+group_0107 | completed | alerts: 1 | 
+group_0108 | completed | alerts: 0 | 
+group_0109 | completed | alerts: 0 | 
+group_0111 | completed | alerts: 0 | 
+group_0112 | completed | alerts: 0 | 
+group_0110 | completed | alerts: 0 | 
+group_0114 | completed | alerts: 0 | 
+group_0116 | completed | alerts: 0 | 
+group_0115 | completed | alerts: 0 | 
+group_0113 | completed | alerts: 2 | 
+group_0117 | completed | alerts: 0 | 
+group_0118 | completed | alerts: 0 | 
+group_0120 | completed | alerts: 0 | 
+group_0119 | completed | alerts: 1 | 
+
+Completed groups: 120/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 884
+Alert occurrences: 23
+Invocation elapsed seconds: 95.84
+Stratum A | flagged: 0 | no mapped alerts: 3 | incomplete: 372
+Stratum B | flagged: 0 | no mapped alerts: 16 | incomplete: 359
+Stratum C | flagged: 10 | no mapped alerts: 99 | incomplete: 266
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=120, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1645M  51200M  76800M           40314    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 120/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0123 | completed | alerts: 0 | 
+group_0121 | completed | alerts: 0 | 
+group_0124 | completed | alerts: 0 | 
+group_0122 | completed | alerts: 0 | 
+group_0125 | completed | alerts: 0 | 
+group_0127 | completed | alerts: 0 | 
+group_0128 | completed | alerts: 0 | 
+group_0126 | completed | alerts: 0 | 
+group_0129 | completed | alerts: 0 | 
+group_0132 | completed | alerts: 0 | 
+group_0131 | completed | alerts: 0 | 
+group_0130 | completed | alerts: 1 | 
+group_0133 | completed | alerts: 0 | 
+group_0135 | completed | alerts: 0 | 
+group_0134 | completed | alerts: 0 | 
+group_0136 | completed | alerts: 2 | 
+group_0137 | completed | alerts: 0 | 
+group_0139 | completed | alerts: 0 | 
+group_0140 | completed | alerts: 0 | 
+group_0138 | completed | alerts: 0 | 
+
+Completed groups: 140/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 864
+Alert occurrences: 26
+Invocation elapsed seconds: 101.69
+Stratum A | flagged: 0 | no mapped alerts: 3 | incomplete: 372
+Stratum B | flagged: 0 | no mapped alerts: 17 | incomplete: 358
+Stratum C | flagged: 12 | no mapped alerts: 117 | incomplete: 246
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=140, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1647M  51200M  76800M           40527    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 140/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0142 | completed | alerts: 0 | 
+group_0143 | completed | alerts: 0 | 
+group_0141 | completed | alerts: 0 | 
+group_0144 | completed | alerts: 1 | 
+group_0145 | completed | alerts: 0 | 
+group_0146 | completed | alerts: 1 | 
+group_0148 | completed | alerts: 0 | 
+group_0147 | completed | alerts: 1 | 
+group_0150 | completed | alerts: 0 | 
+group_0151 | completed | alerts: 0 | 
+group_0152 | completed | alerts: 0 | 
+group_0149 | completed | alerts: 0 | 
+group_0155 | completed | alerts: 0 | 
+group_0153 | completed | alerts: 0 | 
+group_0154 | completed | alerts: 0 | 
+group_0156 | completed | alerts: 0 | 
+group_0158 | completed | alerts: 0 | 
+group_0159 | completed | alerts: 0 | 
+group_0157 | completed | alerts: 0 | 
+group_0160 | completed | alerts: 0 | 
+
+Completed groups: 160/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 844
+Alert occurrences: 29
+Invocation elapsed seconds: 92.06
+Stratum A | flagged: 0 | no mapped alerts: 4 | incomplete: 371
+Stratum B | flagged: 0 | no mapped alerts: 20 | incomplete: 355
+Stratum C | flagged: 14 | no mapped alerts: 145 | incomplete: 216
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=160, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1651M  51200M  76800M           40903    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 160/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0162 | completed | alerts: 0 | 
+group_0161 | completed | alerts: 0 | 
+group_0163 | completed | alerts: 0 | 
+group_0164 | completed | alerts: 2 | 
+group_0165 | completed | alerts: 0 | 
+group_0166 | completed | alerts: 0 | 
+group_0168 | completed | alerts: 3 | 
+group_0167 | completed | alerts: 0 | 
+group_0170 | completed | alerts: 0 | 
+group_0172 | completed | alerts: 0 | 
+group_0169 | completed | alerts: 9 | 
+group_0171 | completed | alerts: 0 | 
+group_0173 | completed | alerts: 0 | 
+group_0174 | completed | alerts: 0 | 
+group_0175 | completed | alerts: 0 | 
+group_0176 | completed | alerts: 0 | 
+group_0177 | completed | alerts: 0 | 
+group_0178 | completed | alerts: 0 | 
+group_0179 | completed | alerts: 0 | 
+group_0180 | completed | alerts: 0 | 
+
+Completed groups: 180/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 824
+Alert occurrences: 43
+Invocation elapsed seconds: 100.65
+Stratum A | flagged: 0 | no mapped alerts: 6 | incomplete: 369
+Stratum B | flagged: 0 | no mapped alerts: 25 | incomplete: 350
+Stratum C | flagged: 14 | no mapped alerts: 164 | incomplete: 197
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=180, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1655M  51200M  76800M           41317    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 180/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0183 | completed | alerts: 0 | 
+group_0181 | completed | alerts: 0 | 
+group_0184 | completed | alerts: 0 | 
+group_0182 | completed | alerts: 0 | 
+group_0186 | completed | alerts: 0 | 
+group_0185 | completed | alerts: 0 | 
+group_0187 | completed | alerts: 2 | 
+group_0188 | completed | alerts: 0 | 
+group_0189 | completed | alerts: 0 | 
+group_0190 | completed | alerts: 0 | 
+group_0191 | completed | alerts: 0 | 
+group_0192 | completed | alerts: 0 | 
+group_0195 | completed | alerts: 0 | 
+group_0193 | completed | alerts: 0 | 
+group_0194 | completed | alerts: 0 | 
+group_0196 | completed | alerts: 0 | 
+group_0199 | completed | alerts: 0 | 
+group_0198 | completed | alerts: 0 | 
+group_0197 | completed | alerts: 0 | 
+group_0200 | completed | alerts: 0 | 
+
+Completed groups: 200/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 804
+Alert occurrences: 45
+Invocation elapsed seconds: 111.55
+Stratum A | flagged: 0 | no mapped alerts: 7 | incomplete: 368
+Stratum B | flagged: 0 | no mapped alerts: 29 | incomplete: 346
+Stratum C | flagged: 15 | no mapped alerts: 191 | incomplete: 169
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=200, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1660M  51200M  76800M           41711    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 200/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0201 | completed | alerts: 0 | 
+group_0202 | completed | alerts: 0 | 
+group_0203 | completed | alerts: 0 | 
+group_0204 | completed | alerts: 0 | 
+group_0206 | completed | alerts: 0 | 
+group_0208 | completed | alerts: 0 | 
+group_0205 | completed | alerts: 0 | 
+group_0207 | completed | alerts: 0 | 
+group_0209 | completed | alerts: 0 | 
+group_0210 | completed | alerts: 0 | 
+group_0211 | completed | alerts: 0 | 
+group_0212 | completed | alerts: 2 | 
+group_0213 | completed | alerts: 0 | 
+group_0214 | completed | alerts: 0 | 
+group_0215 | completed | alerts: 0 | 
+group_0216 | completed | alerts: 0 | 
+group_0217 | completed | alerts: 1 | 
+group_0218 | completed | alerts: 0 | 
+group_0220 | completed | alerts: 0 | 
+group_0219 | completed | alerts: 0 | 
+
+Completed groups: 220/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 784
+Alert occurrences: 48
+Invocation elapsed seconds: 102.97
+Stratum A | flagged: 0 | no mapped alerts: 14 | incomplete: 361
+Stratum B | flagged: 0 | no mapped alerts: 33 | incomplete: 342
+Stratum C | flagged: 15 | no mapped alerts: 202 | incomplete: 158
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=220, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1665M  51200M  76800M           42189    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 220/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0224 | completed | alerts: 0 | 
+group_0221 | completed | alerts: 0 | 
+group_0222 | completed | alerts: 0 | 
+group_0223 | completed | alerts: 2 | 
+group_0225 | completed | alerts: 0 | 
+group_0226 | completed | alerts: 0 | 
+group_0227 | completed | alerts: 0 | 
+group_0228 | completed | alerts: 0 | 
+group_0229 | completed | alerts: 0 | 
+group_0232 | completed | alerts: 0 | 
+group_0231 | completed | alerts: 0 | 
+group_0230 | completed | alerts: 0 | 
+group_0233 | completed | alerts: 0 | 
+group_0236 | completed | alerts: 0 | 
+group_0234 | completed | alerts: 0 | 
+group_0235 | completed | alerts: 2 | 
+group_0237 | completed | alerts: 0 | 
+group_0239 | completed | alerts: 0 | 
+group_0238 | completed | alerts: 0 | 
+group_0240 | completed | alerts: 0 | 
+
+Completed groups: 240/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 764
+Alert occurrences: 52
+Invocation elapsed seconds: 104.26
+Stratum A | flagged: 0 | no mapped alerts: 16 | incomplete: 359
+Stratum B | flagged: 0 | no mapped alerts: 36 | incomplete: 339
+Stratum C | flagged: 15 | no mapped alerts: 222 | incomplete: 138
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=240, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1668M  51200M  76800M           42475    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 240/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0241 | completed | alerts: 0 | 
+group_0242 | completed | alerts: 0 | 
+group_0244 | completed | alerts: 0 | 
+group_0243 | completed | alerts: 0 | 
+group_0247 | completed | alerts: 0 | 
+group_0245 | completed | alerts: 0 | 
+group_0248 | completed | alerts: 0 | 
+group_0246 | completed | alerts: 0 | 
+group_0251 | completed | alerts: 1 | 
+group_0250 | completed | alerts: 0 | 
+group_0249 | completed | alerts: 0 | 
+group_0252 | completed | alerts: 0 | 
+group_0254 | completed | alerts: 0 | 
+group_0256 | completed | alerts: 0 | 
+group_0253 | completed | alerts: 0 | 
+group_0255 | completed | alerts: 0 | 
+group_0257 | completed | alerts: 0 | 
+group_0258 | completed | alerts: 0 | 
+group_0260 | completed | alerts: 0 | 
+group_0259 | completed | alerts: 0 | 
+
+Completed groups: 260/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 744
+Alert occurrences: 53
+Invocation elapsed seconds: 99.97
+Stratum A | flagged: 0 | no mapped alerts: 18 | incomplete: 357
+Stratum B | flagged: 0 | no mapped alerts: 40 | incomplete: 335
+Stratum C | flagged: 15 | no mapped alerts: 257 | incomplete: 103
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=260, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1673M  51200M  76800M           42903    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 260/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0264 | completed | alerts: 3 | 
+group_0261 | completed | alerts: 0 | 
+group_0263 | completed | alerts: 0 | 
+group_0262 | completed | alerts: 0 | 
+group_0265 | completed | alerts: 0 | 
+group_0267 | completed | alerts: 0 | 
+group_0266 | completed | alerts: 0 | 
+group_0268 | completed | alerts: 0 | 
+group_0270 | completed | alerts: 0 | 
+group_0271 | completed | alerts: 0 | 
+group_0269 | completed | alerts: 0 | 
+group_0272 | completed | alerts: 0 | 
+group_0273 | completed | alerts: 0 | 
+group_0274 | completed | alerts: 0 | 
+group_0275 | completed | alerts: 0 | 
+group_0276 | completed | alerts: 0 | 
+group_0278 | completed | alerts: 0 | 
+group_0277 | completed | alerts: 0 | 
+group_0279 | completed | alerts: 0 | 
+group_0280 | completed | alerts: 1 | 
+
+Completed groups: 280/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 724
+Alert occurrences: 57
+Invocation elapsed seconds: 96.46
+Stratum A | flagged: 0 | no mapped alerts: 19 | incomplete: 356
+Stratum B | flagged: 0 | no mapped alerts: 46 | incomplete: 329
+Stratum C | flagged: 16 | no mapped alerts: 271 | incomplete: 88
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=280, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1676M  51200M  76800M           43241    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 280/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0282 | completed | alerts: 0 | 
+group_0283 | completed | alerts: 0 | 
+group_0284 | completed | alerts: 0 | 
+group_0281 | completed | alerts: 2 | 
+group_0286 | completed | alerts: 0 | 
+group_0285 | completed | alerts: 0 | 
+group_0287 | completed | alerts: 1 | 
+group_0288 | completed | alerts: 0 | 
+group_0289 | completed | alerts: 0 | 
+group_0291 | completed | alerts: 0 | 
+group_0290 | completed | alerts: 0 | 
+group_0292 | completed | alerts: 0 | 
+group_0293 | completed | alerts: 0 | 
+group_0295 | completed | alerts: 0 | 
+group_0296 | completed | alerts: 0 | 
+group_0294 | completed | alerts: 6 | 
+group_0297 | completed | alerts: 0 | 
+group_0298 | completed | alerts: 0 | 
+group_0299 | completed | alerts: 0 | 
+group_0300 | completed | alerts: 0 | 
+
+Completed groups: 300/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 704
+Alert occurrences: 66
+Invocation elapsed seconds: 102.75
+Stratum A | flagged: 0 | no mapped alerts: 20 | incomplete: 355
+Stratum B | flagged: 1 | no mapped alerts: 62 | incomplete: 312
+Stratum C | flagged: 16 | no mapped alerts: 274 | incomplete: 85
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=300, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1680M  51200M  76800M           43544    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 300/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0302 | completed | alerts: 0 | 
+group_0301 | completed | alerts: 0 | 
+group_0304 | completed | alerts: 0 | 
+group_0303 | completed | alerts: 0 | 
+group_0307 | completed | alerts: 0 | 
+group_0305 | completed | alerts: 4 | 
+group_0306 | completed | alerts: 0 | 
+group_0308 | completed | alerts: 0 | 
+group_0309 | completed | alerts: 0 | 
+group_0311 | completed | alerts: 0 | 
+group_0310 | completed | alerts: 0 | 
+group_0312 | completed | alerts: 0 | 
+group_0313 | completed | alerts: 0 | 
+group_0315 | completed | alerts: 0 | 
+group_0314 | completed | alerts: 0 | 
+group_0316 | completed | alerts: 0 | 
+group_0317 | completed | alerts: 0 | 
+group_0320 | completed | alerts: 0 | 
+group_0318 | completed | alerts: 0 | 
+group_0319 | completed | alerts: 7 | 
+
+Completed groups: 320/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 684
+Alert occurrences: 77
+Invocation elapsed seconds: 95.95
+Stratum A | flagged: 0 | no mapped alerts: 21 | incomplete: 354
+Stratum B | flagged: 1 | no mapped alerts: 75 | incomplete: 299
+Stratum C | flagged: 16 | no mapped alerts: 283 | incomplete: 76
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=320, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1683M  51200M  76800M           43859    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 320/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0322 | completed | alerts: 0 | 
+group_0324 | completed | alerts: 0 | 
+group_0323 | completed | alerts: 3 | 
+group_0321 | completed | alerts: 0 | 
+group_0325 | completed | alerts: 0 | 
+group_0326 | completed | alerts: 0 | 
+group_0328 | completed | alerts: 0 | 
+group_0327 | completed | alerts: 0 | 
+group_0329 | completed | alerts: 2 | 
+group_0331 | completed | alerts: 0 | 
+group_0332 | completed | alerts: 1 | 
+group_0330 | completed | alerts: 0 | 
+group_0333 | completed | alerts: 0 | 
+group_0335 | completed | alerts: 0 | 
+group_0334 | completed | alerts: 0 | 
+group_0336 | completed | alerts: 0 | 
+group_0337 | completed | alerts: 0 | 
+group_0339 | completed | alerts: 0 | 
+group_0338 | completed | alerts: 0 | 
+group_0340 | completed | alerts: 0 | 
+
+Completed groups: 340/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 664
+Alert occurrences: 83
+Invocation elapsed seconds: 98.89
+Stratum A | flagged: 0 | no mapped alerts: 24 | incomplete: 351
+Stratum B | flagged: 1 | no mapped alerts: 81 | incomplete: 293
+Stratum C | flagged: 16 | no mapped alerts: 297 | incomplete: 62
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=340, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1686M  51200M  76800M           44215    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 340/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0342 | completed | alerts: 0 | 
+group_0343 | completed | alerts: 0 | 
+group_0344 | completed | alerts: 0 | 
+group_0341 | completed | alerts: 0 | 
+group_0348 | completed | alerts: 0 | 
+group_0347 | completed | alerts: 0 | 
+group_0346 | completed | alerts: 0 | 
+group_0345 | completed | alerts: 0 | 
+group_0349 | completed | alerts: 2 | 
+group_0350 | completed | alerts: 0 | 
+group_0352 | completed | alerts: 2 | 
+group_0351 | completed | alerts: 0 | 
+group_0353 | completed | alerts: 0 | 
+group_0354 | completed | alerts: 0 | 
+group_0355 | completed | alerts: 0 | 
+group_0356 | completed | alerts: 0 | 
+group_0357 | completed | alerts: 3 | 
+group_0358 | completed | alerts: 2 | 
+group_0359 | completed | alerts: 0 | 
+group_0360 | completed | alerts: 0 | 
+
+Completed groups: 360/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 644
+Alert occurrences: 92
+Invocation elapsed seconds: 99.99
+Stratum A | flagged: 0 | no mapped alerts: 29 | incomplete: 346
+Stratum B | flagged: 3 | no mapped alerts: 84 | incomplete: 288
+Stratum C | flagged: 16 | no mapped alerts: 312 | incomplete: 47
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=360, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1690M  51200M  76800M           44496    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 360/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0364 | completed | alerts: 0 | 
+group_0362 | completed | alerts: 0 | 
+group_0361 | completed | alerts: 0 | 
+group_0363 | completed | alerts: 0 | 
+group_0365 | completed | alerts: 0 | 
+group_0367 | completed | alerts: 0 | 
+group_0366 | completed | alerts: 0 | 
+group_0368 | completed | alerts: 0 | 
+group_0369 | completed | alerts: 1 | 
+group_0371 | completed | alerts: 0 | 
+group_0372 | completed | alerts: 0 | 
+group_0370 | completed | alerts: 1 | 
+group_0373 | completed | alerts: 0 | 
+group_0375 | completed | alerts: 0 | 
+group_0374 | completed | alerts: 4 | 
+group_0376 | completed | alerts: 0 | 
+group_0378 | completed | alerts: 0 | 
+group_0377 | completed | alerts: 0 | 
+group_0380 | completed | alerts: 0 | 
+group_0379 | completed | alerts: 0 | 
+
+Completed groups: 380/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 624
+Alert occurrences: 98
+Invocation elapsed seconds: 93.72
+Stratum A | flagged: 0 | no mapped alerts: 30 | incomplete: 345
+Stratum B | flagged: 3 | no mapped alerts: 91 | incomplete: 281
+Stratum C | flagged: 19 | no mapped alerts: 321 | incomplete: 35
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=380, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1693M  51200M  76800M           44739    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 380/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0383 | completed | alerts: 0 | 
+group_0384 | completed | alerts: 0 | 
+group_0381 | completed | alerts: 0 | 
+group_0382 | completed | alerts: 4 | 
+group_0385 | completed | alerts: 0 | 
+group_0387 | completed | alerts: 0 | 
+group_0386 | completed | alerts: 0 | 
+group_0388 | completed | alerts: 0 | 
+group_0389 | completed | alerts: 0 | 
+group_0390 | completed | alerts: 0 | 
+group_0391 | completed | alerts: 0 | 
+group_0392 | completed | alerts: 0 | 
+group_0393 | completed | alerts: 0 | 
+group_0394 | completed | alerts: 0 | 
+group_0395 | completed | alerts: 0 | 
+group_0396 | completed | alerts: 0 | 
+group_0398 | completed | alerts: 0 | 
+group_0399 | completed | alerts: 1 | 
+group_0397 | completed | alerts: 6 | 
+group_0400 | completed | alerts: 1 | 
+
+Completed groups: 400/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 604
+Alert occurrences: 110
+Invocation elapsed seconds: 112.59
+Stratum A | flagged: 0 | no mapped alerts: 34 | incomplete: 341
+Stratum B | flagged: 3 | no mapped alerts: 102 | incomplete: 270
+Stratum C | flagged: 20 | no mapped alerts: 329 | incomplete: 26
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=400, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1700M  51200M  76800M           45307    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 400/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0404 | completed | alerts: 0 | 
+group_0401 | completed | alerts: 0 | 
+group_0402 | completed | alerts: 0 | 
+group_0403 | completed | alerts: 0 | 
+group_0407 | completed | alerts: 0 | 
+group_0405 | completed | alerts: 1 | 
+group_0406 | completed | alerts: 0 | 
+group_0408 | completed | alerts: 0 | 
+group_0409 | completed | alerts: 0 | 
+group_0411 | completed | alerts: 0 | 
+group_0410 | completed | alerts: 0 | 
+group_0412 | completed | alerts: 0 | 
+group_0413 | completed | alerts: 0 | 
+group_0415 | completed | alerts: 0 | 
+group_0414 | completed | alerts: 0 | 
+group_0416 | completed | alerts: 0 | 
+group_0417 | completed | alerts: 0 | 
+group_0418 | completed | alerts: 0 | 
+group_0420 | completed | alerts: 0 | 
+group_0419 | completed | alerts: 1 | 
+
+Completed groups: 420/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 584
+Alert occurrences: 112
+Invocation elapsed seconds: 102.75
+Stratum A | flagged: 0 | no mapped alerts: 38 | incomplete: 337
+Stratum B | flagged: 3 | no mapped alerts: 117 | incomplete: 255
+Stratum C | flagged: 20 | no mapped alerts: 332 | incomplete: 23
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=420, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1705M  51200M  76800M           45825    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 420/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0423 | completed | alerts: 0 | 
+group_0421 | completed | alerts: 0 | 
+group_0422 | completed | alerts: 0 | 
+group_0424 | completed | alerts: 0 | 
+group_0425 | completed | alerts: 0 | 
+group_0426 | completed | alerts: 0 | 
+group_0428 | completed | alerts: 0 | 
+group_0427 | completed | alerts: 0 | 
+group_0429 | completed | alerts: 1 | 
+group_0431 | completed | alerts: 0 | 
+group_0432 | completed | alerts: 0 | 
+group_0430 | completed | alerts: 0 | 
+group_0433 | completed | alerts: 0 | 
+group_0434 | completed | alerts: 5 | 
+group_0436 | completed | alerts: 0 | 
+group_0437 | completed | alerts: 0 | 
+group_0438 | completed | alerts: 0 | 
+group_0440 | completed | alerts: 0 | 
+group_0439 | completed | alerts: 0 | 
+group_0441 | completed | alerts: 0 | 
+
+Completed groups: 440/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 564
+Alert occurrences: 118
+Invocation elapsed seconds: 99.18
+Stratum A | flagged: 0 | no mapped alerts: 44 | incomplete: 331
+Stratum B | flagged: 4 | no mapped alerts: 127 | incomplete: 244
+Stratum C | flagged: 20 | no mapped alerts: 335 | incomplete: 20
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=440, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1709M  51200M  76800M           46209    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 440/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0444 | completed | alerts: 0 | 
+group_0445 | completed | alerts: 0 | 
+group_0442 | completed | alerts: 0 | 
+group_0443 | completed | alerts: 0 | 
+group_0446 | completed | alerts: 0 | 
+group_0447 | completed | alerts: 0 | 
+group_0448 | completed | alerts: 0 | 
+group_0449 | completed | alerts: 0 | 
+group_0450 | completed | alerts: 0 | 
+group_0452 | completed | alerts: 0 | 
+group_0453 | completed | alerts: 0 | 
+group_0451 | completed | alerts: 0 | 
+group_0454 | completed | alerts: 0 | 
+group_0455 | completed | alerts: 0 | 
+group_0457 | completed | alerts: 0 | 
+group_0456 | completed | alerts: 0 | 
+group_0458 | completed | alerts: 0 | 
+group_0459 | completed | alerts: 0 | 
+group_0460 | completed | alerts: 0 | 
+group_0461 | completed | alerts: 1 | 
+
+Completed groups: 460/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 544
+Alert occurrences: 119
+Invocation elapsed seconds: 107.9
+Stratum A | flagged: 0 | no mapped alerts: 48 | incomplete: 327
+Stratum B | flagged: 4 | no mapped alerts: 142 | incomplete: 229
+Stratum C | flagged: 20 | no mapped alerts: 337 | incomplete: 18
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=460, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1714M  51200M  76800M           46608    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 460/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0463 | completed | alerts: 0 | 
+group_0465 | completed | alerts: 0 | 
+group_0464 | completed | alerts: 0 | 
+group_0462 | completed | alerts: 2 | 
+group_0466 | completed | alerts: 0 | 
+group_0467 | completed | alerts: 0 | 
+group_0469 | completed | alerts: 0 | 
+group_0468 | completed | alerts: 2 | 
+group_0471 | completed | alerts: 0 | 
+group_0470 | completed | alerts: 0 | 
+group_0473 | completed | alerts: 0 | 
+group_0472 | completed | alerts: 5 | 
+group_0475 | completed | alerts: 0 | 
+group_0474 | completed | alerts: 0 | 
+group_0476 | completed | alerts: 0 | 
+group_0477 | completed | alerts: 0 | 
+group_0479 | completed | alerts: 0 | 
+group_0480 | completed | alerts: 0 | 
+group_0478 | completed | alerts: 0 | 
+group_0481 | completed | alerts: 0 | 
+
+Completed groups: 480/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 524
+Alert occurrences: 128
+Invocation elapsed seconds: 96.74
+Stratum A | flagged: 0 | no mapped alerts: 51 | incomplete: 324
+Stratum B | flagged: 6 | no mapped alerts: 157 | incomplete: 212
+Stratum C | flagged: 20 | no mapped alerts: 338 | incomplete: 17
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=480, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1717M  51200M  76800M           46887    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 480/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0482 | completed | alerts: 0 | 
+group_0483 | completed | alerts: 0 | 
+group_0484 | completed | alerts: 3 | 
+group_0485 | completed | alerts: 2 | 
+group_0486 | completed | alerts: 0 | 
+group_0488 | completed | alerts: 0 | 
+group_0487 | completed | alerts: 0 | 
+group_0489 | completed | alerts: 0 | 
+group_0490 | completed | alerts: 0 | 
+group_0491 | completed | alerts: 0 | 
+group_0492 | completed | alerts: 0 | 
+group_0493 | completed | alerts: 1 | 
+group_0494 | completed | alerts: 0 | 
+group_0495 | completed | alerts: 0 | 
+group_0496 | completed | alerts: 0 | 
+group_0497 | completed | alerts: 0 | 
+group_0498 | completed | alerts: 0 | 
+group_0499 | completed | alerts: 0 | 
+group_0500 | completed | alerts: 0 | 
+group_0501 | completed | alerts: 0 | 
+
+Completed groups: 500/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 504
+Alert occurrences: 134
+Invocation elapsed seconds: 109.8
+Stratum A | flagged: 0 | no mapped alerts: 53 | incomplete: 322
+Stratum B | flagged: 6 | no mapped alerts: 167 | incomplete: 202
+Stratum C | flagged: 20 | no mapped alerts: 349 | incomplete: 6
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=500, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1720M  51200M  76800M           47214    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 500/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0502 | completed | alerts: 0 | 
+group_0504 | completed | alerts: 0 | 
+group_0503 | completed | alerts: 0 | 
+group_0505 | completed | alerts: 0 | 
+group_0507 | completed | alerts: 0 | 
+group_0506 | completed | alerts: 0 | 
+group_0508 | completed | alerts: 0 | 
+group_0509 | completed | alerts: 1 | 
+group_0510 | completed | alerts: 0 | 
+group_0512 | completed | alerts: 0 | 
+group_0511 | completed | alerts: 5 | 
+group_0513 | completed | alerts: 0 | 
+group_0514 | completed | alerts: 1 | 
+group_0515 | completed | alerts: 0 | 
+group_0517 | completed | alerts: 0 | 
+group_0516 | completed | alerts: 0 | 
+group_0519 | completed | alerts: 0 | 
+group_0518 | completed | alerts: 4 | 
+group_0522 | completed | alerts: 0 | 
+group_0520 | completed | alerts: 1 | 
+
+Completed groups: 520/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 484
+Alert occurrences: 146
+Invocation elapsed seconds: 105.16
+Stratum A | flagged: 0 | no mapped alerts: 58 | incomplete: 317
+Stratum B | flagged: 6 | no mapped alerts: 180 | incomplete: 189
+Stratum C | flagged: 20 | no mapped alerts: 351 | incomplete: 4
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=520, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1725M  51200M  76800M           47673    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 520/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0523 | completed | alerts: 0 | 
+group_0524 | completed | alerts: 0 | 
+group_0525 | completed | alerts: 1 | 
+group_0526 | completed | alerts: 11 | 
+group_0527 | completed | alerts: 0 | 
+group_0529 | completed | alerts: 0 | 
+group_0530 | completed | alerts: 0 | 
+group_0528 | completed | alerts: 6 | 
+group_0531 | completed | alerts: 0 | 
+group_0532 | completed | alerts: 0 | 
+group_0533 | completed | alerts: 0 | 
+group_0534 | completed | alerts: 1 | 
+group_0535 | completed | alerts: 0 | 
+group_0536 | completed | alerts: 1 | 
+group_0537 | completed | alerts: 0 | 
+group_0538 | completed | alerts: 0 | 
+group_0539 | completed | alerts: 0 | 
+group_0540 | completed | alerts: 0 | 
+group_0541 | completed | alerts: 0 | 
+group_0542 | completed | alerts: 0 | 
+
+Completed groups: 540/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 464
+Alert occurrences: 166
+Invocation elapsed seconds: 104.79
+Stratum A | flagged: 0 | no mapped alerts: 66 | incomplete: 309
+Stratum B | flagged: 7 | no mapped alerts: 192 | incomplete: 176
+Stratum C | flagged: 20 | no mapped alerts: 351 | incomplete: 4
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=540, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1731M  51200M  76800M           48189    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 540/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0543 | completed | alerts: 0 | 
+group_0545 | completed | alerts: 0 | 
+group_0546 | completed | alerts: 0 | 
+group_0544 | completed | alerts: 6 | 
+group_0547 | completed | alerts: 0 | 
+group_0548 | completed | alerts: 3 | 
+group_0549 | completed | alerts: 3 | 
+group_0550 | completed | alerts: 0 | 
+group_0551 | completed | alerts: 2 | 
+group_0552 | completed | alerts: 1 | 
+group_0553 | completed | alerts: 1 | 
+group_0554 | completed | alerts: 1 | 
+group_0555 | completed | alerts: 0 | 
+group_0556 | completed | alerts: 0 | 
+group_0557 | completed | alerts: 0 | 
+group_0558 | completed | alerts: 0 | 
+group_0559 | completed | alerts: 0 | 
+group_0560 | completed | alerts: 0 | 
+group_0561 | completed | alerts: 2 | 
+group_0562 | completed | alerts: 1 | 
+
+Completed groups: 560/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 444
+Alert occurrences: 186
+Invocation elapsed seconds: 107.28
+Stratum A | flagged: 1 | no mapped alerts: 71 | incomplete: 303
+Stratum B | flagged: 8 | no mapped alerts: 206 | incomplete: 161
+Stratum C | flagged: 20 | no mapped alerts: 351 | incomplete: 4
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=560, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1738M  51200M  76800M           48701    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 560/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0563 | completed | alerts: 0 | 
+group_0565 | completed | alerts: 0 | 
+group_0566 | completed | alerts: 1 | 
+group_0564 | completed | alerts: 0 | 
+group_0567 | completed | alerts: 0 | 
+group_0568 | completed | alerts: 0 | 
+group_0569 | completed | alerts: 0 | 
+group_0570 | completed | alerts: 0 | 
+group_0571 | completed | alerts: 0 | 
+group_0572 | completed | alerts: 0 | 
+group_0573 | completed | alerts: 0 | 
+group_0574 | completed | alerts: 1 | 
+group_0575 | completed | alerts: 0 | 
+group_0576 | completed | alerts: 0 | 
+group_0577 | completed | alerts: 0 | 
+group_0578 | completed | alerts: 0 | 
+group_0579 | completed | alerts: 6 | 
+group_0581 | completed | alerts: 0 | 
+group_0580 | completed | alerts: 3 | 
+group_0582 | completed | alerts: 0 | 
+
+Completed groups: 580/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 424
+Alert occurrences: 197
+Invocation elapsed seconds: 106.91
+Stratum A | flagged: 2 | no mapped alerts: 80 | incomplete: 293
+Stratum B | flagged: 8 | no mapped alerts: 216 | incomplete: 151
+Stratum C | flagged: 20 | no mapped alerts: 351 | incomplete: 4
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=580, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1744M  51200M  76800M           49165    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 580/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0584 | completed | alerts: 0 | 
+group_0586 | completed | alerts: 0 | 
+group_0587 | completed | alerts: 0 | 
+group_0583 | completed | alerts: 2 | 
+group_0591 | completed | alerts: 0 | 
+group_0590 | completed | alerts: 0 | 
+group_0588 | completed | alerts: 0 | 
+group_0589 | completed | alerts: 0 | 
+group_0592 | completed | alerts: 0 | 
+group_0594 | completed | alerts: 0 | 
+group_0593 | completed | alerts: 0 | 
+group_0595 | completed | alerts: 0 | 
+group_0599 | completed | alerts: 0 | 
+group_0596 | completed | alerts: 0 | 
+group_0597 | completed | alerts: 0 | 
+group_0598 | completed | alerts: 2 | 
+group_0600 | completed | alerts: 0 | 
+group_0602 | completed | alerts: 0 | 
+group_0601 | completed | alerts: 0 | 
+group_0603 | completed | alerts: 1 | 
+
+Completed groups: 600/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 404
+Alert occurrences: 202
+Invocation elapsed seconds: 112.76
+Stratum A | flagged: 2 | no mapped alerts: 85 | incomplete: 288
+Stratum B | flagged: 8 | no mapped alerts: 231 | incomplete: 136
+Stratum C | flagged: 20 | no mapped alerts: 352 | incomplete: 3
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=600, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1748M  51200M  76800M           49546    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 600/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0606 | completed | alerts: 0 | 
+group_0604 | completed | alerts: 1 | 
+group_0607 | completed | alerts: 0 | 
+group_0605 | completed | alerts: 2 | 
+group_0608 | completed | alerts: 0 | 
+group_0610 | completed | alerts: 0 | 
+group_0609 | completed | alerts: 0 | 
+group_0611 | completed | alerts: 7 | 
+group_0614 | completed | alerts: 0 | 
+group_0612 | completed | alerts: 0 | 
+group_0613 | completed | alerts: 1 | 
+group_0615 | completed | alerts: 0 | 
+group_0617 | completed | alerts: 0 | 
+group_0618 | completed | alerts: 0 | 
+group_0616 | completed | alerts: 1 | 
+group_0619 | completed | alerts: 6 | 
+group_0622 | completed | alerts: 0 | 
+group_0621 | completed | alerts: 0 | 
+group_0620 | completed | alerts: 2 | 
+group_0623 | completed | alerts: 0 | 
+
+Completed groups: 620/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 384
+Alert occurrences: 222
+Invocation elapsed seconds: 105.73
+Stratum A | flagged: 4 | no mapped alerts: 95 | incomplete: 276
+Stratum B | flagged: 8 | no mapped alerts: 239 | incomplete: 128
+Stratum C | flagged: 20 | no mapped alerts: 353 | incomplete: 2
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=620, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1752M  51200M  76800M           49928    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 620/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0625 | completed | alerts: 0 | 
+group_0627 | completed | alerts: 0 | 
+group_0624 | completed | alerts: 0 | 
+group_0626 | completed | alerts: 2 | 
+group_0631 | completed | alerts: 0 | 
+group_0628 | completed | alerts: 0 | 
+group_0629 | completed | alerts: 9 | 
+group_0630 | completed | alerts: 2 | 
+group_0632 | completed | alerts: 0 | 
+group_0634 | completed | alerts: 0 | 
+group_0635 | completed | alerts: 0 | 
+group_0633 | completed | alerts: 0 | 
+group_0636 | completed | alerts: 0 | 
+group_0637 | completed | alerts: 0 | 
+group_0638 | completed | alerts: 0 | 
+group_0639 | completed | alerts: 0 | 
+group_0642 | completed | alerts: 0 | 
+group_0643 | completed | alerts: 0 | 
+group_0641 | completed | alerts: 1 | 
+group_0640 | completed | alerts: 0 | 
+
+Completed groups: 640/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 364
+Alert occurrences: 236
+Invocation elapsed seconds: 108.27
+Stratum A | flagged: 4 | no mapped alerts: 105 | incomplete: 266
+Stratum B | flagged: 8 | no mapped alerts: 250 | incomplete: 117
+Stratum C | flagged: 20 | no mapped alerts: 353 | incomplete: 2
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=640, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1757M  51200M  76800M           50390    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 640/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0647 | completed | alerts: 0 | 
+group_0645 | completed | alerts: 1 | 
+group_0646 | completed | alerts: 1 | 
+group_0644 | completed | alerts: 0 | 
+group_0649 | completed | alerts: 0 | 
+group_0651 | completed | alerts: 0 | 
+group_0650 | completed | alerts: 0 | 
+group_0648 | completed | alerts: 0 | 
+group_0654 | completed | alerts: 0 | 
+group_0653 | completed | alerts: 0 | 
+group_0652 | completed | alerts: 3 | 
+group_0655 | completed | alerts: 0 | 
+group_0657 | completed | alerts: 0 | 
+group_0656 | completed | alerts: 0 | 
+group_0658 | completed | alerts: 0 | 
+group_0659 | completed | alerts: 0 | 
+group_0660 | completed | alerts: 2 | 
+group_0661 | completed | alerts: 0 | 
+group_0662 | completed | alerts: 0 | 
+group_0663 | completed | alerts: 0 | 
+
+Completed groups: 660/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 344
+Alert occurrences: 243
+Invocation elapsed seconds: 99.8
+Stratum A | flagged: 4 | no mapped alerts: 118 | incomplete: 253
+Stratum B | flagged: 8 | no mapped alerts: 257 | incomplete: 110
+Stratum C | flagged: 20 | no mapped alerts: 353 | incomplete: 2
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=660, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1761M  51200M  76800M           50785    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 660/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0664 | completed | alerts: 0 | 
+group_0666 | completed | alerts: 0 | 
+group_0665 | completed | alerts: 0 | 
+group_0667 | completed | alerts: 0 | 
+group_0669 | completed | alerts: 1 | 
+group_0670 | completed | alerts: 0 | 
+group_0668 | completed | alerts: 0 | 
+group_0671 | completed | alerts: 0 | 
+group_0672 | completed | alerts: 0 | 
+group_0673 | completed | alerts: 0 | 
+group_0674 | completed | alerts: 0 | 
+group_0675 | completed | alerts: 0 | 
+group_0676 | completed | alerts: 1 | 
+group_0678 | completed | alerts: 0 | 
+group_0677 | completed | alerts: 0 | 
+group_0679 | completed | alerts: 0 | 
+group_0680 | completed | alerts: 0 | 
+group_0682 | completed | alerts: 0 | 
+group_0681 | completed | alerts: 0 | 
+group_0683 | completed | alerts: 0 | 
+
+Completed groups: 680/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 324
+Alert occurrences: 245
+Invocation elapsed seconds: 101.48
+Stratum A | flagged: 5 | no mapped alerts: 128 | incomplete: 242
+Stratum B | flagged: 9 | no mapped alerts: 267 | incomplete: 99
+Stratum C | flagged: 20 | no mapped alerts: 353 | incomplete: 2
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=680, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1766M  51200M  76800M           51166    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 680/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0684 | completed | alerts: 0 | 
+group_0686 | completed | alerts: 0 | 
+group_0685 | completed | alerts: 0 | 
+group_0687 | completed | alerts: 1 | 
+group_0689 | completed | alerts: 0 | 
+group_0688 | completed | alerts: 0 | 
+group_0690 | completed | alerts: 0 | 
+group_0691 | completed | alerts: 0 | 
+group_0692 | completed | alerts: 1 | 
+group_0694 | completed | alerts: 0 | 
+group_0693 | completed | alerts: 0 | 
+group_0695 | completed | alerts: 13 | 
+group_0696 | completed | alerts: 0 | 
+group_0698 | completed | alerts: 0 | 
+group_0697 | completed | alerts: 0 | 
+group_0699 | completed | alerts: 0 | 
+group_0700 | completed | alerts: 0 | 
+group_0702 | completed | alerts: 0 | 
+group_0701 | completed | alerts: 0 | 
+group_0703 | completed | alerts: 1 | 
+
+Completed groups: 700/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 304
+Alert occurrences: 261
+Invocation elapsed seconds: 110.61
+Stratum A | flagged: 5 | no mapped alerts: 142 | incomplete: 228
+Stratum B | flagged: 10 | no mapped alerts: 272 | incomplete: 93
+Stratum C | flagged: 20 | no mapped alerts: 353 | incomplete: 2
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=700, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1771M  51200M  76800M           51582    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 700/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0706 | completed | alerts: 0 | 
+group_0705 | completed | alerts: 0 | 
+group_0704 | completed | alerts: 0 | 
+group_0707 | completed | alerts: 0 | 
+group_0708 | completed | alerts: 0 | 
+group_0710 | completed | alerts: 0 | 
+group_0709 | completed | alerts: 2 | 
+group_0711 | completed | alerts: 0 | 
+group_0712 | completed | alerts: 0 | 
+group_0714 | completed | alerts: 0 | 
+group_0713 | completed | alerts: 3 | 
+group_0715 | completed | alerts: 0 | 
+group_0717 | completed | alerts: 0 | 
+group_0716 | completed | alerts: 0 | 
+group_0719 | completed | alerts: 1 | 
+group_0718 | completed | alerts: 12 | 
+group_0720 | completed | alerts: 0 | 
+group_0721 | completed | alerts: 2 | 
+group_0722 | completed | alerts: 0 | 
+group_0723 | completed | alerts: 0 | 
+
+Completed groups: 720/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 284
+Alert occurrences: 281
+Invocation elapsed seconds: 104.5
+Stratum A | flagged: 6 | no mapped alerts: 153 | incomplete: 216
+Stratum B | flagged: 10 | no mapped alerts: 282 | incomplete: 83
+Stratum C | flagged: 20 | no mapped alerts: 353 | incomplete: 2
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=720, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1776M  51200M  76800M           52043    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 720/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0725 | completed | alerts: 0 | 
+group_0724 | completed | alerts: 0 | 
+group_0726 | completed | alerts: 0 | 
+group_0727 | completed | alerts: 22 | 
+group_0729 | completed | alerts: 0 | 
+group_0728 | completed | alerts: 0 | 
+group_0730 | completed | alerts: 3 | 
+group_0731 | completed | alerts: 0 | 
+group_0732 | completed | alerts: 0 | 
+group_0733 | completed | alerts: 0 | 
+group_0735 | completed | alerts: 0 | 
+group_0736 | completed | alerts: 23 | 
+group_0737 | completed | alerts: 0 | 
+group_0740 | completed | alerts: 0 | 
+group_0738 | completed | alerts: 0 | 
+group_0742 | completed | alerts: 1 | 
+group_0743 | completed | alerts: 0 | 
+group_0745 | completed | alerts: 0 | 
+group_0744 | completed | alerts: 0 | 
+group_0746 | completed | alerts: 0 | 
+
+Completed groups: 740/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 264
+Alert occurrences: 330
+Invocation elapsed seconds: 118.16
+Stratum A | flagged: 6 | no mapped alerts: 168 | incomplete: 201
+Stratum B | flagged: 10 | no mapped alerts: 287 | incomplete: 78
+Stratum C | flagged: 20 | no mapped alerts: 353 | incomplete: 2
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 19
+Batch progress: completed=740, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1803M  51200M  76800M           53784    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 740/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0750 | completed | alerts: 0 | 
+group_0749 | completed | alerts: 0 | 
+group_0747 | completed | alerts: 0 | 
+group_0748 | completed | alerts: 5 | 
+group_0752 | completed | alerts: 0 | 
+group_0751 | completed | alerts: 0 | 
+group_0753 | completed | alerts: 0 | 
+group_0754 | completed | alerts: 23 | 
+group_0755 | completed | alerts: 0 | 
+group_0757 | completed | alerts: 0 | 
+group_0756 | completed | alerts: 1 | 
+group_0758 | completed | alerts: 0 | 
+group_0759 | completed | alerts: 1 | 
+group_0760 | completed | alerts: 0 | 
+group_0761 | completed | alerts: 2 | 
+group_0762 | completed | alerts: 0 | 
+group_0763 | completed | alerts: 0 | 
+group_0764 | completed | alerts: 0 | 
+group_0765 | completed | alerts: 0 | 
+group_0766 | completed | alerts: 0 | 
+
+Completed groups: 760/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 244
+Alert occurrences: 362
+Invocation elapsed seconds: 107.28
+Stratum A | flagged: 6 | no mapped alerts: 180 | incomplete: 189
+Stratum B | flagged: 11 | no mapped alerts: 294 | incomplete: 70
+Stratum C | flagged: 20 | no mapped alerts: 353 | incomplete: 2
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=760, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1809M  51200M  76800M           54321    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 760/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0767 | completed | alerts: 0 | 
+group_0768 | completed | alerts: 0 | 
+group_0769 | completed | alerts: 0 | 
+group_0770 | completed | alerts: 0 | 
+group_0772 | completed | alerts: 0 | 
+group_0771 | completed | alerts: 0 | 
+group_0774 | completed | alerts: 0 | 
+group_0773 | completed | alerts: 0 | 
+group_0776 | completed | alerts: 0 | 
+group_0775 | completed | alerts: 5 | 
+group_0777 | completed | alerts: 0 | 
+group_0778 | completed | alerts: 0 | 
+group_0782 | completed | alerts: 0 | 
+group_0779 | completed | alerts: 0 | 
+group_0780 | completed | alerts: 0 | 
+group_0781 | completed | alerts: 8 | 
+group_0783 | completed | alerts: 0 | 
+group_0784 | completed | alerts: 0 | 
+group_0785 | completed | alerts: 1 | 
+group_0786 | completed | alerts: 0 | 
+
+Completed groups: 780/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 224
+Alert occurrences: 376
+Invocation elapsed seconds: 103.68
+Stratum A | flagged: 6 | no mapped alerts: 193 | incomplete: 176
+Stratum B | flagged: 11 | no mapped alerts: 301 | incomplete: 63
+Stratum C | flagged: 20 | no mapped alerts: 353 | incomplete: 2
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=780, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1813M  51200M  76800M           54760    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 780/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0789 | completed | alerts: 0 | 
+group_0787 | completed | alerts: 0 | 
+group_0790 | completed | alerts: 0 | 
+group_0788 | completed | alerts: 16 | 
+group_0792 | completed | alerts: 0 | 
+group_0791 | completed | alerts: 0 | 
+group_0794 | completed | alerts: 0 | 
+group_0793 | completed | alerts: 1 | 
+group_0796 | completed | alerts: 0 | 
+group_0797 | completed | alerts: 0 | 
+group_0795 | completed | alerts: 0 | 
+group_0798 | completed | alerts: 0 | 
+group_0799 | completed | alerts: 0 | 
+group_0800 | completed | alerts: 0 | 
+group_0801 | completed | alerts: 0 | 
+group_0802 | completed | alerts: 0 | 
+group_0803 | completed | alerts: 0 | 
+group_0804 | completed | alerts: 1 | 
+group_0805 | completed | alerts: 0 | 
+group_0806 | completed | alerts: 0 | 
+
+Completed groups: 800/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 204
+Alert occurrences: 394
+Invocation elapsed seconds: 109.41
+Stratum A | flagged: 7 | no mapped alerts: 201 | incomplete: 167
+Stratum B | flagged: 12 | no mapped alerts: 312 | incomplete: 51
+Stratum C | flagged: 20 | no mapped alerts: 353 | incomplete: 2
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=800, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1819M  51200M  76800M           55285    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 800/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0807 | completed | alerts: 0 | 
+group_0808 | completed | alerts: 0 | 
+group_0809 | completed | alerts: 0 | 
+group_0810 | completed | alerts: 0 | 
+group_0811 | completed | alerts: 0 | 
+group_0812 | completed | alerts: 1 | 
+group_0813 | completed | alerts: 0 | 
+group_0814 | completed | alerts: 0 | 
+group_0815 | completed | alerts: 1 | 
+group_0817 | completed | alerts: 0 | 
+group_0816 | completed | alerts: 0 | 
+group_0818 | completed | alerts: 0 | 
+group_0819 | completed | alerts: 0 | 
+group_0820 | completed | alerts: 0 | 
+group_0821 | completed | alerts: 0 | 
+group_0822 | completed | alerts: 0 | 
+group_0823 | completed | alerts: 0 | 
+group_0824 | completed | alerts: 1 | 
+group_0825 | completed | alerts: 0 | 
+group_0826 | completed | alerts: 6 | 
+
+Completed groups: 820/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 184
+Alert occurrences: 403
+Invocation elapsed seconds: 73.58
+Stratum A | flagged: 8 | no mapped alerts: 212 | incomplete: 155
+Stratum B | flagged: 12 | no mapped alerts: 319 | incomplete: 44
+Stratum C | flagged: 20 | no mapped alerts: 355 | incomplete: 0
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=820, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1823M  51200M  76800M           55688    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 820/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0827 | completed | alerts: 0 | 
+group_0829 | completed | alerts: 0 | 
+group_0830 | completed | alerts: 0 | 
+group_0828 | completed | alerts: 0 | 
+group_0831 | completed | alerts: 0 | 
+group_0834 | completed | alerts: 0 | 
+group_0833 | completed | alerts: 0 | 
+group_0832 | completed | alerts: 0 | 
+group_0835 | completed | alerts: 0 | 
+group_0838 | completed | alerts: 1 | 
+group_0837 | completed | alerts: 0 | 
+group_0836 | completed | alerts: 0 | 
+group_0839 | completed | alerts: 0 | 
+group_0841 | completed | alerts: 0 | 
+group_0840 | completed | alerts: 0 | 
+group_0842 | completed | alerts: 0 | 
+group_0843 | completed | alerts: 0 | 
+group_0844 | completed | alerts: 0 | 
+group_0845 | completed | alerts: 0 | 
+group_0846 | completed | alerts: 0 | 
+
+Completed groups: 840/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 164
+Alert occurrences: 404
+Invocation elapsed seconds: 68.06
+Stratum A | flagged: 9 | no mapped alerts: 227 | incomplete: 139
+Stratum B | flagged: 12 | no mapped alerts: 323 | incomplete: 40
+Stratum C | flagged: 20 | no mapped alerts: 355 | incomplete: 0
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=840, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1826M  51200M  76800M           55969    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 840/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0847 | completed | alerts: 0 | 
+group_0850 | completed | alerts: 2 | 
+group_0848 | completed | alerts: 0 | 
+group_0849 | completed | alerts: 6 | 
+group_0851 | completed | alerts: 0 | 
+group_0852 | completed | alerts: 0 | 
+group_0853 | completed | alerts: 0 | 
+group_0854 | completed | alerts: 0 | 
+group_0855 | completed | alerts: 0 | 
+group_0856 | completed | alerts: 0 | 
+group_0857 | completed | alerts: 0 | 
+group_0858 | completed | alerts: 0 | 
+group_0859 | completed | alerts: 0 | 
+group_0860 | completed | alerts: 0 | 
+group_0862 | completed | alerts: 1 | 
+group_0861 | completed | alerts: 1 | 
+group_0863 | completed | alerts: 0 | 
+group_0865 | completed | alerts: 0 | 
+group_0864 | completed | alerts: 0 | 
+group_0866 | completed | alerts: 1 | 
+
+Completed groups: 860/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 144
+Alert occurrences: 415
+Invocation elapsed seconds: 78.03
+Stratum A | flagged: 10 | no mapped alerts: 241 | incomplete: 124
+Stratum B | flagged: 12 | no mapped alerts: 328 | incomplete: 35
+Stratum C | flagged: 20 | no mapped alerts: 355 | incomplete: 0
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=860, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1831M  51200M  76800M           56461    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 860/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0869 | completed | alerts: 0 | 
+group_0870 | completed | alerts: 0 | 
+group_0868 | completed | alerts: 0 | 
+group_0867 | completed | alerts: 5 | 
+group_0872 | completed | alerts: 3 | 
+group_0873 | completed | alerts: 0 | 
+group_0871 | completed | alerts: 0 | 
+group_0874 | completed | alerts: 29 | 
+group_0877 | completed | alerts: 0 | 
+group_0876 | completed | alerts: 0 | 
+group_0875 | completed | alerts: 0 | 
+group_0878 | completed | alerts: 0 | 
+group_0879 | completed | alerts: 0 | 
+group_0881 | completed | alerts: 0 | 
+group_0882 | completed | alerts: 0 | 
+group_0883 | completed | alerts: 0 | 
+group_0886 | completed | alerts: 0 | 
+group_0884 | completed | alerts: 0 | 
+group_0885 | completed | alerts: 0 | 
+group_0887 | completed | alerts: 0 | 
+
+Completed groups: 880/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 124
+Alert occurrences: 452
+Invocation elapsed seconds: 68.61
+Stratum A | flagged: 13 | no mapped alerts: 252 | incomplete: 110
+Stratum B | flagged: 12 | no mapped alerts: 334 | incomplete: 29
+Stratum C | flagged: 20 | no mapped alerts: 355 | incomplete: 0
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=880, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1834M  51200M  76800M           56751    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 880/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0890 | completed | alerts: 0 | 
+group_0891 | completed | alerts: 0 | 
+group_0889 | completed | alerts: 0 | 
+group_0888 | completed | alerts: 6 | 
+group_0892 | completed | alerts: 0 | 
+group_0895 | completed | alerts: 0 | 
+group_0893 | completed | alerts: 7 | 
+group_0894 | completed | alerts: 0 | 
+group_0897 | completed | alerts: 0 | 
+group_0896 | completed | alerts: 0 | 
+group_0898 | completed | alerts: 0 | 
+group_0899 | completed | alerts: 0 | 
+group_0900 | completed | alerts: 0 | 
+group_0901 | completed | alerts: 0 | 
+group_0902 | completed | alerts: 0 | 
+group_0903 | completed | alerts: 0 | 
+group_0904 | completed | alerts: 0 | 
+group_0905 | completed | alerts: 0 | 
+group_0906 | completed | alerts: 0 | 
+group_0907 | completed | alerts: 0 | 
+
+Completed groups: 900/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 104
+Alert occurrences: 465
+Invocation elapsed seconds: 69.3
+Stratum A | flagged: 13 | no mapped alerts: 269 | incomplete: 93
+Stratum B | flagged: 13 | no mapped alerts: 336 | incomplete: 26
+Stratum C | flagged: 20 | no mapped alerts: 355 | incomplete: 0
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=900, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1838M  51200M  76800M           57142    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 900/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0911 | completed | alerts: 0 | 
+group_0909 | completed | alerts: 0 | 
+group_0910 | completed | alerts: 0 | 
+group_0908 | completed | alerts: 0 | 
+group_0912 | completed | alerts: 0 | 
+group_0913 | completed | alerts: 0 | 
+group_0915 | completed | alerts: 1 | 
+group_0914 | completed | alerts: 1 | 
+group_0916 | completed | alerts: 0 | 
+group_0917 | completed | alerts: 0 | 
+group_0918 | completed | alerts: 0 | 
+group_0919 | completed | alerts: 0 | 
+group_0920 | completed | alerts: 0 | 
+group_0921 | completed | alerts: 0 | 
+group_0922 | completed | alerts: 0 | 
+group_0923 | completed | alerts: 0 | 
+group_0924 | completed | alerts: 0 | 
+group_0925 | completed | alerts: 0 | 
+group_0926 | completed | alerts: 0 | 
+group_0927 | completed | alerts: 0 | 
+
+Completed groups: 920/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 84
+Alert occurrences: 467
+Invocation elapsed seconds: 76.44
+Stratum A | flagged: 14 | no mapped alerts: 283 | incomplete: 78
+Stratum B | flagged: 13 | no mapped alerts: 341 | incomplete: 21
+Stratum C | flagged: 20 | no mapped alerts: 355 | incomplete: 0
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=920, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1841M  51200M  76800M           57496    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 920/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0930 | completed | alerts: 0 | 
+group_0928 | completed | alerts: 0 | 
+group_0931 | completed | alerts: 0 | 
+group_0929 | completed | alerts: 0 | 
+group_0933 | completed | alerts: 0 | 
+group_0934 | completed | alerts: 0 | 
+group_0935 | completed | alerts: 0 | 
+group_0932 | completed | alerts: 0 | 
+group_0936 | completed | alerts: 0 | 
+group_0937 | completed | alerts: 0 | 
+group_0939 | completed | alerts: 0 | 
+group_0938 | completed | alerts: 0 | 
+group_0940 | completed | alerts: 0 | 
+group_0941 | completed | alerts: 0 | 
+group_0942 | completed | alerts: 0 | 
+group_0943 | completed | alerts: 0 | 
+group_0944 | completed | alerts: 0 | 
+group_0945 | completed | alerts: 0 | 
+group_0946 | completed | alerts: 0 | 
+group_0947 | completed | alerts: 0 | 
+
+Completed groups: 940/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 64
+Alert occurrences: 467
+Invocation elapsed seconds: 72.69
+Stratum A | flagged: 14 | no mapped alerts: 297 | incomplete: 64
+Stratum B | flagged: 13 | no mapped alerts: 349 | incomplete: 13
+Stratum C | flagged: 20 | no mapped alerts: 355 | incomplete: 0
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=940, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1847M  51200M  76800M           57962    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 940/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0948 | completed | alerts: 0 | 
+group_0950 | completed | alerts: 0 | 
+group_0951 | completed | alerts: 0 | 
+group_0949 | completed | alerts: 0 | 
+group_0954 | completed | alerts: 0 | 
+group_0955 | completed | alerts: 0 | 
+group_0952 | completed | alerts: 0 | 
+group_0953 | completed | alerts: 4 | 
+group_0956 | completed | alerts: 0 | 
+group_0957 | completed | alerts: 0 | 
+group_0958 | completed | alerts: 0 | 
+group_0959 | completed | alerts: 0 | 
+group_0961 | completed | alerts: 0 | 
+group_0963 | completed | alerts: 0 | 
+group_0960 | completed | alerts: 5 | 
+group_0962 | completed | alerts: 3 | 
+group_0964 | completed | alerts: 0 | 
+group_0967 | completed | alerts: 0 | 
+group_0965 | completed | alerts: 0 | 
+group_0966 | completed | alerts: 0 | 
+
+Completed groups: 960/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 44
+Alert occurrences: 479
+Invocation elapsed seconds: 69.93
+Stratum A | flagged: 14 | no mapped alerts: 313 | incomplete: 48
+Stratum B | flagged: 13 | no mapped alerts: 353 | incomplete: 9
+Stratum C | flagged: 20 | no mapped alerts: 355 | incomplete: 0
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=960, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1852M  51200M  76800M           58472    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 960/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0971 | completed | alerts: 0 | 
+group_0968 | completed | alerts: 0 | 
+group_0970 | completed | alerts: 5 | 
+group_0969 | completed | alerts: 0 | 
+group_0972 | completed | alerts: 0 | 
+group_0973 | completed | alerts: 0 | 
+group_0974 | completed | alerts: 0 | 
+group_0975 | completed | alerts: 0 | 
+group_0977 | completed | alerts: 0 | 
+group_0976 | completed | alerts: 0 | 
+group_0978 | completed | alerts: 0 | 
+group_0979 | completed | alerts: 2 | 
+group_0981 | completed | alerts: 0 | 
+group_0980 | completed | alerts: 0 | 
+group_0982 | completed | alerts: 0 | 
+group_0983 | completed | alerts: 0 | 
+group_0984 | completed | alerts: 0 | 
+group_0985 | completed | alerts: 0 | 
+group_0986 | completed | alerts: 0 | 
+group_0987 | completed | alerts: 0 | 
+
+Completed groups: 980/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 24
+Alert occurrences: 486
+Invocation elapsed seconds: 72.31
+Stratum A | flagged: 14 | no mapped alerts: 330 | incomplete: 31
+Stratum B | flagged: 13 | no mapped alerts: 359 | incomplete: 3
+Stratum C | flagged: 20 | no mapped alerts: 355 | incomplete: 0
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=980, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1857M  51200M  76800M           58989    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 980/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0989 | completed | alerts: 0 | 
+group_0988 | completed | alerts: 1 | 
+group_0991 | completed | alerts: 3 | 
+group_0990 | completed | alerts: 0 | 
+group_0992 | completed | alerts: 0 | 
+group_0993 | completed | alerts: 0 | 
+group_0995 | completed | alerts: 0 | 
+group_0994 | completed | alerts: 4 | 
+group_0997 | completed | alerts: 0 | 
+group_0996 | completed | alerts: 0 | 
+group_0998 | completed | alerts: 1 | 
+group_0999 | completed | alerts: 0 | 
+group_1000 | completed | alerts: 0 | 
+group_1001 | completed | alerts: 0 | 
+group_1002 | completed | alerts: 0 | 
+group_1003 | completed | alerts: 0 | 
+group_1004 | completed | alerts: 0 | 
+group_1006 | completed | alerts: 0 | 
+group_1005 | completed | alerts: 2 | 
+group_1007 | completed | alerts: 0 | 
+
+Completed groups: 1000/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 4
+Alert occurrences: 497
+Invocation elapsed seconds: 71.59
+Stratum A | flagged: 15 | no mapped alerts: 348 | incomplete: 12
+Stratum B | flagged: 13 | no mapped alerts: 360 | incomplete: 2
+Stratum C | flagged: 20 | no mapped alerts: 355 | incomplete: 0
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 20
+Batch progress: completed=1000, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1862M  51200M  76800M           59453    150k    200k        
+
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 1000/1011 | scheduled: 4 | workers: 4 | threads per worker: 2
+group_1011 | completed | alerts: 0 | 
+group_1008 | completed | alerts: 0 | 
+group_1009 | completed | alerts: 1 | 
+group_1010 | completed | alerts: 1 | 
+
+Completed groups: 1004/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 0
+Alert occurrences: 499
+Invocation elapsed seconds: 15.38
+Stratum A | flagged: 16 | no mapped alerts: 352 | incomplete: 7
+Stratum B | flagged: 13 | no mapped alerts: 360 | incomplete: 2
+Stratum C | flagged: 20 | no mapped alerts: 355 | incomplete: 0
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Intermediate databases removed: 4
+Batch progress: completed=1004, failed=0, excluded=7
+FULL SCAN COMPLETE

@@ -1,0 +1,27 @@
+{
+  "database": "E:\\agent_skills_release.db",
+  "database_size": 44388249600,
+  "database_mtime_ns": 1793025641250769700,
+  "targets": "E:\\GitSkillsResearch\\combined_targets.csv",
+  "targets_sha256": "1ce2763b309ea91f4b86e3ddad4e727646352caab59d874cb597013b8de934e6",
+  "script_sha256": "c30db2573ac68666df709cc5857377229fb20b4f6fdb43664c92b1b1e7760079",
+  "python": "3.12.4 (tags/v3.12.4:8e8a4ba, Jun  6 2024, 19:30:16) [MSC v.1940 64 bit (AMD64)]",
+  "sqlite": "3.45.3",
+  "definition": "Exact recorded SKILL.md filename, valid 40-character hex hash (case-normalised), nonempty recorded repository and path. Distinct (hash,repository,path) occurrences; repository spelling as recorded.",
+  "notes": [
+    "Recorded hashes are not independently recomputed from full text.",
+    "Cross-repository identity does not prove copying direction, actual use, or folder identity.",
+    "Composition and script coverage are recorded metadata flags, not an independent inventory audit. Missing flags are not absence.",
+    "Linked security results are descriptive Python-file sample outcomes grouped by designated SKILL.md context, not skill-level prevalence or a probability sample of skills. Original scan coverage remains unaudited."
+  ],
+  "output_sha256": {
+    "python_security_by_skill_reuse.csv": "a96123ca2f5e7cd1af6f11f48696c247ad82204b277be5e6d65a2a0c52a8dcde",
+    "python_security_skill_linkage.csv": "ab2fc5361f39fdc4080bb5cec17ed5652ddd92da5a228913442933cc41601c0a",
+    "queries.sql": "e3dd1e95195d3d6cf6851a6b09e6675293cd28a47e0ab59985e5757211cad7b1",
+    "repository_count_distribution.csv": "5d10dc0aa2c8d2958a051a36b0f33bfa17807ebf5a5db08c550d67241fe8f291",
+    "skill_hash_census.csv.gz": "162a3511f3894c62676712eb7e57305095a23a3bab55bb083e40ebf894877f3a",
+    "skill_reuse_strata.csv": "d8460a7767dfaf517865078434af9129e13866c071abaa2515a7edf9f64b8fa6",
+    "summary.json": "d2a15d6377d8c5546a5b95fdd549665742c53c1bf88840f9870ba5de2da34d8e",
+    "top_100_reused_skills.csv": "8a2ad43b1c16f38c1b7019d2596ed17e1fa66e04ea63f73725fc923d64d1d52d"
+  }
+}

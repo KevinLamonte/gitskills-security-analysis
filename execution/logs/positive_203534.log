@@ -1,0 +1,17 @@
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/stratified_scan_20261201T233740_507763Z
+Groups already completed: 5/310 | scheduled: 5 | workers: 1 | threads per worker: 2
+group_006 | completed | alerts: 0 | 
+group_007 | completed | alerts: 0 | 
+group_008 | completed | alerts: 0 | 
+group_009 | completed | alerts: 0 | 
+group_010 | completed | alerts: 1 | 
+
+Completed groups: 10/310 | Failed groups: 0 | Pending: 300
+Alert occurrences: 1
+Invocation elapsed seconds: 85.2
+Stratum A | flagged: 0 | no mapped alerts: 1 | incomplete: 99
+Stratum B | flagged: 0 | no mapped alerts: 0 | incomplete: 100
+Stratum C | flagged: 0 | no mapped alerts: 0 | incomplete: 100
+Stratum D | flagged: 0 | no mapped alerts: 36 | incomplete: 39
+Output: /users/40690964/gitskills/data/stratified_scan_20261201T233740_507763Z

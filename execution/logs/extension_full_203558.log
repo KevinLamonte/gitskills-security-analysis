@@ -1,0 +1,9 @@
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Intermediate databases removed: 20
+Batch progress: completed=20, failed=0, excluded=7
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1634M  51200M  76800M           39166    150k    200k        
+
+Unrecognised quota output; stopping for review

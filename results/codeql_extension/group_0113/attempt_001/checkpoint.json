@@ -1,0 +1,59 @@
+{
+  "summary": {
+    "group": "group_0113",
+    "repository": "26zl/cybersec-toolkit",
+    "artifact_path": ".claude/skills/performing-external-network-penetration-test/SKILL.md",
+    "file_records": 2,
+    "representative_records": 2,
+    "other_target_records": 0,
+    "status": "completed",
+    "error": "",
+    "attempt": "attempt_001",
+    "create_seconds": 6.179,
+    "analyze_seconds": 12.916,
+    "coverage_scanned": 2,
+    "coverage_reported_total": 2,
+    "coverage_status": "full",
+    "alerts": 2,
+    "representative_alerts": 2,
+    "additional_target_alerts": 0,
+    "supporting_alerts": 0,
+    "unmapped_alerts": 0
+  },
+  "findings": [
+    {
+      "group": "group_0113",
+      "repository": "26zl/cybersec-toolkit",
+      "artifact_path": ".claude/skills/performing-external-network-penetration-test/SKILL.md",
+      "rule_id": "py/insecure-protocol",
+      "uri": "scripts/agent.py",
+      "start_line": 99,
+      "message": "Insecure SSL/TLS protocol version TLSv1 allowed by [call to ssl.create_default_context](1).\nInsecure SSL/TLS protocol version TLSv1_1 allowed by [call to ssl.create_default_context](1).",
+      "entry_name": "scripts/agent.py",
+      "entry_sha": "a681b285d1b7c01bd9a90caf596b75b15ef00df4",
+      "target_rank": "1077",
+      "reuse_group": "C",
+      "scope": "representative",
+      "sarif_result_index": 0,
+      "sarif_run_index": 0,
+      "attempt": "attempt_001"
+    },
+    {
+      "group": "group_0113",
+      "repository": "26zl/cybersec-toolkit",
+      "artifact_path": ".claude/skills/performing-external-network-penetration-test/SKILL.md",
+      "rule_id": "py/insecure-protocol",
+      "uri": "scripts/process.py",
+      "start_line": 141,
+      "message": "Insecure SSL/TLS protocol version TLSv1 allowed by [call to ssl.create_default_context](1).\nInsecure SSL/TLS protocol version TLSv1_1 allowed by [call to ssl.create_default_context](1).",
+      "entry_name": "scripts/process.py",
+      "entry_sha": "3fd951f86eb95942123961a1e9e0d5045b9f41ae",
+      "target_rank": "1106",
+      "reuse_group": "C",
+      "scope": "representative",
+      "sarif_result_index": 1,
+      "sarif_run_index": 0,
+      "attempt": "attempt_001"
+    }
+  ]
+}

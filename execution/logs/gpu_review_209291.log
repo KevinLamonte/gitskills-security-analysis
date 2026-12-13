@@ -1,0 +1,59 @@
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m
+ |
+ [0;32mOK[0m
+Thu Dec 10 19:52:00 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 615.71.10              KMD Version: 615.71.10     CUDA UMD Version: 13.4     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100 80GB PCIe          On  |   00000000:21:00.0 Off |                    0 |
+| N/A   31C    P0             42W /  300W |       0MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA A100 80GB PCIe          On  |   00000000:81:00.0 Off |                    0 |
+| N/A   30C    P0             43W /  300W |       0MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+NAME                ID              SIZE      MODIFIED    
+qwen2.5-coder:7b    dae161e27b0e    4.7 GB    8 hours ago    
+{
+  "classified_alerts": 5,
+  "attempted_alerts": 5,
+  "total_alerts": 17626,
+  "alert_counts_by_context": {
+    "resolved": {
+      "not_attempted": 17477,
+      "true_positive": 5
+    },
+    "diagnostic_unresolved": {
+      "not_attempted": 144
+    }
+  },
+  "file_counts_by_context": {
+    "resolved": {
+      "incomplete_review": 8739,
+      "true_positive": 3
+    },
+    "diagnostic_unresolved": {
+      "incomplete_review": 76
+    }
+  },
+  "note": "Provisional model assessments, not human ground truth. Errors and unattempted alerts are not classifications."
+}NAME                ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              
+qwen2.5-coder:7b    dae161e27b0e    6.6 GB    100% GPU     32768      llamacpp    4 minutes from now    
+Attempted this run 25; classified total 27/17626
+Attempted this run 50; classified total 46/17626
+Attempted this run 75; classified total 71/17626
+Attempted this run 100; classified total 95/17626
+[2026-12-10T20:01:31.425] error: *** JOB 209291 ON gpu01 CANCELLED AT 2026-12-10T20:01:31 DUE to SIGNAL Terminated ***

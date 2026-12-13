@@ -1,0 +1,17 @@
+{
+  "database": "E:\\agent_skills_release.db",
+  "database_size": 44388249600,
+  "database_mtime_ns": 1793025641250769700,
+  "composition_sha256": "617f2b2bd35f69911e80cf16225148a6d51cded7f1d0613f4e710f342ec527ab",
+  "script_sha256": "f900bba60e930a7246a9001e35d23649d4bd3a832ad1ec201144d32a9cd8dddf",
+  "helper_sha256": "27a261cf6b77d0c35bb0aae2aaac1853287e2be4f24938e618b245a012c359bb",
+  "python": "3.12.4 (tags/v3.12.4:8e8a4ba, Jun  6 2024, 19:30:16) [MSC v.1940 64 bit (AMD64)]",
+  "codeql_version": "CodeQL command-line toolchain release 2.27.6.\nCopyright (C) 2019-2026 GitHub, Inc.\nUnpacked in: E:\\Tools\\codeql\n   Analysis results depend critically on separately distributed query and\n   extractor modules. To list modules that are visible to the toolchain,\n   use 'codeql resolve packs' and 'codeql resolve languages'.\n",
+  "query_pack": "codeql/python-queries@1.9.2",
+  "threads": 2,
+  "build_mode": "none",
+  "pairs": 11,
+  "contexts": 22,
+  "selection": "All 11 differing recorded Python inventories from the composition census; require every recorded Python file to be verified",
+  "note": "No recorded Python is not zero vulnerabilities. Context differences are not causal; no direction or whole-skill security claim."
+}

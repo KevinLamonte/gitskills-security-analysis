@@ -1,0 +1,5 @@
+stratum,selected,flagged,no_mapped_alert,flagged_context_unresolved,unresolved,previously_unresolved
+A,100,3,95,1,1,0
+B,100,4,95,0,1,0
+C,100,3,96,0,1,0
+D,75,0,75,0,0,0

@@ -1,0 +1,51 @@
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Snapshot validated; seeds: 200 unique candidate pairs: 1205
+Processed 250 / 1205
+Processed 500 / 1205
+Processed 750 / 1205
+Processed 1000 / 1205
+{
+  "status": "passed",
+  "snapshot_through": 82532,
+  "seed": 49,
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:27:36) [GCC 11.2.0]",
+  "script_sha256": "047f0cfc0c38ab19edc5afe677efa3fe24c65e6c68a04e2b9dcbd976e05abba8",
+  "plan_sha256": "1371dd4e9170b2cd1c2b7576866e151c027757cd94962a04d626613d2d1be7d3",
+  "resolved_targets_sha256": "ea4795846e69cb86f4139b66adfe8369f7ba71fe837e6b47f2bab05cf08cb74c",
+  "findings_sha256": "3694f98e72a5c159c260a3b2d080fba3ac155b7d16ee68b4155854b092918577",
+  "resolved_targets": 248216,
+  "eligible_targets": 248216,
+  "eligible_by_outcome": {
+    "0": 241230,
+    "1": 6986
+  },
+  "seeds": 200,
+  "seeds_per_outcome": 100,
+  "seeds_without_candidates": 112,
+  "seeds_with_truncated_candidate_list": 36,
+  "candidate_cap": 25,
+  "minimum_byte_ratio": 0.7,
+  "max_bytes": 262144,
+  "min_tokens": 50,
+  "max_tokens": 50000,
+  "shingle_size": 5,
+  "similarity_threshold": 0.8,
+  "candidate_pairs": 1205,
+  "scored_pairs": 1152,
+  "skipped_pairs": 53,
+  "near_duplicate_candidates": 76,
+  "near_duplicate_token_equal": 4,
+  "near_duplicate_outcomes": {
+    "both_flagged": 46,
+    "neither_flagged": 29,
+    "discordant": 1
+  },
+  "near_duplicate_different_rule_sets": 1,
+  "note": "Outcome-stratified seeds; capped same-basename representative-only candidates; not a population estimate. Undirected pairs, no lineage, chronological or causal inference. Similarity is multiset token-shingle Jaccard; matching is heuristic. Alerts measured in selected contexts, not confirmed vulnerabilities.",
+  "output_sha256": {
+    "seed_selection.csv": "515b3313f2a1d0be8fa9d0897c8af53e137ab1288348bc8323dec231bb46cab4",
+    "all_scored_pairs.csv": "755b610093332f1214b0303cbd6525b039edeec67c6bb03525b6cbc00d6c0e2a",
+    "near_duplicate_candidates.csv": "3ca2e058edce955e3464d17bc6f59209e3997985eb0e9b34c28d3dc52d000b89",
+    "skipped_pairs.csv": "d2b84d045e458d10c4309a6d929c0467e59482ed96633f478fe897abf1710143"
+  }
+}

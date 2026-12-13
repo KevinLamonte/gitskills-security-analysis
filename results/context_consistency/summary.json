@@ -1,0 +1,24 @@
+{
+  "completed_full_mapped_contexts": 1003,
+  "excluded_contexts": 8,
+  "eligible_file_occurrences": 9522,
+  "distinct_hashes_in_eligible_contexts": 9155,
+  "cross_repo_repeated_hashes": 323,
+  "cross_repo_file_occurrences": 678,
+  "outcomes": {
+    "all_zero_alerts": 315,
+    "same_positive_rule_counts": 8
+  },
+  "input_sha256": {
+    "data/extension_scan_20261207T121823_974412Z/experiment.json": "1f19b7a3509ab431efba98e8f6bed9fee4a55b52b567c895589f46bd5e348241",
+    "data/extension_scan_20261207T121823_974412Z/group_summary.csv": "ac59ac8a3b9a2e70dbfd46cf815dc5ecdb1f9064941e71138837d70ca8aad7ba",
+    "data/extension_scan_20261207T121823_974412Z/findings.csv": "d0c2bfe3e57ab47a1971640396928d36effb8e7877fe2584498a6e7b1b6c6854",
+    "data/extension_context_20261207T121823_974412Z/context_file_manifest.csv": "7fc12a04972abd1d6e9aa19ab0830c987d058026f71c006a2863bf6990ce2bcd"
+  },
+  "script_sha256": "3419e2dac75e21743ef8464b1623d75703eb98c83a305f26866183825e629661",
+  "output_sha256": {
+    "hash_summary.csv": "e2673ee798e0b14c2c75a0c74b1cf587e76f99147a17eb70c5e0d88393f35455",
+    "occurrences.csv": "17b509bcdbca3bdee22e8238051ad49522043c45ab430e543d3101133f3b4d6e"
+  },
+  "note": "Existing selected contexts only; comparison of mapped rule-count signatures, not proof of vulnerability or context causation."
+}

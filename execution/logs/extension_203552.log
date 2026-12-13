@@ -1,0 +1,31 @@
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z
+Groups already completed: 0/1011 | scheduled: 20 | workers: 4 | threads per worker: 2
+group_0001 | completed | alerts: 0 | 
+group_0004 | completed | alerts: 0 | 
+group_0002 | completed | alerts: 0 | 
+group_0003 | completed | alerts: 0 | 
+group_0006 | completed | alerts: 0 | 
+group_0005 | completed | alerts: 0 | 
+group_0007 | completed | alerts: 0 | 
+group_0008 | completed | alerts: 0 | 
+group_0009 | completed | alerts: 0 | 
+group_0011 | completed | alerts: 0 | 
+group_0010 | completed | alerts: 1 | 
+group_0012 | completed | alerts: 0 | 
+group_0013 | completed | alerts: 0 | 
+group_0014 | completed | alerts: 0 | 
+group_0016 | completed | alerts: 0 | 
+group_0015 | completed | alerts: 3 | 
+group_0017 | completed | alerts: 0 | 
+group_0018 | completed | alerts: 0 | 
+group_0019 | completed | alerts: 0 | 
+group_0020 | completed | alerts: 0 | 
+
+Completed groups: 20/1011 | Failed groups: 0 | Excluded groups: 7 | Pending: 984
+Alert occurrences: 4
+Invocation elapsed seconds: 96.05
+Stratum A | flagged: 0 | no mapped alerts: 2 | incomplete: 373
+Stratum B | flagged: 0 | no mapped alerts: 11 | incomplete: 364
+Stratum C | flagged: 0 | no mapped alerts: 10 | incomplete: 365
+Output: /users/40690964/gitskills/data/extension_scan_20261207T121823_974412Z

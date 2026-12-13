@@ -1,0 +1,79 @@
+{
+  "scan": "E:\\GitSkillsResearch\\reuse_analysis\\stratified_scan_20261201T233740_507763Z",
+  "context": "E:\\GitSkillsResearch\\reuse_analysis\\stratified_context_20261201T233740_507763Z",
+  "group_status": {
+    "no_recorded_extraction_issue": 306,
+    "context_diagnostic_issue": 4
+  },
+  "syntax_error_file_occurrences": 9,
+  "diagnostic_file_occurrences": 9,
+  "representatives_with_syntax_errors": 1,
+  "target_status": {
+    "no_mapped_alert": 361,
+    "flagged": 10,
+    "flagged_context_unresolved": 1,
+    "unresolved": 3
+  },
+  "notification_counts": {
+    "py/diagnostics/successfully-extracted-files": 3276,
+    "py/baseline/expected-extracted-files": 3276,
+    "cli/file-coverage-baseline": 310,
+    "cli/platform": 310,
+    "cli/build-mode": 310,
+    "py/extractor/summary": 310,
+    "py/extractor/parser-statistics": 1413,
+    "py/diagnostics/extraction-warnings": 9,
+    "py/diagnostics/syntax-error": 11
+  },
+  "strata": [
+    {
+      "stratum": "A",
+      "selected": 100,
+      "flagged": 3,
+      "no_mapped_alert": 95,
+      "flagged_context_unresolved": 1,
+      "unresolved": 1,
+      "previously_unresolved": 0
+    },
+    {
+      "stratum": "B",
+      "selected": 100,
+      "flagged": 4,
+      "no_mapped_alert": 95,
+      "flagged_context_unresolved": 0,
+      "unresolved": 1,
+      "previously_unresolved": 0
+    },
+    {
+      "stratum": "C",
+      "selected": 100,
+      "flagged": 3,
+      "no_mapped_alert": 96,
+      "flagged_context_unresolved": 0,
+      "unresolved": 1,
+      "previously_unresolved": 0
+    },
+    {
+      "stratum": "D",
+      "selected": 75,
+      "flagged": 0,
+      "no_mapped_alert": 75,
+      "flagged_context_unresolved": 0,
+      "unresolved": 0,
+      "previously_unresolved": 0
+    }
+  ],
+  "input_sha256": {
+    "experiment.json": "50cbdf9e3641bf1e5e6dca1f8bcdf0b4ab247529352ed9883359e0403c7543b7",
+    "group_summary.csv": "da6af28ef24b9f7ade8917b7cd986e4d98e93593ddc5863580f28dd7b4e61dbb",
+    "target_summary.csv": "895b100c381bcd700c09312881a5252d32b8015aa95f2104b89ab899add8b6cd"
+  },
+  "script_sha256": "420903000018000d7accbdd11140ead794643a1ad7c91460ea4a318577318638",
+  "output_sha256": {
+    "file_diagnostics.csv": "eef3e4c379a30bcf5f6947505362a83db0f95963f49f6f0b0a74173c5fec47ba",
+    "group_audit.csv": "6fee37715f852b0212cf59fc039e77adbf35e3259127117343fae1f7500dc206",
+    "stratum_audit.csv": "2e22babae55d5f030e4759c22733c533a35c0272136ea004d84950cebb7811dd",
+    "target_audit.csv": "231f6e7abee98a421c224f98be018b4ce786971e31b36df075ead950d03126d7"
+  },
+  "note": "Conservative context policy: any mapped extraction warning, syntax error or incomplete per-file coverage makes the context unresolved; existing positive alerts are retained separately. No recorded issue is not proof of complete semantic analysis or absence of vulnerabilities."
+}

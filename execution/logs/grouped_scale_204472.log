@@ -1,0 +1,49 @@
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m
+ |
+ [0;32mOK[0m
+Selected 500 contexts: 150 previously positive, 350 previously zero-alert; 488 baseline alerts
+Verified files: 5539
+{
+  "expected_files": 5539,
+  "coverage_reported": [
+    [
+      "5539",
+      "5539"
+    ]
+  ],
+  "full_coverage": true,
+  "source_unchanged": true,
+  "original_alerts": 488,
+  "grouped_alerts": 487,
+  "unmapped_alerts": 0,
+  "matching_group_signatures": 495,
+  "missing_alerts": 3,
+  "additional_alerts": 2,
+  "all_signatures_match": false,
+  "passes_benchmark": false,
+  "create_seconds": 83.312,
+  "analyze_seconds": 151.667,
+  "elapsed_seconds": 250.578,
+  "selected_contexts": 500,
+  "selected_positive_contexts": 150,
+  "selected_zero_alert_contexts": 350,
+  "prior_benchmark_overlap": 0,
+  "files_per_second": 22.105,
+  "contexts_per_second": 1.995,
+  "output_sha256": {
+    "experiment.json": "f61bf0891265e2e1ce9b70e2182d7aabee82523b934a004af8f5001e1a0a8ef8",
+    "grouped_manifest.csv": "9e6a9560ab468602e02caabc2044008902d7b90c891729330b60d49b4b02dd3a",
+    "create.log": "12ff3b5bda914ad4102084f1f3b87c4da918e45f677781a5462ef116a74ecb63",
+    "analyze.log": "f07d5605a0d5e32a41138da1ea644840c46a2c0978a42a9594e906145c395746",
+    "results.sarif": "735d01c734b2ecc20656952f458286dc0fcb9d76b5205b9ff5fccd34617fdb39",
+    "findings.csv": "e6ed4b27ca994689b638d780189868e01ccd39efcf0dfc8ca5456d7b783c8389",
+    "differences.csv": "7b6972ee21917e3c71348ffb734ecbe89347386f842d058d13a94c84cde1b845",
+    "group_comparison.csv": "efc1c0c3706c3d1262226cf49900d62cbcfe08e956907f1cbb76c5daebcff232"
+  }
+}
+Output: /users/40690964/gitskills/data/grouped_scale_500_204472
+Traceback (most recent call last):
+  File "<stdin>", line 121, in <module>
+  File "/users/40690964/gitskills/scripts/gitskills_extension_scan_enucc_v2.py", line 41, in require
+    raise ValueError(message)
+ValueError: Grouped validation failed; inspect differences and coverage before scaling

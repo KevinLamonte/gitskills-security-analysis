@@ -1,0 +1,279 @@
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Validated 10/208 batches; through 4532
+Validated 20/208 batches; through 9532
+Validated 30/208 batches; through 14532
+Validated 40/208 batches; through 19532
+Validated 50/208 batches; through 24532
+Validated 60/208 batches; through 29532
+Validated 70/208 batches; through 34532
+Validated 80/208 batches; through 39532
+Validated 90/208 batches; through 44532
+Validated 100/208 batches; through 49532
+Validated 110/208 batches; through 54532
+Validated 120/208 batches; through 59532
+Validated 130/208 batches; through 64532
+Validated 140/208 batches; through 69532
+Validated 150/208 batches; through 74532
+Validated 160/208 batches; through 79532
+Validated 170/208 batches; through 84532
+Validated 180/208 batches; through 89532
+Validated 190/208 batches; through 94532
+Validated 200/208 batches; through 99532
+{
+  "status": "passed",
+  "through": 103485,
+  "script_sha256": "cb765eed29e82a3cb71c7e4864b409605f8f01d6b80f54674a4c1f304a44ca8c",
+  "plan_sha256": "1371dd4e9170b2cd1c2b7576866e151c027757cd94962a04d626613d2d1be7d3",
+  "planned_targets": 318388,
+  "targets_with_context": 317385,
+  "targets_without_context": 1003,
+  "contexts": {
+    "diagnostic_unresolved": 1291,
+    "resolved": 101925,
+    "source_unresolved": 268,
+    "scanner_unresolved": 1
+  },
+  "target_outcomes": {
+    "unresolved": 7032,
+    "no_mapped_alert": 301535,
+    "flagged": 8742,
+    "flagged_context_unresolved": 76
+  },
+  "resolved_denominators_by_group": {
+    "B": 20707,
+    "A": 287392,
+    "C": 2103,
+    "D": 75
+  },
+  "raw_sarif_results": 19707,
+  "unrecorded_sarif_results_in_unresolved_contexts": 0,
+  "mapping_counts": {
+    "target": 17626,
+    "supporting": 2081,
+    "contexts_without_sarif": 269
+  },
+  "recorded_findings_missing_rule_metadata": 0,
+  "recorded_findings_missing_cwe": 0,
+  "recorded_findings_missing_severity": 0,
+  "category_scope": "All recorded mapped findings on resolved selected targets, not filtered by rule security tag. Multi-CWE results contribute once to each associated category; category totals are not additive."
+}
+
+Top cwe categories by unique affected targets:
+CWE-312 4251 7722
+CWE-359 4251 7722
+CWE-532 3769 6723
+CWE-020 2547 4557
+CWE-315 848 999
+CWE-116 518 565
+CWE-022 502 2191
+CWE-023 502 2191
+CWE-036 502 2191
+CWE-073 502 2191
+CWE-099 502 2191
+CWE-327 496 627
+CWE-185 487 511
+CWE-186 487 511
+CWE-209 363 940
+
+Top rule categories by unique affected targets:
+py/clear-text-logging-sensitive-data 3769 6723
+py/incomplete-url-substring-sanitization 1965 3605
+py/clear-text-storage-sensitive-data 848 999
+py/path-injection 502 2191
+py/bad-tag-filter 487 511
+py/stack-trace-exposure 363 940
+py/weak-sensitive-data-hashing 318 381
+py/redos 256 343
+py/insecure-temporary-file 180 292
+py/insecure-protocol 145 184
+py/overly-large-range 138 434
+py/paramiko-missing-host-key-validation 124 145
+py/bind-socket-all-network-interfaces 113 120
+py/flask-debug 101 101
+py/command-line-injection 87 115
+SNAPSHOT VALIDATED: 310277 resolved targets
+             targets  flagged  median_bytes  repositories  rate_percent
+reuse_group                                                            
+A             287392     8014        5879.0         35572      2.788526
+B              20707      633        6455.0          2843      3.056937
+C               2103       95        7908.0           252      4.517356
+D                 75        0        5567.0            21      0.000000
+Fitting M1_unadjusted
+Fitting M2_log_size
+Fitting M3_spline_size
+
+ODDS RATIOS (repository-clustered 95% confidence intervals)
+         model                                          term  odds_ratio  ci_lower  ci_upper  p_value  coefficient  cluster_se
+ M1_unadjusted C(reuse_group, Treatment(reference="A"))[T.B]     1.09929  0.940799   1.28448 0.233368    0.0946654   0.0794355
+ M1_unadjusted C(reuse_group, Treatment(reference="A"))[T.C]     1.64931  0.938529    2.8984 0.081961     0.500358    0.287658
+   M2_log_size C(reuse_group, Treatment(reference="A"))[T.B]     1.07885   0.92468   1.25872 0.334724    0.0758936   0.0786754
+   M2_log_size C(reuse_group, Treatment(reference="A"))[T.C]     1.42811   0.76278   2.67375 0.265414     0.356349    0.319972
+   M2_log_size                                     log2_size     1.69275   1.65489   1.73148        0     0.526353   0.0115417
+M3_spline_size C(reuse_group, Treatment(reference="A"))[T.B]     1.07933  0.924487   1.26011 0.333931    0.0763425    0.079011
+M3_spline_size C(reuse_group, Treatment(reference="A"))[T.C]     1.42877  0.764595   2.66989 0.263332     0.356815    0.318998
+
+MODEL DIAGNOSTICS
+         model                                                                            formula      n  positive  repository_clusters  context_clusters  converged          aic  log_likelihood
+ M1_unadjusted                                 flagged ~ C(reuse_group, Treatment(reference="A")) 310202      8742                36623            101913       True 79619.233189   -39806.616594
+   M2_log_size                     flagged ~ C(reuse_group, Treatment(reference="A")) + log2_size 310202      8742                36623            101913       True 74475.603592   -37233.801796
+M3_spline_size flagged ~ C(reuse_group, Treatment(reference="A")) + bs(log2_size, df=4, degree=3) 310202      8742                36623            101913       True 74481.217713   -37233.608856
+
+Saved: /mnt/scratch/users/40690964/gitskills/final_analysis_103485/models
+{
+  "status": "passed",
+  "findings_sha256": "c532e4d16a701e1e12d57efcf8ca5ae5b12e6a8b30fb419b5a5083e50045bb35",
+  "security_tag_counts": {
+    "yes": 17482
+  },
+  "resolved_mapped_security_alerts": 17482,
+  "resolved_security_flagged_targets": 8742,
+  "resolved_targets": 310277,
+  "security_alert_positive_percent": 2.817482443107288,
+  "highest_rule_severity_by_target": {
+    "Critical": 135,
+    "High": 8108,
+    "Medium": 499,
+    "Low": 0
+  },
+  "note": "Rule-level severity, not a case-specific CVSS assessment."
+}
+Snapshot validated; seeds: 1000 unique candidate pairs: 6173
+Processed 250 / 6173
+Processed 750 / 6173
+Processed 1250 / 6173
+Processed 1500 / 6173
+Processed 1750 / 6173
+Processed 2000 / 6173
+Processed 2250 / 6173
+Processed 2500 / 6173
+Processed 2750 / 6173
+Processed 3000 / 6173
+Processed 3250 / 6173
+Processed 3500 / 6173
+Processed 3750 / 6173
+Processed 4000 / 6173
+Processed 4250 / 6173
+Processed 4500 / 6173
+Processed 4750 / 6173
+Processed 5000 / 6173
+Processed 5250 / 6173
+Processed 5500 / 6173
+Processed 5750 / 6173
+Processed 6000 / 6173
+{
+  "status": "passed",
+  "snapshot_through": 103485,
+  "seed": 49,
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:27:36) [GCC 11.2.0]",
+  "script_sha256": "758ba18085042de4fcb515001eb11c69789b02baa67454eee6880d226b87f40f",
+  "plan_sha256": "1371dd4e9170b2cd1c2b7576866e151c027757cd94962a04d626613d2d1be7d3",
+  "resolved_targets_sha256": "51b7c26768c839c10a473bb96c1bb04dca8b39043640112b7c8a687a72cae45a",
+  "findings_sha256": "c532e4d16a701e1e12d57efcf8ca5ae5b12e6a8b30fb419b5a5083e50045bb35",
+  "resolved_targets": 310277,
+  "eligible_targets": 310277,
+  "eligible_by_outcome": {
+    "0": 301535,
+    "1": 8742
+  },
+  "seeds": 1000,
+  "seeds_per_outcome": 500,
+  "seeds_without_candidates": 503,
+  "seeds_with_truncated_candidate_list": 187,
+  "candidate_cap": 25,
+  "minimum_byte_ratio": 0.7,
+  "max_bytes": 262144,
+  "min_tokens": 50,
+  "max_tokens": 50000,
+  "shingle_size": 5,
+  "similarity_threshold": 0.8,
+  "candidate_pairs": 6173,
+  "scored_pairs": 5626,
+  "skipped_pairs": 547,
+  "near_duplicate_candidates": 556,
+  "near_duplicate_token_equal": 27,
+  "near_duplicate_outcomes": {
+    "both_flagged": 249,
+    "neither_flagged": 289,
+    "discordant": 18
+  },
+  "near_duplicate_different_rule_sets": 18,
+  "note": "Outcome-stratified seeds; capped same-basename representative-only candidates; not a population estimate. Undirected pairs, no lineage, chronological or causal inference. Similarity is multiset token-shingle Jaccard; matching is heuristic. Alerts measured in selected contexts, not confirmed vulnerabilities.",
+  "threshold_sensitivity": [
+    {
+      "threshold": 0.7,
+      "pairs": 616,
+      "distinct_targets": 730,
+      "observed_components": 140,
+      "mixed_outcome_components": 6,
+      "largest_component": 26,
+      "both_flagged": 266,
+      "neither_flagged": 332,
+      "discordant": 18,
+      "different_rule_sets": 19
+    },
+    {
+      "threshold": 0.8,
+      "pairs": 556,
+      "distinct_targets": 657,
+      "observed_components": 127,
+      "mixed_outcome_components": 6,
+      "largest_component": 26,
+      "both_flagged": 249,
+      "neither_flagged": 289,
+      "discordant": 18,
+      "different_rule_sets": 18
+    },
+    {
+      "threshold": 0.9,
+      "pairs": 491,
+      "distinct_targets": 583,
+      "observed_components": 118,
+      "mixed_outcome_components": 4,
+      "largest_component": 26,
+      "both_flagged": 220,
+      "neither_flagged": 264,
+      "discordant": 7,
+      "different_rule_sets": 7
+    },
+    {
+      "threshold": 0.95,
+      "pairs": 387,
+      "distinct_targets": 466,
+      "observed_components": 103,
+      "mixed_outcome_components": 1,
+      "largest_component": 26,
+      "both_flagged": 193,
+      "neither_flagged": 192,
+      "discordant": 2,
+      "different_rule_sets": 2
+    }
+  ],
+  "discordant_diff_count": 18,
+  "output_sha256": {
+    "all_scored_pairs.csv": "09e94c5fba618fe4548b022307d8145e8b2fa63e44737ddd4913732f5c8c8f0b",
+    "component_membership.csv": "1d5b0a46630770fa865c5b8cfc258637d140d33e2fe405522eebbed29f78cb23",
+    "discordant_diffs/pair_00001.txt": "3149f1109ca2975797075e8975dcf2a89870e12acc6ee168a2fe4fed64f57b74",
+    "discordant_diffs/pair_00002.txt": "8f0ad568f80f947feb8b3f082dc75f5b792f6b2afdfd8299065580e142d5fbc9",
+    "discordant_diffs/pair_00003.txt": "6929f9679a646579c7045429f13435ee5cb40ef2adc5b6c70ea1491a9cd3b880",
+    "discordant_diffs/pair_00004.txt": "d9eec23237097a69915fd454bea5924b12cfca6797ea5e8e6df148218601ca11",
+    "discordant_diffs/pair_00005.txt": "b33163aa06c40d407da639ce91b6b1584d1169f9aee3a75ee91d401ad7405ff7",
+    "discordant_diffs/pair_00006.txt": "866b482dd3104eda2577be20d94f4887857bb7a03595fe03c90befe9d7f05633",
+    "discordant_diffs/pair_00007.txt": "093aa18abf119709cefb4a6e142c966cfc477240f63aa64ac651b89512cb9fae",
+    "discordant_diffs/pair_00008.txt": "bbd2485f56e9d8862987770cf514e3c5cdfc018e1e8ff02f7e0d4dc8caac4894",
+    "discordant_diffs/pair_00009.txt": "865d7da983e73813a44f67a5a014abb007b21e32ebfb7382825d37dc504957ee",
+    "discordant_diffs/pair_00010.txt": "db29f27ced3a670b6ea20722aa4379d050e4c2c331dfb8eceb5c424421613864",
+    "discordant_diffs/pair_00011.txt": "8100c5d01176ca0b3cf22d5379d47bd7d6e01d5cdf550a9bc55a88d539be44a1",
+    "discordant_diffs/pair_00012.txt": "5badd256232aa09d7a3173f1b5d5b76e3293b1058bcf1e5f406b5f65b880b218",
+    "discordant_diffs/pair_00013.txt": "138dceaed50fdfd2d455b1dcd749a67b32e1e52e89f8f7f0309e26366270df61",
+    "discordant_diffs/pair_00014.txt": "40ed99d57bd4c15e53be0464f6f6a58eaa39531ce68134099e647db591be8c53",
+    "discordant_diffs/pair_00015.txt": "7ac620a17a2507f4ddf382a26d6bc48cbd611c5d3a6c4f2176162ca6519a7dd8",
+    "discordant_diffs/pair_00016.txt": "e44bd06080f16fa515c40f72f50abe329ce101b96513e9bbd06b22aa6b9fad95",
+    "discordant_diffs/pair_00017.txt": "e2239dcec994be6f295570b2c10d87b67bc336e2c46e1773e982cb7b38d20817",
+    "discordant_diffs/pair_00018.txt": "3e3e1f33b5a9d2c3ddeceac7fd7443cc39cee5e83e50af025b03cf9c19d8d2f3",
+    "near_duplicate_candidates.csv": "97bdb3e1c575fc2ff30f9f1461a27b92caab38c8743d43a7b7b605af1146cf38",
+    "seed_selection.csv": "f483a5d0f524ce90f2e5ee23f8750cff7be1986688f92b47e5d5b6321aa11781",
+    "skipped_pairs.csv": "58ade953d28db895ca92b2aeac90b2cb6ff991ca4de8b4c70428a2df84cfd212",
+    "threshold_summary.csv": "2164f0480524af2cc7f6ab514d2b99f840d68df3b69cf0c03ee2a683c3c0caed"
+  }
+}
+FINAL PIPELINE PASSED: /mnt/scratch/users/40690964/gitskills/final_analysis_103485

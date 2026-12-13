@@ -1,0 +1,23 @@
+﻿context,pair,skill_sha,repository,artifact_path,recorded_python_files,verified_python_files,coverage_scanned,coverage_total,status,alerts,unmapped_alerts,error
+pair_001_left,pair_001,168a1bfaf8b4d457a0f32ea477f6ab89b6017ab4,KavyaNagariya/skills_compilation,plugins/science/skills/human_protein_atlas_database/SKILL.md,1,1,1,1,completed,0,0,
+pair_001_right,pair_001,168a1bfaf8b4d457a0f32ea477f6ab89b6017ab4,etacCAD/my-claude-skills,skills/science-human_protein_atlas_database/SKILL.md,0,0,,,no_recorded_python,,,
+pair_002_left,pair_002,3d0007ccbe2a8283ca91275448c641a1c13e6bfd,blankLeaving99/paper-format-corrector,cankao/Word-Formatter-Pro/Word-Formatter-Pro/skills/doc-format/SKILL.md,5,5,5,5,completed,0,0,
+pair_002_right,pair_002,3d0007ccbe2a8283ca91275448c641a1c13e6bfd,cwyalpha/Word-Formatter-Pro,skills/doc-format/SKILL.md,5,5,5,5,completed,0,0,
+pair_003_left,pair_003,5925e0dbbeb9bc6ddce41391be08d8599429c513,MikeCheng1208/BattleTree,.agents/skills/context7-efficient/SKILL.md,0,0,,,no_recorded_python,,,
+pair_003_right,pair_003,5925e0dbbeb9bc6ddce41391be08d8599429c513,bilalmk/todo_correct,.claude/skills/panaversity/context7-efficient/SKILL.md,1,1,1,1,completed,0,0,
+pair_004_left,pair_004,692340801bf854858ec1275846971f035e1effce,Alex1980Alex/1C-Framework,external/cc-1c-skills/.claude/skills/web-publish/SKILL.md,1,1,1,1,completed,1,0,
+pair_004_right,pair_004,692340801bf854858ec1275846971f035e1effce,Nikolay-Shirokov/cc-1c-skills,.claude/skills/web-publish/SKILL.md,1,1,1,1,completed,1,0,
+pair_005_left,pair_005,89e4b5f7a459867cd21453632c12311f62369912,ForceInjection/domain-driven-design-skills,relative-skills/claude-skill-registry/skills/product/incident-log-analyzer-mverab-claude-beyond-code/SKILL.md,0,0,,,no_recorded_python,,,
+pair_005_right,pair_005,89e4b5f7a459867cd21453632c12311f62369912,mverab/claude-beyond-code,.claude/skills/incident-log-analyzer/SKILL.md,3,3,3,3,completed,0,0,
+pair_006_left,pair_006,9bb4d0080c7f79ed5b7883f6101d6092bbc6f3f4,om-scogo/skillsh-scraper,data/skills/jaganpro-sf-skills/sf-integration/skills/sf-integration/SKILL.md,0,0,,,no_recorded_python,,,
+pair_006_right,pair_006,9bb4d0080c7f79ed5b7883f6101d6092bbc6f3f4,sidharrth-stretch/Appear-Marketing,.agents/skills/sf-integration/SKILL.md,2,2,2,2,completed,0,0,
+pair_007_left,pair_007,aeb41a1cfce08d30311779c6feccabd653f1dd86,KavyaNagariya/skills_compilation,plugins/science/skills/encode_ccres_database/SKILL.md,2,2,2,2,completed,0,0,
+pair_007_right,pair_007,aeb41a1cfce08d30311779c6feccabd653f1dd86,etacCAD/my-claude-skills,skills/science-encode_ccres_database/SKILL.md,0,0,,,no_recorded_python,,,
+pair_008_left,pair_008,b0fbc284465148704bda1e858bfd52afebcd9d04,ian-pascoe/dotfiles-chezmoi,dot_agents/skills/brag/SKILL.md,1,0,,,excluded_incomplete_source,,,One or more recorded Python files could not be verified
+pair_008_right,pair_008,b0fbc284465148704bda1e858bfd52afebcd9d04,latent-spaces/brag,skills/brag/SKILL.md,1,0,,,excluded_incomplete_source,,,One or more recorded Python files could not be verified
+pair_009_left,pair_009,c74554ae7c2da1fbf51e0a902b6fd0429119707c,RobotFlow-Labs/skills-repo,skills/detecting-dll-sideloading-attacks/SKILL.md,2,2,2,2,completed,0,0,
+pair_009_right,pair_009,c74554ae7c2da1fbf51e0a902b6fd0429119707c,micsapp/micstec-skills,_universal/cybersecurity-skills/skills/detecting-dll-sideloading-attacks/SKILL.md,2,2,2,2,completed,0,0,
+pair_010_left,pair_010,d70e1f2f8f2262295f7bbee862f2cd987c808bc0,Estudely/riftor,riftor/skills/conducting-spearphishing-simulation-campaign/SKILL.md,0,0,,,no_recorded_python,,,
+pair_010_right,pair_010,d70e1f2f8f2262295f7bbee862f2cd987c808bc0,dimavenv/seeds,.claude/skills/conducting-spearphishing-simulation-campaign/SKILL.md,2,2,2,2,completed,0,0,
+pair_011_left,pair_011,f01cbbdc28129dafc6d62dbfabf2bc1b5ff33085,om-scogo/skillsh-scraper,data/skills/mitscherlich-skills/xmind/skills/xmind/SKILL.md,0,0,,,no_recorded_python,,,
+pair_011_right,pair_011,f01cbbdc28129dafc6d62dbfabf2bc1b5ff33085,superlff888/aiAutoTest,lee/03langchain框架/07Agent接入MCP和Skills/agent_demo5/skills/xmind/SKILL.md,1,1,1,1,completed,0,0,

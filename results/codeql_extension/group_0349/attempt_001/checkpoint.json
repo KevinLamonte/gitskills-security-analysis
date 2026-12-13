@@ -1,0 +1,59 @@
+{
+  "summary": {
+    "group": "group_0349",
+    "repository": "Ck1sap/borghei-Claude-Skills",
+    "artifact_path": "engineering/database-schema-designer/SKILL.md",
+    "file_records": 3,
+    "representative_records": 1,
+    "other_target_records": 0,
+    "status": "completed",
+    "error": "",
+    "attempt": "attempt_001",
+    "create_seconds": 5.221,
+    "analyze_seconds": 13.777,
+    "coverage_scanned": 3,
+    "coverage_reported_total": 3,
+    "coverage_status": "full",
+    "alerts": 2,
+    "representative_alerts": 2,
+    "additional_target_alerts": 0,
+    "supporting_alerts": 0,
+    "unmapped_alerts": 0
+  },
+  "findings": [
+    {
+      "group": "group_0349",
+      "repository": "Ck1sap/borghei-Claude-Skills",
+      "artifact_path": "engineering/database-schema-designer/SKILL.md",
+      "rule_id": "py/redos",
+      "uri": "scripts/schema_validator.py",
+      "start_line": 105,
+      "message": "This part of the regular expression may cause exponential backtracking on strings starting with 'a a default' and containing many repetitions of '    default'.",
+      "entry_name": "scripts/schema_validator.py",
+      "entry_sha": "87b73c0b63e754a65672087160b283fc20db5c5f",
+      "target_rank": "730",
+      "reuse_group": "B",
+      "scope": "representative",
+      "sarif_result_index": 0,
+      "sarif_run_index": 0,
+      "attempt": "attempt_001"
+    },
+    {
+      "group": "group_0349",
+      "repository": "Ck1sap/borghei-Claude-Skills",
+      "artifact_path": "engineering/database-schema-designer/SKILL.md",
+      "rule_id": "py/redos",
+      "uri": "scripts/schema_validator.py",
+      "start_line": 105,
+      "message": "This part of the regular expression may cause exponential backtracking on strings starting with 'a a default ' and containing many repetitions of 'a default '.",
+      "entry_name": "scripts/schema_validator.py",
+      "entry_sha": "87b73c0b63e754a65672087160b283fc20db5c5f",
+      "target_rank": "730",
+      "reuse_group": "B",
+      "scope": "representative",
+      "sarif_result_index": 1,
+      "sarif_run_index": 0,
+      "attempt": "attempt_001"
+    }
+  ]
+}

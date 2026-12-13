@@ -1,0 +1,38 @@
+{
+  "summary": {
+    "group": "group_056",
+    "repository": "26zl/cybersec-toolkit",
+    "artifact_path": ".claude/skills/performing-thick-client-application-penetration-test/SKILL.md",
+    "file_records": 2,
+    "representative_records": 1,
+    "other_target_records": 0,
+    "status": "completed",
+    "attempt": "attempt_001",
+    "create_seconds": 6.0,
+    "analyze_seconds": 11.789,
+    "alerts": 1,
+    "representative_alerts": 1,
+    "additional_target_alerts": 0,
+    "supporting_alerts": 0,
+    "unmapped_alerts": 0
+  },
+  "findings": [
+    {
+      "group": "group_056",
+      "repository": "26zl/cybersec-toolkit",
+      "artifact_path": ".claude/skills/performing-thick-client-application-penetration-test/SKILL.md",
+      "rule_id": "py/clear-text-storage-sensitive-data",
+      "uri": "scripts/process.py",
+      "start_line": 131,
+      "message": "This expression stores [sensitive data (secret)](1) as clear text.",
+      "entry_name": "scripts/process.py",
+      "entry_sha": "5131a98fa10485927601b45c701b69ac49f000e7",
+      "target_rank": "210",
+      "reuse_group": "C",
+      "scope": "representative",
+      "sarif_result_index": 0,
+      "sarif_run_index": 0,
+      "attempt": "attempt_001"
+    }
+  ]
+}

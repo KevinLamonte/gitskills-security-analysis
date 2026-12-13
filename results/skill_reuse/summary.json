@@ -1,0 +1,25 @@
+{
+  "artifact_rows": 3797117,
+  "exact_skill_filename_rows": 3742828,
+  "eligible_rows": 3742828,
+  "excluded_skill_rows": 0,
+  "distinct_recorded_locations_with_hash": 3742828,
+  "distinct_repository_path_locations": 3742828,
+  "conflicting_hash_locations": 0,
+  "distinct_skill_hashes": 1844777,
+  "repositories_with_eligible_skills": 277987,
+  "cross_repository_hashes": 302450,
+  "multi_location_hashes": 384420,
+  "same_repository_only_multi_location_hashes": 81970,
+  "locations_of_cross_repository_hashes": 2060719,
+  "repositories_with_cross_repository_hashes": 94525,
+  "cross_repository_hashes_with_composition_in_two_or_more_repositories": 1008,
+  "hashes_with_exactly_one_primary_location": 1842600,
+  "duplicate_rows_same_hash_location": 0,
+  "cross_repository_hash_percent": 16.39493553963433,
+  "security_link_statuses": {
+    "matched": 1478,
+    "no_match": 21,
+    "no_source_context": 1
+  }
+}

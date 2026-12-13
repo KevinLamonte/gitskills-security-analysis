@@ -1,0 +1,42 @@
+{
+  "summary": {
+    "group": "group_0914",
+    "repository": "openshift-eng/ai-helpers",
+    "artifact_path": "plugins/jira/skills/status-analysis/SKILL.md",
+    "file_records": 4,
+    "representative_records": 1,
+    "other_target_records": 0,
+    "status": "completed",
+    "error": "",
+    "attempt": "attempt_001",
+    "create_seconds": 4.616,
+    "analyze_seconds": 9.295,
+    "coverage_scanned": 4,
+    "coverage_reported_total": 4,
+    "coverage_status": "full",
+    "alerts": 1,
+    "representative_alerts": 1,
+    "additional_target_alerts": 0,
+    "supporting_alerts": 0,
+    "unmapped_alerts": 0
+  },
+  "findings": [
+    {
+      "group": "group_0914",
+      "repository": "openshift-eng/ai-helpers",
+      "artifact_path": "plugins/jira/skills/status-analysis/SKILL.md",
+      "rule_id": "py/incomplete-url-substring-sanitization",
+      "uri": "scripts/gather_status_data.py",
+      "start_line": 1074,
+      "message": "The string [github.com](1) may be at an arbitrary position in the sanitized URL.",
+      "entry_name": "scripts/gather_status_data.py",
+      "entry_sha": "1ca4544bd8866e6020983eb6a5131ef84a70c0ab",
+      "target_rank": "99",
+      "reuse_group": "A",
+      "scope": "representative",
+      "sarif_result_index": 0,
+      "sarif_run_index": 0,
+      "attempt": "attempt_001"
+    }
+  ]
+}

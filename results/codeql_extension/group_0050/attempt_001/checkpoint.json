@@ -1,0 +1,59 @@
+{
+  "summary": {
+    "group": "group_0050",
+    "repository": "26zl/cybersec-toolkit",
+    "artifact_path": ".claude/skills/deploying-software-defined-perimeter/SKILL.md",
+    "file_records": 2,
+    "representative_records": 1,
+    "other_target_records": 0,
+    "status": "completed",
+    "error": "",
+    "attempt": "attempt_001",
+    "create_seconds": 5.618,
+    "analyze_seconds": 13.536,
+    "coverage_scanned": 2,
+    "coverage_reported_total": 2,
+    "coverage_status": "full",
+    "alerts": 2,
+    "representative_alerts": 1,
+    "additional_target_alerts": 0,
+    "supporting_alerts": 1,
+    "unmapped_alerts": 0
+  },
+  "findings": [
+    {
+      "group": "group_0050",
+      "repository": "26zl/cybersec-toolkit",
+      "artifact_path": ".claude/skills/deploying-software-defined-perimeter/SKILL.md",
+      "rule_id": "py/insecure-protocol",
+      "uri": "scripts/agent.py",
+      "start_line": 52,
+      "message": "Insecure SSL/TLS protocol version TLSv1 allowed by [call to ssl.create_default_context](1).\nInsecure SSL/TLS protocol version TLSv1_1 allowed by [call to ssl.create_default_context](1).",
+      "entry_name": "scripts/agent.py",
+      "entry_sha": "be4959210b387f99d9faade5f2aaa5a74497e6a0",
+      "target_rank": "",
+      "reuse_group": "",
+      "scope": "supporting",
+      "sarif_result_index": 0,
+      "sarif_run_index": 0,
+      "attempt": "attempt_001"
+    },
+    {
+      "group": "group_0050",
+      "repository": "26zl/cybersec-toolkit",
+      "artifact_path": ".claude/skills/deploying-software-defined-perimeter/SKILL.md",
+      "rule_id": "py/insecure-protocol",
+      "uri": "scripts/process.py",
+      "start_line": 128,
+      "message": "Insecure SSL/TLS protocol version TLSv1 allowed by [call to ssl.create_default_context](1).\nInsecure SSL/TLS protocol version TLSv1_1 allowed by [call to ssl.create_default_context](1).",
+      "entry_name": "scripts/process.py",
+      "entry_sha": "2e75f387abe710bb1a920f15e53c497a2cfe6409",
+      "target_rank": "1118",
+      "reuse_group": "C",
+      "scope": "representative",
+      "sarif_result_index": 1,
+      "sarif_run_index": 0,
+      "attempt": "attempt_001"
+    }
+  ]
+}

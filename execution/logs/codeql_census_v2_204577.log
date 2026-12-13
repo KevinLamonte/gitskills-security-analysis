@@ -1,0 +1,56 @@
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+1/32 | group 1 | diagnostic_unresolved | 1/1 source files | 0 alerts
+2/32 | group 2 | resolved | 1/1 source files | 0 alerts
+3/32 | group 3 | resolved | 1/1 source files | 0 alerts
+4/32 | group 4 | resolved | 1/1 source files | 0 alerts
+5/32 | group 5 | resolved | 11/11 source files | 0 alerts
+6/32 | group 6 | resolved | 2/2 source files | 0 alerts
+7/32 | group 7 | resolved | 1/1 source files | 0 alerts
+8/32 | group 8 | resolved | 3/3 source files | 0 alerts
+9/32 | group 9 | resolved | 36/36 source files | 0 alerts
+10/32 | group 10 | resolved | 2/2 source files | 0 alerts
+11/32 | group 11 | resolved | 1/1 source files | 0 alerts
+12/32 | group 12 | resolved | 6/6 source files | 2 alerts
+13/32 | group 13 | resolved | 1/1 source files | 0 alerts
+14/32 | group 14 | resolved | 1/1 source files | 0 alerts
+15/32 | group 15 | resolved | 1/1 source files | 0 alerts
+16/32 | group 16 | resolved | 1/1 source files | 0 alerts
+17/32 | group 17 | resolved | 1/1 source files | 0 alerts
+18/32 | group 18 | resolved | 1/1 source files | 0 alerts
+19/32 | group 19 | resolved | 5/5 source files | 0 alerts
+20/32 | group 20 | resolved | 1/1 source files | 0 alerts
+21/32 | group 21 | resolved | 2/2 source files | 0 alerts
+22/32 | group 22 | resolved | 16/16 source files | 0 alerts
+23/32 | group 23 | resolved | 1/1 source files | 0 alerts
+24/32 | group 24 | resolved | 5/5 source files | 0 alerts
+25/32 | group 25 | resolved | 1/1 source files | 0 alerts
+26/32 | group 26 | resolved | 1/1 source files | 0 alerts
+27/32 | group 27 | resolved | 2/2 source files | 0 alerts
+28/32 | group 28 | resolved | 4/4 source files | 0 alerts
+29/32 | group 29 | resolved | 2/2 source files | 0 alerts
+30/32 | group 30 | resolved | 1/1 source files | 0 alerts
+31/32 | group 31 | resolved | 1/1 source files | 0 alerts
+32/32 | group 32 | resolved | 1/1 source files | 0 alerts
+{
+  "context_range": [
+    1,
+    32
+  ],
+  "contexts": 32,
+  "context_status": {
+    "diagnostic_unresolved": 1,
+    "resolved": 31
+  },
+  "targets": 111,
+  "target_status": {
+    "unresolved": 1,
+    "no_mapped_alert": 109,
+    "flagged": 1
+  },
+  "file_occurrences": 115,
+  "verified_file_occurrences": 115,
+  "all_mapped_and_unmapped_alerts": 2,
+  "elapsed_seconds_this_invocation": 141.298,
+  "target_summary_sha256": "331d833d7c7d16cec49e71d359434293baa051171125d4e418b0216113afe330",
+  "note": "Bounded contextual scan, not a random hash sample. Unresolved contexts are not negative outcomes. Source selection is first verified rowid; original sample may have used other locations."
+}

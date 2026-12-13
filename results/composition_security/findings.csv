@@ -1,0 +1,3 @@
+﻿context,pair,rule_id,entry_name,entry_sha,start_line,message,sarif_run_index,sarif_result_index
+pair_004_left,pair_004,py/clear-text-storage-sensitive-data,scripts/web-publish.py,56bd2232c565ce9dfed4b7b87b17cb911067bdec,308,This expression stores [sensitive data (password)](1) as clear text.,0,0
+pair_004_right,pair_004,py/clear-text-storage-sensitive-data,scripts/web-publish.py,1fb440fbe53504387c31f955ce2e4c24c189bfda,308,This expression stores [sensitive data (password)](1) as clear text.,0,0

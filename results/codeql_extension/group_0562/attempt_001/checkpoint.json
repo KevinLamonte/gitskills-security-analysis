@@ -1,0 +1,42 @@
+{
+  "summary": {
+    "group": "group_0562",
+    "repository": "MayIsBikeMonth/may_is_bike_month",
+    "artifact_path": ".claude/skills/sandbox-test-setup/SKILL.md",
+    "file_records": 1,
+    "representative_records": 1,
+    "other_target_records": 0,
+    "status": "completed",
+    "error": "",
+    "attempt": "attempt_001",
+    "create_seconds": 5.607,
+    "analyze_seconds": 10.421,
+    "coverage_scanned": 1,
+    "coverage_reported_total": 1,
+    "coverage_status": "full",
+    "alerts": 1,
+    "representative_alerts": 1,
+    "additional_target_alerts": 0,
+    "supporting_alerts": 0,
+    "unmapped_alerts": 0
+  },
+  "findings": [
+    {
+      "group": "group_0562",
+      "repository": "MayIsBikeMonth/may_is_bike_month",
+      "artifact_path": ".claude/skills/sandbox-test-setup/SKILL.md",
+      "rule_id": "py/insecure-protocol",
+      "uri": "assets/cdn_server.py",
+      "start_line": 33,
+      "message": "Insecure SSL/TLS protocol version TLSv1 allowed by [call to ssl.SSLContext](1).\nInsecure SSL/TLS protocol version TLSv1_1 allowed by [call to ssl.SSLContext](1).",
+      "entry_name": "assets/cdn_server.py",
+      "entry_sha": "626dc02a5de5f0f709aae5630cb4d244257cb46b",
+      "target_rank": "672",
+      "reuse_group": "B",
+      "scope": "representative",
+      "sarif_result_index": 0,
+      "sarif_run_index": 0,
+      "attempt": "attempt_001"
+    }
+  ]
+}

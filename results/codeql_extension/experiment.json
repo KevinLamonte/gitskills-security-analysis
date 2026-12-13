@@ -1,0 +1,25 @@
+{
+  "context": "/users/40690964/gitskills/data/extension_context_20261207T121823_974412Z",
+  "codeql": "/users/40690964/gitskills/tools/codeql/codeql",
+  "codeql_version": "CodeQL command-line toolchain release 2.27.6.\nCopyright (C) 2019-2026 GitHub, Inc.\nUnpacked in: /users/40690964/gitskills/tools/codeql\n   Analysis results depend critically on separately distributed query and\n   extractor modules. To list modules that are visible to the toolchain,\n   use 'codeql resolve packs' and 'codeql resolve languages'.\n",
+  "query_pack": "codeql/python-queries@1.9.2",
+  "threads": 2,
+  "language": "python",
+  "build_mode": "none",
+  "manifest_sha256": {
+    "group_summary.csv": "3c751e5276c3781109dcc7ba7b83dcd0123fd3010b36c250f27ff7fcefa40167",
+    "context_file_manifest.csv": "7fc12a04972abd1d6e9aa19ab0830c987d058026f71c006a2863bf6990ce2bcd",
+    "selected_file_mapping.csv": "8f91a9928c0ed1c6efe0f2e99700c6c0c5efc64781f78cbf43762ad60b7eeff4",
+    "representative_provenance.csv": "43f1dc3009013a24f2ca5379381b1d4717a601cb763f82f2e70ba6dcf9236b85",
+    "rejected_candidates.csv": "3ae96149063195f8f9e096639bf151a5cf186033c5a374a50df77cb888c83036",
+    "experiment.json": "e9ab00c908450e227c3bfebf9176ab23bd9173b75bd986f892ac968809ee7e03"
+  },
+  "sample_path": "/users/40690964/gitskills/data/extension_sample.csv",
+  "sample_sha256": "afd1a62db036c8844457191e1fa382a324a9b9331931871e92f2c620161dd0ed",
+  "scanner_sha256": "c420eb534326117f1fb78236a116ef568f7d0b60be02b2832409afcac174e4ca",
+  "target_hashes": 1125,
+  "groups": 1011,
+  "file_records": 9699,
+  "primary_unit": "one designated representative per selected hash",
+  "note": "No mapped alert is not a guarantee of security or full extractor coverage."
+}

@@ -1,0 +1,44 @@
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m
+ |
+ [0;32mOK[0m
+Selected 100 contexts: 30 previously positive, 70 previously zero-alert; 70 baseline alerts
+Verified files: 989
+{
+  "expected_files": 989,
+  "coverage_reported": [
+    [
+      "989",
+      "989"
+    ]
+  ],
+  "full_coverage": true,
+  "source_unchanged": true,
+  "original_alerts": 70,
+  "grouped_alerts": 70,
+  "unmapped_alerts": 0,
+  "matching_group_signatures": 100,
+  "missing_alerts": 0,
+  "additional_alerts": 0,
+  "all_signatures_match": true,
+  "passes_benchmark": true,
+  "create_seconds": 18.08,
+  "analyze_seconds": 24.994,
+  "elapsed_seconds": 45.914,
+  "selected_contexts": 100,
+  "selected_positive_contexts": 30,
+  "selected_zero_alert_contexts": 70,
+  "prior_benchmark_overlap": 0,
+  "files_per_second": 21.54,
+  "contexts_per_second": 2.178,
+  "output_sha256": {
+    "experiment.json": "a072b5df93408ba4cac88b51c186c54698ccb03a3bdc462e184ea9aaf685f4e8",
+    "grouped_manifest.csv": "dccb8b21516ca6625717633a81704d97e7904086e552b09aeb1a616192dd4571",
+    "create.log": "1e7f996554cce46ce91eea40a3265b387eb50af471773c613d15a6ee4f35c06c",
+    "analyze.log": "da6360db0cd137a703d3da590a134e35684e718fa11f0f3b1a6d3aa8b8dd8454",
+    "results.sarif": "976cf63d3524a688d8f6a038e9c477b8ad43814dece9eac7374b75e422c82eec",
+    "findings.csv": "da74c3c3d4411005cf6eb60c20fe73dff589578a4872ad3f13e37edb8a3f85bd",
+    "differences.csv": "757d5ca7c43eff756013ec7de13abb8a97670052396a1faea56a2d4466d8322a",
+    "group_comparison.csv": "1af6e7c10ed975e87a3135302df92ffee49b0c5aa8ae072fefe018ba92656089"
+  }
+}
+Output: /users/40690964/gitskills/data/grouped_scale_100_204468

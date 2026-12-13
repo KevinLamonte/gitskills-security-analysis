@@ -1,0 +1,21 @@
+{
+  "context": "E:\\GitSkillsResearch\\reuse_analysis\\stratified_context_20261201T233740_507763Z",
+  "codeql": "E:\\Tools\\codeql\\codeql.exe",
+  "codeql_version": "CodeQL command-line toolchain release 2.27.6.\nCopyright (C) 2019-2026 GitHub, Inc.\nUnpacked in: E:\\Tools\\codeql\n   Analysis results depend critically on separately distributed query and\n   extractor modules. To list modules that are visible to the toolchain,\n   use 'codeql resolve packs' and 'codeql resolve languages'.\n",
+  "query_pack": "codeql/python-queries@1.9.2",
+  "threads": 2,
+  "language": "python",
+  "build_mode": "none",
+  "manifest_sha256": {
+    "group_summary.csv": "6a43bc6e336c0d3550bd5c88e338a46365226701a042ffb0a7e194afa80a039e",
+    "context_file_manifest.csv": "a504af5fa374ca087442328c0621d990a0a233538047d749f912c479d2f32fd5",
+    "selected_file_mapping.csv": "95454a0d04425b93f5826ab4cb4b48282464a9178cfa3685f25d1f06b6f5ac82",
+    "experiment.json": "0a81541cbb4fccc96c4941bc58d931981629a5c58aa7313985519dfbdf9909dc"
+  },
+  "scanner_sha256": "8e5f5d4aae1976761d9a7d6d7a85d3a1f5c8965ea52cd730d15d18363c73d0d2",
+  "target_hashes": 375,
+  "groups": 310,
+  "file_records": 3276,
+  "primary_unit": "one designated representative per selected hash",
+  "note": "No mapped alert is not a guarantee of security or full extractor coverage."
+}

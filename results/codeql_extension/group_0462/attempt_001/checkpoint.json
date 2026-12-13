@@ -1,0 +1,59 @@
+{
+  "summary": {
+    "group": "group_0462",
+    "repository": "GeorgeDoors888/GB-Power-Market-JJ",
+    "artifact_path": "openclaw-skills/skills/2944721178/mikrotik/SKILL.md",
+    "file_records": 6,
+    "representative_records": 1,
+    "other_target_records": 0,
+    "status": "completed",
+    "error": "",
+    "attempt": "attempt_001",
+    "create_seconds": 6.5,
+    "analyze_seconds": 13.637,
+    "coverage_scanned": 6,
+    "coverage_reported_total": 6,
+    "coverage_status": "full",
+    "alerts": 2,
+    "representative_alerts": 1,
+    "additional_target_alerts": 0,
+    "supporting_alerts": 1,
+    "unmapped_alerts": 0
+  },
+  "findings": [
+    {
+      "group": "group_0462",
+      "repository": "GeorgeDoors888/GB-Power-Market-JJ",
+      "artifact_path": "openclaw-skills/skills/2944721178/mikrotik/SKILL.md",
+      "rule_id": "py/clear-text-logging-sensitive-data",
+      "uri": "mikrotik-api/cli.py",
+      "start_line": 106,
+      "message": "This expression logs [sensitive data (private)](1) as clear text.",
+      "entry_name": "mikrotik-api/cli.py",
+      "entry_sha": "1dc230d4c50f5ff56126049fa10991ef5f7b35e0",
+      "target_rank": "",
+      "reuse_group": "",
+      "scope": "supporting",
+      "sarif_result_index": 0,
+      "sarif_run_index": 0,
+      "attempt": "attempt_001"
+    },
+    {
+      "group": "group_0462",
+      "repository": "GeorgeDoors888/GB-Power-Market-JJ",
+      "artifact_path": "openclaw-skills/skills/2944721178/mikrotik/SKILL.md",
+      "rule_id": "py/clear-text-logging-sensitive-data",
+      "uri": "handler.py",
+      "start_line": 1325,
+      "message": "This expression logs [sensitive data (private)](1) as clear text.\nThis expression logs [sensitive data (private)](2) as clear text.\nThis expression logs [sensitive data (private)](3) as clear text.\nThis expression logs [sensitive data (private)](4) as clear text.\nThis expression logs [sensitive data (private)](5) as clear text.",
+      "entry_name": "handler.py",
+      "entry_sha": "b0d561f84be898c08a25129410b79c73858330d8",
+      "target_rank": "434",
+      "reuse_group": "B",
+      "scope": "representative",
+      "sarif_result_index": 1,
+      "sarif_run_index": 0,
+      "attempt": "attempt_001"
+    }
+  ]
+}

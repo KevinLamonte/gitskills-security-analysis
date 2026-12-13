@@ -1,0 +1,5 @@
+skill_reuse_group,distinct_hashes,hash_location_records,hash_repository_pairs,hashes_with_complete_composition_flag,hashes_with_complete_composition_in_multiple_repos,hashes_with_observed_scripts,hashes_with_observed_absence_only,hashes_with_no_known_script_status,hashes_with_both_script_flags
+A,1542327,1682109,1542327,1370362,0,166571,1203791,171965,2
+B,279222,1050992,819125,212012,825,26717,185295,67210,14
+C,22759,901266,636367,22260,168,3665,18595,499,1
+D,469,108461,79442,466,15,68,398,3,0

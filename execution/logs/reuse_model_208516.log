@@ -1,0 +1,29 @@
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+SNAPSHOT VALIDATED: 248216 resolved targets
+             targets  flagged  median_bytes  repositories  rate_percent
+reuse_group                                                            
+A             229877     6406        5884.0         30242      2.786708
+B              16601      510        6363.0          2395      3.072104
+C               1671       70        7905.0           211      4.189108
+D                 67        0        5301.0            19      0.000000
+Fitting M1_unadjusted
+Fitting M2_log_size
+Fitting M3_spline_size
+
+ODDS RATIOS (repository-clustered 95% confidence intervals)
+         model                                          term  odds_ratio  ci_lower  ci_upper  p_value  coefficient  cluster_se
+ M1_unadjusted C(reuse_group, Treatment(reference="A"))[T.B]     1.10566   0.92932   1.31546 0.257188     0.100442   0.0886465
+ M1_unadjusted C(reuse_group, Treatment(reference="A"))[T.C]     1.52525  0.832785    2.7935 0.171526     0.422158    0.308749
+   M2_log_size C(reuse_group, Treatment(reference="A"))[T.B]     1.09049  0.918366   1.29486 0.322991    0.0866231   0.0876459
+   M2_log_size C(reuse_group, Treatment(reference="A"))[T.C]     1.32528  0.684814   2.56472 0.403143      0.28162    0.336858
+   M2_log_size                                     log2_size      1.6834   1.64239   1.72544        0     0.520816   0.0125842
+M3_spline_size C(reuse_group, Treatment(reference="A"))[T.B]     1.09064  0.917897   1.29589 0.324032    0.0867656   0.0879791
+M3_spline_size C(reuse_group, Treatment(reference="A"))[T.C]     1.32501  0.685999   2.55926 0.402102     0.281419    0.335872
+
+MODEL DIAGNOSTICS
+         model                                                                            formula      n  positive  repository_clusters  context_clusters  converged          aic  log_likelihood
+ M1_unadjusted                                 flagged ~ C(reuse_group, Treatment(reference="A")) 248149      6986                31180             81263       True 63646.559196   -31820.279598
+   M2_log_size                     flagged ~ C(reuse_group, Treatment(reference="A")) + log2_size 248149      6986                31180             81263       True 59605.216704   -29798.608352
+M3_spline_size flagged ~ C(reuse_group, Treatment(reference="A")) + bs(log2_size, df=4, degree=3) 248149      6986                31180             81263       True 59610.492220   -29798.246110
+
+Saved: /mnt/scratch/users/40690964/gitskills/reuse_models_82532

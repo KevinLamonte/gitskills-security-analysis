@@ -1,0 +1,191 @@
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+=== COMPUTE NODE ===
+node04.enucc.enu.alces.network
+=== VERSIONS ===
+Python 3.12.7
+CodeQL command-line toolchain release 2.27.6.
+Copyright (C) 2019-2026 GitHub, Inc.
+Unpacked in: /users/40690964/gitskills/tools/codeql
+   Analysis results depend critically on separately distributed query and
+   extractor modules. To list modules that are visible to the toolchain,
+   use 'codeql resolve packs' and 'codeql resolve languages'.
+=== DATABASE CREATION ===
+Initializing database at /users/40690964/gitskills/test/db_203500.
+Running build command: []
+Running command in /users/40690964/gitskills/test/source: [/users/40690964/gitskills/tools/codeql/python/tools/autobuild.sh]
+[2026-12-07 11:44:11] [build-stderr] /bin/sh: python2: command not found
+[2026-12-07 11:44:11] [build-stdout] No directories containing root identifiers were found. Returning working directory as root.
+[2026-12-07 11:44:11] [build-stdout] Will try to guess Python version, as it was not specified in `lgtm.yml`
+[2026-12-07 11:44:11] [build-stdout] Trying to guess Python version based on Trove classifiers in setup.py
+[2026-12-07 11:44:11] [build-stdout] Did not find setup.py (expected it to be at /users/40690964/gitskills/test/source/setup.py)
+[2026-12-07 11:44:11] [build-stdout] Trying to guess Python version based on travis file
+[2026-12-07 11:44:11] [build-stdout] Did not find any travis files (expected them at either ['/users/40690964/gitskills/test/source/.travis.yml', '/users/40690964/gitskills/test/source/travis.yml'])
+[2026-12-07 11:44:11] [build-stdout] Trying to guess Python version based on installed versions
+[2026-12-07 11:44:11] [build-stdout] Wanted to run Python 2, but it is not available. Using Python 3 instead
+[2026-12-07 11:44:11] [build-stdout] This script is running Python 3, but Python 2 is also available (as 'python3')
+[2026-12-07 11:44:11] [build-stdout] Could not guess Python version, will use default: Python 3
+[2026-12-07 11:44:11] [build-stdout] Calling python3 -S /users/40690964/gitskills/tools/codeql/python/tools/python_tracer.py --verbosity 3 -z all -c /users/40690964/gitskills/test/db_203500/working/trap_cache -R /users/40690964/gitskills/test/source
+[2026-12-07 11:44:11] [build-stdout] INFO: The Python extractor has recently stopped extracting the standard library by default. If you encounter problems, please let us know by submitting an issue to https://github.com/github/codeql. It is possible to re-enable extraction of the standard library by setting the environment variable CODEQL_EXTRACTOR_PYTHON_EXTRACT_STDLIB.
+[2026-12-07 11:44:11] [build-stdout] [INFO] Extraction will use the Python 3 standard library.
+[2026-12-07 11:44:11] [build-stdout] [INFO] sys_path is: ['/users/40690964/gitskills/tools/codeql/python/tools', '/opt/gridware/depots/9d06fe54/el8/pkg/apps/anaconda3/2024.10/bin/lib/python312.zip', '/opt/gridware/depots/9d06fe54/el8/pkg/apps/anaconda3/2024.10/bin/lib/python3.12', '/opt/gridware/depots/9d06fe54/el8/pkg/apps/anaconda3/2024.10/bin/lib/python3.12/lib-dynload']
+[2026-12-07 11:44:11] [build-stdout] [INFO] Python version 3.12.7
+[2026-12-07 11:44:11] [build-stdout] [INFO] Python extractor version 7.2.1
+[2026-12-07 11:44:11] [build-stdout] [INFO] [2] Extracted file /users/40690964/gitskills/test/source/test.py in 41ms
+[2026-12-07 11:44:11] [build-stdout] [INFO] Processed 1 modules in 0.23s
+Finalizing database at /users/40690964/gitskills/test/db_203500.
+Running pre-finalize script /users/40690964/gitskills/tools/codeql/python/tools/pre-finalize.sh in /users/40690964/gitskills/test/source.
+Running command in /users/40690964/gitskills/test/source: [/users/40690964/gitskills/tools/codeql/python/tools/pre-finalize.sh]
+[2026-12-07 11:44:12] [build-stderr] Scanning for files in /users/40690964/gitskills/test/source...
+Pre-finalize script /users/40690964/gitskills/tools/codeql/python/tools/pre-finalize.sh completed in 894 ms.
+Running TRAP import for CodeQL database at /users/40690964/gitskills/test/db_203500...
+Importing TRAP files
+Merging relations
+Finished writing database (relations: 40.94 KiB; string pool: 2.06 MiB).
+TRAP import complete (1.4s).
+Finished zipping source archive (231.00 B).
+Successfully created database at /users/40690964/gitskills/test/db_203500.
+=== ANALYSIS ===
+Running queries.
+Resolving data extensions.
+Finished resolving data extensions.
+Merging data extensions.
+Finished merging data extensions.
+[1/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-295/MissingHostKeyValidation.qlx.
+[2/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-312/CleartextLogging.qlx.
+[3/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-312/CleartextStorage.qlx.
+[4/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-089/SqlInjection.qlx.
+[5/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-918/FullServerSideRequestForgery.qlx.
+[6/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-601/UrlRedirect.qlx.
+[7/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-1004/NonHttpOnlyCookie.qlx.
+[8/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-074/TemplateInjection.qlx.
+[9/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-643/XpathInjection.qlx.
+[10/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-209/StackTraceExposure.qlx.
+[11/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-352/CSRFProtectionDisabled.qlx.
+[12/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-730/PolynomialReDoS.qlx.
+[13/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-730/ReDoS.qlx.
+[14/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-326/WeakCryptoKey.qlx.
+[15/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-730/RegexInjection.qlx.
+[16/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-020/OverlyLargeRange.qlx.
+[17/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-776/XmlBomb.qlx.
+[18/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-020/IncompleteHostnameRegExp.qlx.
+[19/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-020/IncompleteUrlSubstringSanitization.qlx.
+[20/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-215/FlaskDebug.qlx.
+[21/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-020/CookieInjection.qlx.
+[22/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-611/Xxe.qlx.
+[23/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-022/PathInjection.qlx.
+[24/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-327/InsecureDefaultProtocol.qlx.
+[25/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-327/WeakSensitiveDataHashing.qlx.
+[26/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-327/BrokenCryptoAlgorithm.qlx.
+[27/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-327/InsecureProtocol.qlx.
+[28/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-377/InsecureTemporaryFile.qlx.
+[29/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CVE-2018-1281/BindToAllInterfaces.qlx.
+[30/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-079/ReflectedXss.qlx.
+[31/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-078/CommandInjection.qlx.
+[32/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-614/InsecureCookie.qlx.
+[33/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-285/PamAuthorization.qlx.
+[34/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-094/CodeInjection.qlx.
+[35/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-1275/SameSiteNoneCookie.qlx.
+[36/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-943/NoSqlInjection.qlx.
+[37/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-113/HeaderInjection.qlx.
+[38/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-116/BadTagFilter.qlx.
+[39/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-090/LdapInjection.qlx.
+[40/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Expressions/UseofInput.qlx.
+[41/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Diagnostics/ExtractedFiles.qlx.
+[42/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Security/CWE-502/UnsafeDeserialization.qlx.
+[43/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Diagnostics/ExtractionWarnings.qlx.
+[44/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Summary/LinesOfCode.qlx.
+[45/45] Loaded /users/40690964/.codeql/packages/codeql/python-queries/1.9.2/Summary/LinesOfUserCode.qlx.
+Starting evaluation of codeql/python-queries/Diagnostics/ExtractedFiles.ql.
+Starting evaluation of codeql/python-queries/Diagnostics/ExtractionWarnings.ql.
+Starting evaluation of codeql/python-queries/Expressions/UseofInput.ql.
+[1/45 eval 1.3s] Evaluation done; writing results to codeql/python-queries/Diagnostics/ExtractionWarnings.bqrs.
+[2/45 eval 1.3s] Evaluation done; writing results to codeql/python-queries/Diagnostics/ExtractedFiles.bqrs.
+Starting evaluation of codeql/python-queries/Security/CVE-2018-1281/BindToAllInterfaces.ql.
+[3/45 eval 2.1s] Evaluation done; writing results to codeql/python-queries/Expressions/UseofInput.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-020/CookieInjection.ql.
+[4/45 eval 671ms] Evaluation done; writing results to codeql/python-queries/Security/CVE-2018-1281/BindToAllInterfaces.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-020/IncompleteHostnameRegExp.ql.
+Starting evaluation of codeql/python-queries/Security/CWE-020/IncompleteUrlSubstringSanitization.ql.
+[5/45 eval 2ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-020/IncompleteHostnameRegExp.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-020/OverlyLargeRange.ql.
+[6/45 eval 15ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-020/IncompleteUrlSubstringSanitization.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-022/PathInjection.ql.
+[7/45 eval 4ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-020/OverlyLargeRange.bqrs.
+[8/45 eval 146ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-020/CookieInjection.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-074/TemplateInjection.ql.
+[9/45 eval 20ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-074/TemplateInjection.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-078/CommandInjection.ql.
+[10/45 eval 123ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-022/PathInjection.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-079/ReflectedXss.ql.
+[11/45 eval 108ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-078/CommandInjection.bqrs.
+[12/45 eval 102ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-079/ReflectedXss.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-089/SqlInjection.ql.
+Starting evaluation of codeql/python-queries/Security/CWE-090/LdapInjection.ql.
+Starting evaluation of codeql/python-queries/Security/CWE-094/CodeInjection.ql.
+[13/45 eval 47ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-090/LdapInjection.bqrs.
+[14/45 eval 76ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-089/SqlInjection.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-1004/NonHttpOnlyCookie.ql.
+Starting evaluation of codeql/python-queries/Security/CWE-113/HeaderInjection.ql.
+[15/45 eval 5ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-1004/NonHttpOnlyCookie.bqrs.
+[16/45 eval 81ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-094/CodeInjection.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-116/BadTagFilter.ql.
+Starting evaluation of codeql/python-queries/Security/CWE-1275/SameSiteNoneCookie.ql.
+[17/45 eval 3ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-116/BadTagFilter.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-209/StackTraceExposure.ql.
+[18/45 eval 9ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-1275/SameSiteNoneCookie.bqrs.
+[19/45 eval 86ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-113/HeaderInjection.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-215/FlaskDebug.ql.
+Starting evaluation of codeql/python-queries/Security/CWE-285/PamAuthorization.ql.
+[20/45 eval 5ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-215/FlaskDebug.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-295/MissingHostKeyValidation.ql.
+[21/45 eval 12ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-285/PamAuthorization.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-312/CleartextLogging.ql.
+[22/45 eval 3ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-295/MissingHostKeyValidation.bqrs.
+[23/45 eval 22ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-312/CleartextLogging.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-312/CleartextStorage.ql.
+[24/45 eval 103ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-209/StackTraceExposure.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-326/WeakCryptoKey.ql.
+Starting evaluation of codeql/python-queries/Security/CWE-327/BrokenCryptoAlgorithm.ql.
+[25/45 eval 71ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-312/CleartextStorage.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-327/InsecureDefaultProtocol.ql.
+Starting evaluation of codeql/python-queries/Security/CWE-327/InsecureProtocol.ql.
+[26/45 eval 2ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-327/BrokenCryptoAlgorithm.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-327/WeakSensitiveDataHashing.ql.
+[27/45 eval 9ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-326/WeakCryptoKey.bqrs.
+[28/45 eval 4ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-327/InsecureDefaultProtocol.bqrs.
+[29/45 eval 47ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-327/WeakSensitiveDataHashing.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-352/CSRFProtectionDisabled.ql.
+Starting evaluation of codeql/python-queries/Security/CWE-377/InsecureTemporaryFile.ql.
+[30/45 eval 2ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-352/CSRFProtectionDisabled.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-502/UnsafeDeserialization.ql.
+[31/45 eval 3ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-377/InsecureTemporaryFile.bqrs.
+[32/45 eval 108ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-327/InsecureProtocol.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-601/UrlRedirect.ql.
+[33/45 eval 81ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-502/UnsafeDeserialization.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-611/Xxe.ql.
+[34/45 eval 62ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-601/UrlRedirect.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-614/InsecureCookie.ql.
+Starting evaluation of codeql/python-queries/Security/CWE-643/XpathInjection.ql.
+[35/45 eval 4ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-614/InsecureCookie.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-730/PolynomialReDoS.ql.
+Starting evaluation of codeql/python-queries/Security/CWE-730/ReDoS.ql.
+Starting evaluation of codeql/python-queries/Security/CWE-730/RegexInjection.ql.
+[36/45 eval 71ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-611/Xxe.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-776/XmlBomb.ql.
+[37/45 eval 26ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-643/XpathInjection.bqrs.
+[38/45 eval 13ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-730/PolynomialReDoS.bqrs.
+[39/45 eval 15ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-730/ReDoS.bqrs.
+[40/45 eval 15ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-730/RegexInjection.bqrs.
+Starting evaluation of codeql/python-queries/Security/CWE-918/FullServerSideRequestForgery.ql.
+Starting evaluation of codeql/python-queries/Security/CWE-943/NoSqlInjection.ql.
+[41/45 eval 75ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-776/XmlBomb.bqrs.
+[42/45 eval 196ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-918/FullServerSideRequestForgery.bqrs.
+Starting evaluation of codeql/python-queries/Summary/LinesOfCode.ql.
+Starting evaluation of codeql/python-queries/Summary/LinesOfUserCode.ql.
+[43/45 eval 3ms] Evaluation done; writing results to codeql/python-queries/Summary/LinesOfCode.bqrs.
+[44/45 eval 6ms] Evaluation done; writing results to codeql/python-queries/Summary/LinesOfUserCode.bqrs.
+[45/45 eval 956ms] Evaluation done; writing results to codeql/python-queries/Security/CWE-943/NoSqlInjection.bqrs.
+Shutting down query evaluator.
+Interpreting results.
+CodeQL scanned 1 out of 1 Python files in this invocation. Typically CodeQL is configured to analyze a single CodeQL language per invocation, so check other invocations to determine overall coverage information.
+=== TEST COMPLETE ===

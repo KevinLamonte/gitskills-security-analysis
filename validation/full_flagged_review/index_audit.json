@@ -1,0 +1,20 @@
+{
+  "status": "indexed",
+  "files_by_context_state": {
+    "resolved": 8742,
+    "diagnostic_unresolved": 76
+  },
+  "alerts_by_context_state": {
+    "resolved": 17482,
+    "diagnostic_unresolved": 144
+  },
+  "original_sample_ids_preserved": 240,
+  "original_sample_alert_ids_preserved": 442,
+  "source_sha256": "c532e4d16a701e1e12d57efcf8ca5ae5b12e6a8b30fb419b5a5083e50045bb35",
+  "script_sha256": "907074eee19a4d4ce063e5fe1c6ad4da633b42b797b324c0ee082992ed674ac9",
+  "index_sha256": {
+    "all_files.csv": "834538d24dc0c2a575da53ae972b29597509ce44d4007935b6f9b19077c58a0b",
+    "all_alerts.csv": "4c17d0ff568e31134bd0df06b9ccc2eed152fc871609331805f918ae21d120dd",
+    "review_register.csv": "cc6752072a51e1acb5cf982100a1a54be25535c20f782427115870286acea508"
+  }
+}

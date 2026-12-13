@@ -1,0 +1,55 @@
+{
+  "summary": {
+    "group": "group_280",
+    "repository": "nguyendinhsinh361/gen-question-jlpt",
+    "artifact_path": ".claude/skills/jlpt-reading-generator/SKILL.md",
+    "file_records": 7,
+    "representative_records": 1,
+    "other_target_records": 0,
+    "status": "completed",
+    "attempt": "attempt_001",
+    "create_seconds": 6.828,
+    "analyze_seconds": 11.879,
+    "alerts": 2,
+    "representative_alerts": 1,
+    "additional_target_alerts": 0,
+    "supporting_alerts": 1,
+    "unmapped_alerts": 0
+  },
+  "findings": [
+    {
+      "group": "group_280",
+      "repository": "nguyendinhsinh361/gen-question-jlpt",
+      "artifact_path": ".claude/skills/jlpt-reading-generator/SKILL.md",
+      "rule_id": "py/bad-tag-filter",
+      "uri": "scripts/check_furigana.py",
+      "start_line": 54,
+      "message": "This regular expression does not match script end tags like </script >.",
+      "entry_name": "scripts/check_furigana.py",
+      "entry_sha": "34ec9742072ede44d204cf6a346c2f86782de92a",
+      "target_rank": "115",
+      "reuse_group": "B",
+      "scope": "representative",
+      "sarif_result_index": 0,
+      "sarif_run_index": 0,
+      "attempt": "attempt_001"
+    },
+    {
+      "group": "group_280",
+      "repository": "nguyendinhsinh361/gen-question-jlpt",
+      "artifact_path": ".claude/skills/jlpt-reading-generator/SKILL.md",
+      "rule_id": "py/bad-tag-filter",
+      "uri": "scripts/check_spacing.py",
+      "start_line": 57,
+      "message": "This regular expression does not match script end tags like </script >.",
+      "entry_name": "scripts/check_spacing.py",
+      "entry_sha": "0bf9f99d95327020532025c3f08970309fd8b8c2",
+      "target_rank": "",
+      "reuse_group": "",
+      "scope": "supporting",
+      "sarif_result_index": 1,
+      "sarif_run_index": 0,
+      "attempt": "attempt_001"
+    }
+  ]
+}

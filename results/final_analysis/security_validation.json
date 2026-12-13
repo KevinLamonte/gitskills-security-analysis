@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "findings_sha256": "c532e4d16a701e1e12d57efcf8ca5ae5b12e6a8b30fb419b5a5083e50045bb35",
+  "security_tag_counts": {
+    "yes": 17482
+  },
+  "resolved_mapped_security_alerts": 17482,
+  "resolved_security_flagged_targets": 8742,
+  "resolved_targets": 310277,
+  "security_alert_positive_percent": 2.817482443107288,
+  "highest_rule_severity_by_target": {
+    "Critical": 135,
+    "High": 8108,
+    "Medium": 499,
+    "Low": 0
+  },
+  "note": "Rule-level severity, not a case-specific CVSS assessment."
+}

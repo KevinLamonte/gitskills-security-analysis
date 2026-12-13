@@ -1,0 +1,50 @@
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+NAME                ID              SIZE      MODIFIED       
+qwen2.5-coder:7b    dae161e27b0e    4.7 GB    57 seconds ago    
+Traceback (most recent call last):
+  File "/users/40690964/gitskills/scripts/unattended_flagged_review.py", line 154, in run
+    response=api(a.port,'/api/generate',{'model':a.model,'system':SYSTEM,'prompt':p,'stream':False,'format':SCHEMA,'options':{'num_ctx':a.ctx,'num_predict':1600,'temperature':0,'seed':49}})
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/40690964/gitskills/scripts/unattended_flagged_review.py", line 88, in api
+    with op.open(q,timeout=timeout) as r: return json.load(r)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/gridware/depots/9d06fe54/el8/pkg/apps/anaconda3/2024.10/bin/lib/python3.12/urllib/request.py", line 515, in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/gridware/depots/9d06fe54/el8/pkg/apps/anaconda3/2024.10/bin/lib/python3.12/urllib/request.py", line 532, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/gridware/depots/9d06fe54/el8/pkg/apps/anaconda3/2024.10/bin/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/opt/gridware/depots/9d06fe54/el8/pkg/apps/anaconda3/2024.10/bin/lib/python3.12/urllib/request.py", line 1373, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/gridware/depots/9d06fe54/el8/pkg/apps/anaconda3/2024.10/bin/lib/python3.12/urllib/request.py", line 1348, in do_open
+    r = h.getresponse()
+        ^^^^^^^^^^^^^^^
+  File "/opt/gridware/depots/9d06fe54/el8/pkg/apps/anaconda3/2024.10/bin/lib/python3.12/http/client.py", line 1428, in getresponse
+    response.begin()
+  File "/opt/gridware/depots/9d06fe54/el8/pkg/apps/anaconda3/2024.10/bin/lib/python3.12/http/client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/opt/gridware/depots/9d06fe54/el8/pkg/apps/anaconda3/2024.10/bin/lib/python3.12/http/client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/gridware/depots/9d06fe54/el8/pkg/apps/anaconda3/2024.10/bin/lib/python3.12/socket.py", line 720, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/users/40690964/gitskills/scripts/unattended_flagged_review.py", line 179, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "/users/40690964/gitskills/scripts/unattended_flagged_review.py", line 176, in main
+    run(a)
+  File "/users/40690964/gitskills/scripts/unattended_flagged_review.py", line 159, in run
+    save(aid,cid,'review_error',error=type(e).__name__); raise RuntimeError('Local model unavailable; stopping to preserve checkpoint') from e
+                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Local model unavailable; stopping to preserve checkpoint

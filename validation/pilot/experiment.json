@@ -1,0 +1,31 @@
+{
+  "skill": "skill-creator",
+  "filename": "scripts/init_skill.py",
+  "seed": 46,
+  "allocation": {
+    "1.00": 5,
+    "0.90-<1.00": 10,
+    "0.70-<0.90": 5,
+    "0.50-<0.70": 5,
+    "<0.50": 5
+  },
+  "band_population": {
+    "1.00": 5,
+    "0.90-<1.00": 56,
+    "0.70-<0.90": 69,
+    "0.50-<0.70": 55,
+    "<0.50": 174
+  },
+  "reference_sha": "329ad4e5a71546b2c455f8e08c98b32ecdd3c1e3",
+  "input": "E:\\GitSkillsResearch\\modified_copy_analysis\\20261207_124657_297362\\similarity_results.csv",
+  "input_sha256": "e8e097bc4b5f6bc747eb24822cbb4da3db60274e8ceb7cf0ba7594b2ed13120c",
+  "database": "E:\\agent_skills_release.db",
+  "database_size": 44388249600,
+  "database_mtime_ns": 1793025641250769700,
+  "python": "3.12.4 (tags/v3.12.4:8e8a4ba, Jun  6 2024, 19:30:16) [MSC v.1940 64 bit (AMD64)]",
+  "script_sha256": "cdfd11494fc05e41bb9cb3a72c87751244c481a2957b3f1e635620564ac7cac3",
+  "rejected_source_records": 0,
+  "selection": "random without replacement within similarity bands, candidate hashes sorted before sampling",
+  "source_locations": "first lexicographically ordered verified cross-repository pair",
+  "note": "Reference is not assumed original. Line diffs omit line ending differences and may be empty despite distinct byte hashes. Source is never executed."
+}

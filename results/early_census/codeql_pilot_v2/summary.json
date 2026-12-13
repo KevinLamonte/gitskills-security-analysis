@@ -1,0 +1,23 @@
+{
+  "context_range": [
+    1,
+    32
+  ],
+  "contexts": 32,
+  "context_status": {
+    "diagnostic_unresolved": 1,
+    "resolved": 31
+  },
+  "targets": 111,
+  "target_status": {
+    "unresolved": 1,
+    "no_mapped_alert": 109,
+    "flagged": 1
+  },
+  "file_occurrences": 115,
+  "verified_file_occurrences": 115,
+  "all_mapped_and_unmapped_alerts": 2,
+  "elapsed_seconds_this_invocation": 141.298,
+  "target_summary_sha256": "331d833d7c7d16cec49e71d359434293baa051171125d4e418b0216113afe330",
+  "note": "Bounded contextual scan, not a random hash sample. Unresolved contexts are not negative outcomes. Source selection is first verified rowid; original sample may have used other locations."
+}

@@ -1,0 +1,19 @@
+{
+  "database": "E:\\agent_skills_release.db",
+  "database_size": 44388249600,
+  "database_mtime_ns": 1793025641250769700,
+  "manifest": "E:\\GitSkillsResearch\\reuse_analysis\\stratified_representatives_20261201T233254_448390Z\\representative_files_manifest.csv",
+  "manifest_sha256": "0143256673cfc7dee838bacdd4dc3c34548453badb0156d602f0db841cd01d7d",
+  "filter": "entry_type='file' AND lower(entry_name) LIKE '%.py'\nAND content IS NOT NULL AND length(content)>0 AND instr(content,char(0))=0\nAND substr(entry_name,1,2) <> '._' AND instr(entry_name,'/._')=0\nAND substr(entry_name,1,9) <> '__MACOSX/' AND instr(entry_name,'/__MACOSX/')=0",
+  "selection": "original representative skill locations; strict Git blob SHA-1 and byte-size verification",
+  "sample": "E:\\GitSkillsResearch\\reuse_analysis\\stratified_sample_20261201T233008_140025Z.csv",
+  "sample_sha256": "b488b5e4717eed82eddd8db535bc7013d695b13bc583cbfb7c10d900d5729697",
+  "selected_hashes": 375,
+  "strata": {
+    "A": 100,
+    "B": 100,
+    "C": 100,
+    "D": 75
+  },
+  "groups": 310
+}

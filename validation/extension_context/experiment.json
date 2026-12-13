@@ -1,0 +1,32 @@
+{
+  "database": "E:\\agent_skills_release.db",
+  "database_size": 44388249600,
+  "database_mtime_ns": 1793025641250769700,
+  "manifest": "E:\\GitSkillsResearch\\reuse_analysis\\extension_representatives_20261207T121407_910605Z\\representative_files_manifest.csv",
+  "manifest_sha256": "43f1dc3009013a24f2ca5379381b1d4717a601cb763f82f2e70ba6dcf9236b85",
+  "filter": "entry_type='file' AND lower(entry_name) LIKE '%.py'\nAND content IS NOT NULL AND length(content)>0 AND instr(content,char(0))=0\nAND substr(entry_name,1,2) <> '._' AND instr(entry_name,'/._')=0\nAND substr(entry_name,1,9) <> '__MACOSX/' AND instr(entry_name,'/__MACOSX/')=0",
+  "selection": "extension representative skill locations; strict Git blob SHA-1 and byte-size verification",
+  "sample": "E:\\GitSkillsResearch\\reuse_analysis\\extension_sample_20261207T120926_073643Z\\extension_sample.csv",
+  "sample_sha256": "afd1a62db036c8844457191e1fa382a324a9b9331931871e92f2c620161dd0ed",
+  "selected_hashes": 1125,
+  "strata": {
+    "A": 375,
+    "B": 375,
+    "C": 375
+  },
+  "groups": 1011,
+  "sample_audit_sha256": "e9069de7716ea9920aa048690d78805d96deef30df05ac16ab476559e043ff2e",
+  "status": "completed_with_documented_exclusions",
+  "file_records": 9717,
+  "verified_files": 9699,
+  "missing_representatives": 1,
+  "ready_groups": 1004,
+  "excluded_groups": 7,
+  "manifest_sha256s": {
+    "group_summary.csv": "3c751e5276c3781109dcc7ba7b83dcd0123fd3010b36c250f27ff7fcefa40167",
+    "context_file_manifest.csv": "7fc12a04972abd1d6e9aa19ab0830c987d058026f71c006a2863bf6990ce2bcd",
+    "selected_file_mapping.csv": "8f91a9928c0ed1c6efe0f2e99700c6c0c5efc64781f78cbf43762ad60b7eeff4",
+    "representative_provenance.csv": "43f1dc3009013a24f2ca5379381b1d4717a601cb763f82f2e70ba6dcf9236b85",
+    "rejected_candidates.csv": "3ae96149063195f8f9e096639bf151a5cf186033c5a374a50df77cb888c83036"
+  }
+}

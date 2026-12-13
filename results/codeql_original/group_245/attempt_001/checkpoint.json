@@ -1,0 +1,55 @@
+{
+  "summary": {
+    "group": "group_245",
+    "repository": "hoangvantuan/claude-plugin",
+    "artifact_path": "skills/substack-tools/SKILL.md",
+    "file_records": 2,
+    "representative_records": 1,
+    "other_target_records": 0,
+    "status": "completed",
+    "attempt": "attempt_001",
+    "create_seconds": 7.232,
+    "analyze_seconds": 11.355,
+    "alerts": 2,
+    "representative_alerts": 2,
+    "additional_target_alerts": 0,
+    "supporting_alerts": 0,
+    "unmapped_alerts": 0
+  },
+  "findings": [
+    {
+      "group": "group_245",
+      "repository": "hoangvantuan/claude-plugin",
+      "artifact_path": "skills/substack-tools/SKILL.md",
+      "rule_id": "py/incomplete-url-substring-sanitization",
+      "uri": "scripts/substack_crawl.py",
+      "start_line": 69,
+      "message": "The string [.substack.com](1) may be at an arbitrary position in the sanitized URL.",
+      "entry_name": "scripts/substack_crawl.py",
+      "entry_sha": "656834c1b1a33bb5f87fde470c76168ac979e548",
+      "target_rank": "62",
+      "reuse_group": "A",
+      "scope": "representative",
+      "sarif_result_index": 0,
+      "sarif_run_index": 0,
+      "attempt": "attempt_001"
+    },
+    {
+      "group": "group_245",
+      "repository": "hoangvantuan/claude-plugin",
+      "artifact_path": "skills/substack-tools/SKILL.md",
+      "rule_id": "py/incomplete-url-substring-sanitization",
+      "uri": "scripts/substack_crawl.py",
+      "start_line": 265,
+      "message": "The string [.substack.com](1) may be at an arbitrary position in the sanitized URL.",
+      "entry_name": "scripts/substack_crawl.py",
+      "entry_sha": "656834c1b1a33bb5f87fde470c76168ac979e548",
+      "target_rank": "62",
+      "reuse_group": "A",
+      "scope": "representative",
+      "sarif_result_index": 1,
+      "sarif_run_index": 0,
+      "attempt": "attempt_001"
+    }
+  ]
+}

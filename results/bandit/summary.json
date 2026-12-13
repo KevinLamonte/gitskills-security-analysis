@@ -1,0 +1,23 @@
+{
+  "population": 318388,
+  "status": {
+    "flagged": 118317,
+    "no_alert": 197009,
+    "scan_error": 2059,
+    "unverified_source": 1003
+  },
+  "resolved": 315326,
+  "flagged": 118317,
+  "alert_rate_resolved": 0.37522119964734907,
+  "total_alerts": 899716,
+  "alerts_in_resolved_files": 899716,
+  "output_sha256": {
+    "files.csv.gz": "93957469714ab09493ff285da9a7a701af9d69c746ba9976e6e4129796498172",
+    "alerts.csv.gz": "13fb4b0a57a3779ca0c026770afaf821423fde740da7b5db699b48dad6c7040d",
+    "rule_summary.csv": "2a1a24f662c9ffa18e322fed5f65fdc1b5b5a93847a8f0cdd537c1e8432b6201",
+    "stratum_summary.csv": "de128ed67768aa1831a60f91e65d8eeebbddd82a7232b84792e08926a92a88f2"
+  },
+  "complete": true,
+  "stage_sha256": "150f440d787c61264b6fd290e3733bdb7dbd27b642d27e08901ba71a7c6970ad",
+  "note": "Alert prevalence, not confirmed vulnerabilities. Non-resolved files are not negative outcomes."
+}

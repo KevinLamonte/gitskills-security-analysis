@@ -1,0 +1,151 @@
+[38;5;127mapps[0m/[38;5;172manaconda3[0m/[38;5;67m2024.10[0m/[38;5;68mbin[0m ... [0;33mSKIPPED[0m (already loaded)
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1928M  51200M  76800M           61953    150k    200k        
+
+4 group_0065 completed full 0
+4 group_0042 completed full 0
+4 group_0352 completed full 2
+4 group_0264 completed full 3
+4 group_0396 completed full 0
+4 group_0361 completed full 0
+4 group_0429 completed full 1
+4 group_0402 completed full 0
+4 group_0466 completed full 0
+4 group_0442 completed full 0
+4 group_0527 completed full 0
+4 group_0569 completed full 0
+4 group_0634 completed full 0
+4 group_0678 completed full 0
+4 group_0588 completed full 0
+4 group_0822 completed full 0
+{
+  "workers": 4,
+  "elapsed_seconds": 64.346,
+  "completed_full_groups": 16,
+  "alerts": 6,
+  "matches_original": {
+    "group_0042": true,
+    "group_0065": true,
+    "group_0264": true,
+    "group_0352": true,
+    "group_0361": true,
+    "group_0396": true,
+    "group_0402": true,
+    "group_0429": true,
+    "group_0442": true,
+    "group_0466": true,
+    "group_0527": true,
+    "group_0569": true,
+    "group_0588": true,
+    "group_0634": true,
+    "group_0678": true,
+    "group_0822": true
+  },
+  "all_full": true,
+  "all_match_original": true
+}
+Disk quotas for user 40690964 (uid 27800345): 
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+10.10.0.15:/export/users
+                  1931M  51200M  76800M           62211    150k    200k        
+
+8 group_0042 completed full 0
+8 group_0065 completed full 0
+8 group_0429 completed full 1
+8 group_0396 completed full 0
+8 group_0361 completed full 0
+8 group_0402 completed full 0
+8 group_0352 completed full 2
+8 group_0264 completed full 3
+8 group_0466 completed full 0
+8 group_0527 completed full 0
+8 group_0569 completed full 0
+8 group_0442 completed full 0
+8 group_0634 completed full 0
+8 group_0588 completed full 0
+8 group_0678 completed full 0
+8 group_0822 completed full 0
+{
+  "workers": 8,
+  "elapsed_seconds": 52.529,
+  "completed_full_groups": 16,
+  "alerts": 6,
+  "matches_original": {
+    "group_0042": true,
+    "group_0065": true,
+    "group_0264": true,
+    "group_0352": true,
+    "group_0361": true,
+    "group_0396": true,
+    "group_0402": true,
+    "group_0429": true,
+    "group_0442": true,
+    "group_0466": true,
+    "group_0527": true,
+    "group_0569": true,
+    "group_0588": true,
+    "group_0634": true,
+    "group_0678": true,
+    "group_0822": true
+  },
+  "all_full": true,
+  "all_match_original": true
+}
+{
+  "4": {
+    "workers": 4,
+    "elapsed_seconds": 64.346,
+    "completed_full_groups": 16,
+    "alerts": 6,
+    "matches_original": {
+      "group_0042": true,
+      "group_0065": true,
+      "group_0264": true,
+      "group_0352": true,
+      "group_0361": true,
+      "group_0396": true,
+      "group_0402": true,
+      "group_0429": true,
+      "group_0442": true,
+      "group_0466": true,
+      "group_0527": true,
+      "group_0569": true,
+      "group_0588": true,
+      "group_0634": true,
+      "group_0678": true,
+      "group_0822": true
+    },
+    "all_full": true,
+    "all_match_original": true
+  },
+  "8": {
+    "workers": 8,
+    "elapsed_seconds": 52.529,
+    "completed_full_groups": 16,
+    "alerts": 6,
+    "matches_original": {
+      "group_0042": true,
+      "group_0065": true,
+      "group_0264": true,
+      "group_0352": true,
+      "group_0361": true,
+      "group_0396": true,
+      "group_0402": true,
+      "group_0429": true,
+      "group_0442": true,
+      "group_0466": true,
+      "group_0527": true,
+      "group_0569": true,
+      "group_0588": true,
+      "group_0634": true,
+      "group_0678": true,
+      "group_0822": true
+    },
+    "all_full": true,
+    "all_match_original": true
+  },
+  "speedup_8_vs_4": 1.2249614498657884
+}
+Output: /users/40690964/gitskills/data/parallel_benchmark_203992
