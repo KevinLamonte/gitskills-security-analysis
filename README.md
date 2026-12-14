@@ -32,3 +32,6 @@ Original bulky third-party source packs, raw validation case text, nested full f
 
 ## Archived evidence
 The complete pre-cleanup package, including earlier census snapshots, routine census batch logs, alternate documentation bundles and original package checksums, is preserved on [archive/full-research-evidence](../../tree/archive/full-research-evidence). The archive is the reference for original package integrity checks. Main retains final outputs, validation evidence, scripts and canonical documentation. No research results were recomputed or reclassified during cleanup. Repository visibility should remain private pending privacy and licensing review.
+
+## Script selection
+The main branch retains the full census, reuse, composition, clone, context and validation workflows, including supporting sampled experiments used by those analyses. Preliminary scanner timing/smoke job wrappers, the earlier census driver and partial aggregator, and four byte-identical local script copies are on the archive branch. The Python census copies are retained at both documented entry points. Historical audit tables and job scripts may refer to original paths; consult the archive for exact historical layout. No end-to-end replay was performed after pruning.
