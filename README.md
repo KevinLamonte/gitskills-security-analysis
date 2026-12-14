@@ -1,15 +1,15 @@
 # GitSkills security and reuse analysis
 
-Private research evidence package; not a verified public release.
+Research evidence package; not a verified public release.
 
 ## Dataset
 GitSkills dataset: https://zenodo.org/records/21875637. Original SQLite database is not included. The recorded database size is 44,388,249,600 bytes; the observed dataset MD5 and SHA-256 and original census plan checksum are recorded in [Dataset integrity](docs/DATASET_INTEGRITY.md).
 
 ## Contents
 - scripts/: original local Python scripts; scripts/enucc/: original cluster scripts, including alternate versions.
-- results/: recorded outputs and final census aggregation. early_census/ is an earlier partial snapshot, not the final census.
+- results/: recorded outputs and final census aggregation. Earlier partial census snapshots are on the archive branch.
 - validation/: original classifications, automated review, deterministic triage, full flagged review indexes and evidence manifests.
-- execution/logs/: original cluster logs.
+- execution/logs/: selected original cluster logs; routine census batch logs are on the archive branch.
 - audit/: syntax checks and earlier script audit.
 - file_manifest.csv: source archive, member, repository path and SHA-256 for retained source files.
 
@@ -29,3 +29,6 @@ Early local review records contain 48 classifications (19 confirmed, 17 false po
 
 ## Exclusions and release checks
 Original bulky third-party source packs, raw validation case text, nested full flagged source archives and the small census SQLite snapshot from the ENUCC validation upload are not included. Keep originals separately for verification. Earlier v2 selection is retained. Logs and evidence may contain usernames, paths, source excerpts or sensitive values; no comprehensive privacy or licensing audit has been performed. Do not publish until these checks and applicable university disclosure requirements are satisfied.
+
+## Archived evidence
+The complete pre-cleanup package, including earlier census snapshots, routine census batch logs, alternate documentation bundles and original package checksums, is preserved on [archive/full-research-evidence](../../tree/archive/full-research-evidence). The archive is the reference for original package integrity checks. Main retains final outputs, validation evidence, scripts and canonical documentation. No research results were recomputed or reclassified during cleanup. Repository visibility should remain private pending privacy and licensing review.
